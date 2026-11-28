@@ -7441,7 +7441,339 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "salt-fields-fuel-supply-landscape",
+  "part": "産業は、紡がれる",
+  "title": "塩田には、塩田の八倍もの山が必要だった",
+  "subtitle": "瀬戸内の製塩業を支えた、海辺から山間部へ広がる燃料供給圏",
+  "cities": [
+    "赤穂",
+    "有年",
+    "竹原",
+    "宇部",
+    "北九州"
+  ],
+  "keywords": [
+    "塩田",
+    "製塩",
+    "塩木山",
+    "アカマツ",
+    "少雨",
+    "花崗岩",
+    "薪",
+    "松葉",
+    "千種川",
+    "高瀬舟灯台",
+    "相合稼ぎ",
+    "石炭",
+    "五平太船",
+    "燃料供給圏"
+  ],
+  "heroPhotoId": "photo-ako-salt-terrace",
+  "lead": "塩田の面積の七、八倍にも及ぶ松林。塩をつくるために必要だった土地は、海辺だけではなかった。赤穂の千種川、竹原の農村、宇部の炭鉱をたどり、燃料が結んだ広域的な産業景観を読む。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "塩田は広い燃料供給林と農村・舟運に支えられ、石炭への転換は産業の燃料供給圏と地域経済を変えた。",
+  "openQuestions": [
+    "地域別の塩木山の範囲と燃料の供給量"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "愛媛県史・近世 下「製塩業」",
+      "publisher": "愛媛県生涯学習センター「えひめの記憶」",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/63/view/7893"
+    },
+    {
+      "id": 2,
+      "title": "赤穂の塩づくりの記憶",
+      "publisher": "赤穂市・赤穂の塩づくりの記憶",
+      "url": "https://ako-salt.jp/main/scroll-2.html"
+    },
+    {
+      "id": 3,
+      "title": "芸備の歴史・竹原塩田",
+      "publisher": "芸備の歴史",
+      "url": "https://ktymtskz.my.coocan.jp/B5/hiro21.htm"
+    },
+    {
+      "id": 4,
+      "title": "竹原塩田",
+      "publisher": "世界大百科事典（コトバンク）",
+      "url": "https://kotobank.jp/word/竹原塩田-849851"
+    },
+    {
+      "id": 5,
+      "title": "全国石炭関係年表",
+      "publisher": "田川市立図書館",
+      "url": "https://adeac.jp/tagawa-lib/timeline/tm000010"
+    },
+    {
+      "id": 6,
+      "title": "五平太船による石炭輸送",
+      "publisher": "愛媛県生涯学習センター「えひめの記憶」",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:1/1/view/33"
+    },
+    {
+      "id": 7,
+      "title": "宇部の歴史",
+      "publisher": "宇部市",
+      "url": "https://www.city.ube.yamaguchi.jp/kyouyou/rekishi/uberekishi/1003974.html"
+    },
+    {
+      "id": 8,
+      "title": "植生遷移――アカマツ型二次林",
+      "publisher": "岡山理科大学 植物生態研究室",
+      "url": "https://www1.ous.ac.jp/garden/hada/gakunai/vegetation/succession/succession3.htm"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "塩をつくるために、山はマツの森になった",
+      "href": "/setouchi-cultural-economic-atlas/book/salt-fuel-pine-forests/"
+    },
+    {
+      "label": "竹原の塩田と町並み",
+      "href": "/setouchi-cultural-economic-atlas/book/takehara-salt-capital-to-townscape/"
+    },
+    {
+      "label": "赤穂の塩田と製塩業",
+      "href": "/setouchi-cultural-economic-atlas/book/ako-after-salt-fields/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "塩田の地図には描かれていない山",
+      "paragraphs": [
+        {
+          "text": "かつての瀬戸内海沿岸の地図を見ると、竹原、松永、赤穂、坂出など、海辺の平地に広大な塩田が描かれている。",
+          "refs": []
+        },
+        {
+          "text": "しかし、製塩業が必要とした土地は、海辺の平地だけではなかった。",
+          "refs": []
+        },
+        {
+          "text": "愛媛県史には、近世の製塩業には塩田の七、八倍もの面積の松林が必要だったという記述がある。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "仮に十ヘクタールの塩田なら、七十から八十ヘクタールの森林が必要になる。もちろん、森林の生産力や製塩方法によって必要な面積は異なるが、塩をつくるためには、塩田そのものよりもはるかに広い土地が必要だったのである。",
+          "refs": []
+        },
+        {
+          "text": "潮の満ち引きと日差しを利用する塩田。その最後の工程で、濃縮した塩水を煮詰めるために、大量の木が燃やされた。",
+          "refs": []
+        },
+        {
+          "text": "海辺の塩田と、海から離れた山林。この二つがそろって、製塩業は成り立っていた。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "塩をつくるにはよい気候だったが",
+      "paragraphs": [
+        {
+          "text": "雨が少なく、日照時間が長い瀬戸内の気候は、海水を蒸発させるには好都合だった。",
+          "refs": []
+        },
+        {
+          "text": "一方、瀬戸内沿岸には花崗岩の山が多い。風化した花崗岩は砂質の土壌となり、水はけがよく乾燥しやすい。こうした土地でも育つのがアカマツである。",
+          "refs": []
+        },
+        {
+          "text": "アカマツは乾燥したやせ地に耐え、明るい林床で種子から育つ。薪や枝葉を採取するために森林を繰り返し利用することも、アカマツの生育に有利な環境をつくった。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "text": "その枝や葉は、塩田で燃料として重宝された。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "少雨の気候は、海辺では塩づくりに適し、山では、その燃料となるアカマツの生育に適した条件の一つとなっていた。",
+          "refs": []
+        },
+        {
+          "text": "しかし、乾燥したやせ地に木が育つことと、そこから大量の木材を得られることは別である。森林が一年間に生産できる木材の量には限界があった。",
+          "refs": []
+        },
+        {
+          "text": "塩田を拡張するには、新しい海辺の土地を確保するだけでなく、より広い範囲から燃料を集めなければならない。",
+          "refs": []
+        },
+        {
+          "text": "瀬戸内の製塩業は、海岸線から山間部へ、さらに海を越えて、燃料の供給圏を広げていった。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "山の中に残る灯台",
+      "paragraphs": [
+        {
+          "text": "兵庫県赤穂市の北部、有年（うね）。海から離れた山の中腹に、灯台が残っている。",
+          "refs": []
+        },
+        {
+          "text": "海を行く船のためではない。千種川を行き来する高瀬舟のための灯台だった。",
+          "refs": []
+        },
+        {
+          "text": "千種川の上流からは、年貢米とともに、赤穂の製塩業に必要な薪が運ばれてきた。下流で荷を降ろした舟は、今度は塩や海産物を積んで山間部へ向かった。",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "千種川は、上流から土砂を運び、河口に塩田をつくるための平地を形成した川でもある。そして塩田ができたあとには、そこで使う燃料を運ぶ道にもなった。",
+          "refs": []
+        },
+        {
+          "text": "一つの川が、製塩のための土地と燃料の両方を供給していたのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "白壁の町を支えた八つの村",
+      "paragraphs": [
+        {
+          "text": "広島県竹原には、製塩業によって富を蓄えた商家の町並みが残っている。",
+          "refs": []
+        },
+        {
+          "text": "しかし、その町の繁栄を支えたのは、海辺に暮らす人々だけではなかった。",
+          "refs": []
+        },
+        {
+          "text": "竹原の背後にある農村からは、薪や松葉が塩田へ供給されていた。",
+          "refs": []
+        },
+        {
+          "text": "1734年の試算によれば、竹原の七十二軒の塩浜が年間に購入する薪の代金は、銀二百八十八貫目に上った。労働者への賃金や米、塩の梱包に使う俵や縄などを合わせれば、周辺の農村にはさらに多くのお金が支払われていた。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "塩田は町を富ませると同時に、山間部の農村にも収入をもたらしていた。",
+          "refs": []
+        },
+        {
+          "text": "当時の人々は、塩田と農村のこうした関係を「相合稼ぎ（あいあいかせぎ）」と呼んでいたという。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "塩浜には村が必要であり、村には塩浜が必要だった。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "石炭を焚くことに反対した人々",
+      "paragraphs": [
+        {
+          "text": "19世紀初頭、竹原の塩田に新しい燃料が登場する。石炭である。",
+          "refs": []
+        },
+        {
+          "text": "薪や松葉の代わりに石炭を使えば、製塩の費用を抑えることができる。",
+          "refs": []
+        },
+        {
+          "text": "ところが、この燃料転換に反対した人々がいた。塩田に薪を供給してきた周辺の農村である。",
+          "refs": []
+        },
+        {
+          "text": "それまで塩田が必要とする燃料を用意し、山から運び出して収入を得てきた。それが突然、売れなくなってしまう。",
+          "refs": []
+        },
+        {
+          "text": "1805年に竹原で石炭焚きが導入されると、八つの村は塩田側に補償を求めた。翌年から補償銀が支払われることになったが、燃料が全面的に石炭へ切り替わったのは1818年だった。",
+          "refs": [
+            4,
+            5
+          ]
+        },
+        {
+          "text": "補償をめぐる問題は、さらにその後も続いた。",
+          "refs": []
+        },
+        {
+          "text": "塩田の経営者にとって合理的な技術革新は、山間部の村にとっては生活の基盤を失う出来事だった。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "燃料を生産する土地が移った",
+      "paragraphs": [
+        {
+          "text": "石炭を使うようになったからといって、塩田が他の土地に依存しなくなったわけではない。",
+          "refs": []
+        },
+        {
+          "text": "今度は山口県の宇部や北九州から石炭が運ばれてくるようになった。五平太船（ごへいたぶね）と呼ばれる石炭運搬船が、瀬戸内海を行き交った。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "宇部では江戸時代から石炭が採掘されていたが、瀬戸内各地の塩田で需要が増えたことが、その後の石炭産業の発展につながっていく。",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "text": "それまで塩田に燃料を供給してきたのは、周辺の松林や農村だった。それが、遠く離れた炭鉱と石炭を積み出す港に変わったのである。",
+          "refs": []
+        },
+        {
+          "text": "塩をつくる場所は変わらなくても、その塩をつくるために使われる土地は変わった。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "塩田の風景は、海辺だけにあったのではない",
+      "paragraphs": [
+        {
+          "text": "赤穂の山の中腹に残る高瀬舟の灯台。竹原の背後に広がる農村。宇部に残る炭鉱の記憶。",
+          "refs": []
+        },
+        {
+          "text": "一見すると、どれも海辺の塩田とは異なる風景である。",
+          "refs": []
+        },
+        {
+          "text": "しかし、かつてはそのすべてが、瀬戸内の塩づくりとつながっていた。",
+          "refs": []
+        },
+        {
+          "text": "川をさかのぼった山の中にも、海を渡った炭鉱の町にも、塩田の歴史は残っている。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+});
+
+export const storyOrder = ["salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));

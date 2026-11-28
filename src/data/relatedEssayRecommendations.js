@@ -4,6 +4,8 @@ import { getNaturalConditionTags } from './naturalEnvironmentTags.js';
 import { getCultureTags } from './cultureTraditionTags.js';
 // Explicit connections outrank broad theme similarity; no research notes are included.
 const curated = {
+  'salt-fields-fuel-supply-landscape':['salt-fuel-pine-forests','takehara-salt-capital-to-townscape','ako-after-salt-fields'],
+  'salt-fuel-pine-forests':['salt-fields-fuel-supply-landscape','takehara-salt-capital-to-townscape','ako-after-salt-fields'],
   'iwagi-salt-pans-to-shrimp-ponds':['ushimado-nagahama-kinkai-two-reclaimed-landscapes','kinkai-salt-field-to-solar'],
   'ushimado-nagahama-kinkai-two-reclaimed-landscapes':['kinkai-salt-field-to-solar','kashino-sunken-pension-village','iwagi-salt-pans-to-shrimp-ponds'],
   'kinkai-salt-field-to-solar':['kashino-sunken-pension-village','ushimado-nagahama-kinkai-two-reclaimed-landscapes'],
