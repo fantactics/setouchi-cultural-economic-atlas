@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc">
+<title id="title">鹿忍の旧塩田跡地に水がたまる仕組み</title><desc id="desc">SETOUCHI ATLAS独自の推定。直接降雨と蒸発、停止した排水ポンプ、後背地の表流水と地下水、海水の浸透という未確認の経路を描いた模式図。距離や水位は実測ではない。</desc>
+<defs><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#20738e"/></marker><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#55784c"/></marker><marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#67736e"/></marker></defs>
+<rect width="1120" height="600" rx="18" fill="#f8f8f1"/>
+<g font-family="sans-serif" fill="#273e3a">
+<text x="42" y="48" font-size="30" font-weight="bold">鹿忍の旧塩田跡地に水がたまる仕組み</text><text x="44" y="82" font-size="19" fill="#62716b">SETOUCHI ATLAS 独自の推定｜断面模式図</text>
+<path d="M25 286 L78 207 Q114 149 149 166 Q178 178 207 212 L285 272 L353 322 L400 376 L742 376 L783 278 L825 278 L865 376 L1095 376 L1095 478 L25 478 Z" fill="#d5c8aa"/>
+<path d="M25 286 L78 207 Q114 149 149 166 Q178 178 207 212 L285 272 L353 322 L400 376" fill="none" stroke="#6f9362" stroke-width="9" stroke-linejoin="round"/>
+<path d="M366 339 L755 339 L742 376 L400 376 Z" fill="#a7d2df"/>
+<path d="M850 326 L1095 326 L1095 376 L865 376 Z" fill="#82b8ce"/>
+<path d="M742 376 L783 278 L825 278 L865 376 Z" fill="#a8a8a0" stroke="#666f69" stroke-width="2"/>
+<path d="M366 339H755 M850 326H1095" stroke="#3e91ad" stroke-width="3"/>
+<text x="60" y="151" font-size="23" font-weight="bold">後背地の丘陵</text>
+<text x="431" y="393" font-size="23" font-weight="bold">旧塩田の低い地面</text><text x="923" y="309" font-size="24" font-weight="bold">外海</text><text x="779" y="264" font-size="21" font-weight="bold">堤防</text>
+<g fill="#c6b69a" stroke="#766850" stroke-width="2"><path d="M463 353V315 Q487 276 511 315V353Z"/><path d="M535 353V315 Q559 276 583 315V353Z"/></g>
+<path d="M454 316 Q487 267 520 316 M526 316 Q559 267 592 316" stroke="#815b4c" stroke-width="8" fill="none"/><path d="M366 339H755" stroke="#3888a4" stroke-width="2"/>
+<text x="467" y="268" font-size="20">水没したロッジ</text>
+<g stroke="#20738e" stroke-width="3" marker-end="url(#blue)" fill="none"><path d="M392 145v132"/><path d="M430 145v96"/><path d="M122 110v32"/><path d="M174 111v46"/></g>
+<text x="355" y="131" font-size="22" font-weight="bold" fill="#20738e">直接降雨</text>
+<path d="M225 225 Q290 265 370 334" fill="none" stroke="#55784c" stroke-width="4" stroke-dasharray="9 8" marker-end="url(#green)"/>
+<text x="224" y="211" font-size="21" fill="#55784c" font-weight="bold">表流水（推定）</text>
+<path d="M168 301 Q252 402 430 422 Q454 417 459 379" fill="none" stroke="#55784c" stroke-width="4" stroke-dasharray="9 8" marker-end="url(#green)"/>
+<text x="85" y="449" font-size="22" fill="#55784c" font-weight="bold">地下水（推定）</text>
+<path d="M1009 349 Q910 409 811 409 Q751 410 697 371" fill="none" stroke="#20738e" stroke-width="4" stroke-dasharray="9 8" marker-end="url(#blue)"/>
+<text x="759" y="450" font-size="21" fill="#20738e" font-weight="bold">海水の浸透（推定）</text>
+<path d="M637 326 V177" fill="none" stroke="#67736e" stroke-width="3" marker-end="url(#gray)"/><text x="606" y="161" font-size="21" fill="#67736e">蒸発</text>
+<path d="M699 336 V223 H926 V310" fill="none" stroke="#67736e" stroke-width="4" stroke-dasharray="8 7" marker-end="url(#gray)"/>
+<circle cx="804" cy="223" r="16" fill="#fff5ed" stroke="#b15540" stroke-width="3"/><path d="M795 214l18 18m0-18l-18 18" stroke="#b15540" stroke-width="3.5"/>
+<text x="726" y="196" font-size="22" font-weight="bold" fill="#9e4435">排水ポンプ停止</text>
+<g font-size="19"><path d="M45 511h54" stroke="#20738e" stroke-width="3" marker-end="url(#blue)"/><text x="114" y="517">降雨・蒸発</text><path d="M320 511h54" stroke="#55784c" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#green)"/><text x="391" y="517">推定流入経路（未確認）</text><path d="M730 511h54" stroke="#67736e" stroke-width="3" stroke-dasharray="8 6"/><text x="797" y="517">停止した排水経路</text></g>
+<text x="44" y="565" font-size="17" fill="#62716b">※ 距離・標高・水位・施設配置は実測ではない。流入量や個別の水路接続は未確認。</text>
+</g></svg>

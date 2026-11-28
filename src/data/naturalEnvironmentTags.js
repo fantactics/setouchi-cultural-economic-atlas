@@ -63,6 +63,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
+  'kashino-sunken-pension-village':['地下水','潮汐','洪水'],
   'salt-fields-fuel-supply-landscape':['少雨','日照','土壌'],
   'salt-fuel-pine-forests':['少雨','地質','土壌'],
   'nada-fushimi-watermill-rice-polishing':['断層','隆起','急流'],

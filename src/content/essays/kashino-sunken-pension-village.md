@@ -4,13 +4,13 @@ part: "土地は、何度でも使い直される"
 title: "海に戻ったのではない。ポンプが止まり、ペンションが沈んだ"
 subtitle: "牛窓・鹿忍の塩田跡に、水面から屋根だけが残る理由"
 cities: ["牛窓","鹿忍","瀬戸内市"]
-keywords: ["鹿忍グリーンファーム","水没ペンション村","牛窓","鹿忍塩田","入浜式塩田","排水ポンプ","廃墟","土地利用","塩田跡地","錦海塩田","自然と暮らし"]
+keywords: ["鹿忍グリーンファーム","水没ペンション村","牛窓","鹿忍塩田","入浜式塩田","排水ポンプ","廃墟","土地利用","塩田跡地","錦海塩田","自然と暮らし","浸水原因","内水氾濫","地下水","海水浸透","集水域"]
 heroPhotoId: null
 lead: "牛窓の海辺。静かな水面から、丸みを帯びた屋根がいくつも突き出している。水の中に建っているのは、かつて客を迎えていたロッジだ。その向こうには堤防があり、さらに外側に瀬戸内海がある。海と建物の間を堤防が隔てているのに、なぜロッジは水に沈んだのだろう。この風景の始まりは、リゾートの失敗ではなく、塩をつくっていた時代の地面にある。"
 researchLinks: [{"label":"現地空撮・浸水の変遷を確認｜文春オンライン（写真）","href":"https://bunshun.jp/articles/-/54692?page=4"},{"label":"現況を確認｜FNN（2026年11月取材映像）","href":"https://www.fnn.jp/articles/-/1145282"},{"label":"対照編｜錦海塩田はなぜ太陽光発電所になったのか","href":"/setouchi-cultural-economic-atlas/book/kinkai-salt-field-to-solar/"},{"label":"自然条件編｜長浜・錦海の二つの堤防","href":"/setouchi-cultural-economic-atlas/book/ushimado-nagahama-kinkai-two-reclaimed-landscapes/"}]
-openQuestions: ["鹿忍塩田の区画と現在の水没区域を過去の航空写真で正確に重ねられるか","施設の開業・閉鎖と排水ポンプの停止時期を一次資料で特定できるか","水質、維持管理費用、地権者と行政の協議状況を最新資料で確かめられるか"]
-provisionalConclusion: "鹿忍の水没は海への自然回帰ではなく、塩田由来の低地における排水管理が途絶えた結果。周囲の暮らしと私有地の管理という課題も残っている。錦海の公有地取得・太陽光発電とは異なる経路であり、土地利用後の責任の持続という共通の論点を示す。"
-sources: [{"id":1,"title":"旧牛窓町町勢要覧資料編（平成14年度版）｜鹿忍塩田廃止の記録","publisher":"牛窓町（瀬戸内市公文書）","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/106594.pdf"},{"id":2,"title":"瀬戸内海沿岸に突然現れる「水没ペンション村」（2022年6月4日、全4頁）","publisher":"文春オンライン／Drone Japan","url":"https://bunshun.jp/articles/-/54692?page=4"},{"id":3,"title":"“廃墟ペンション村”が大規模水没（2026年11月3日）","publisher":"FNNプライムオンライン","url":"https://www.fnn.jp/articles/-/1145282"},{"id":4,"title":"令和6年第2回定例会議決結果｜鹿忍地区旧塩田跡地の悪臭改善請願","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/site/setouchishigikai/140382.html"},{"id":5,"title":"錦海塩田跡地について｜市が取得した経緯と排水ポンプ","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/soshiki/21/3995.html"},{"id":6,"title":"廃墟化して水没、野生動物が集まる（2026年10月29日）","publisher":"東洋経済オンライン","url":"https://toyokeizai.net/articles/-/962550"}]
+openQuestions: ["鹿忍塩田の区画と現在の水没区域を過去の航空写真で正確に重ねられるか","施設の開業・閉鎖と排水ポンプの停止時期を一次資料で特定できるか","水質、維持管理費用、地権者と行政の協議状況を最新資料で確かめられるか","旧塩田に接続する水路・樋門と集水域の特定","水位・塩分・潮位連動の観測と海水浸透流入量の確認"]
+provisionalConclusion: "鹿忍の水没は塩田由来の低地で排水管理が途絶えた結果。敷地への降雨のほか、後背地や海側からの流入が想定されるが、個々の経路・量は未確認。土地利用後の水管理という課題を錦海塩田と対照する。"
+sources: [{"id":1,"title":"旧牛窓町町勢要覧資料編（平成14年度版）｜鹿忍塩田廃止の記録","publisher":"牛窓町（瀬戸内市公文書）","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/106594.pdf"},{"id":2,"title":"瀬戸内海沿岸に突然現れる「水没ペンション村」（2022年6月4日、全4頁）","publisher":"文春オンライン／Drone Japan","url":"https://bunshun.jp/articles/-/54692?page=4"},{"id":3,"title":"“廃墟ペンション村”が大規模水没（2026年11月3日）","publisher":"FNNプライムオンライン","url":"https://www.fnn.jp/articles/-/1145282"},{"id":4,"title":"令和6年第2回定例会議決結果｜鹿忍地区旧塩田跡地の悪臭改善請願","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/site/setouchishigikai/140382.html"},{"id":5,"title":"錦海塩田跡地について｜市が取得した経緯と排水ポンプ","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/soshiki/21/3995.html"},{"id":6,"title":"廃墟化して水没、野生動物が集まる（2026年10月29日）","publisher":"東洋経済オンライン","url":"https://toyokeizai.net/articles/-/962550"},{"id":7,"title":"牛窓町鹿忍地域 内水ハザードマップ（2011年台風12号の浸水実績）","publisher":"瀬戸内市 下水道課","url":"https://www.city.setouchi.lg.jp/soshiki/35/3412.html"},{"id":8,"title":"議会だより せとうち市 Vol.35（2013年9月1日）14頁｜鹿忍地区の低地帯浸水","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/102720.pdf"},{"id":9,"title":"錦海塩田跡地活用基本構想（2012年6月）第3章｜地盤高と海水流入","publisher":"錦海塩田跡地活用検討委員会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/107699.pdf"},{"id":10,"title":"瀬戸内Kirei太陽光発電所建設における「錦海ハビタット」としての湿地再生（2021年10月）","publisher":"日本建設機械施工協会『建設機械施工』73巻10号","url":"https://jcmanet.or.jp/bunken/wp-content/uploads/2021/2021-10.pdf"}]
 migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-village/"}
 ---
 ## 水面に屋根が残る、海辺のリゾート跡
@@ -37,7 +37,30 @@ migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-
 
 2026年11月のFNNは、排水ポンプの故障によって**2013年ごろから**水が増えたと伝えている。管理停止や故障の正確な時期には資料間で幅があり、ある一日に突然水没したと断定はできない。確かなのは、排水という仕事が続かなくなったあと、年月をかけて水面が建物を覆っていったことだ。 [2](#source-2) [3](#source-3)
 
-水がたまるのは、かつて海だった低い土地だからである。ただし、いま見える水面を、海岸が自然に戻った姿とは呼べない。外海とは堤防で隔てられ、雨水などが滞留した水域であり、かつての潮の干満が戻ってきたわけではない。 [2](#source-2) [3](#source-3)
+いま見える水面は、外海と堤防で隔てられている。かつての潮の干満がそのまま戻ってきたのではない。 [2](#source-2) [3](#source-3)
+
+## 水は、海からも山からも
+
+水没ペンション村にたまる水は、どこから来るのだろう。
+
+地図を見ると、鹿忍の集落は北・西・東を丘陵に囲まれ、その南に低地が開けている。山に降った雨は地表を流れ、あるいは地中にしみ込み、低い土地へ向かう。旧塩田には、敷地に直接降った雨だけでなく、こうした後背地からの水も流れ込む可能性がある。
+
+瀬戸内市の内水ハザードマップには、2011年の台風12号で周辺の住宅地や農地が浸水したことが記録されている。川の氾濫ではなく、排水路の能力を超えた雨水による浸水だった。2013年の市議会でも、小向川水系の浸水や鹿忍の東西を一体とした排水対策が議論された。旧塩田の周辺には、もともと雨水が集まり、排水に苦労する低地が広がっていたのである。 [7](#source-7) [8](#source-8)
+
+しかも、水は山側からだけ来るとは限らない。堤防は海と陸を隔てるが、堤防やその基礎地盤の遮水性が十分でなければ、水位の高い海側から低い土地へ海水がしみ込む。
+
+近隣の錦海塩田跡地では、2012年の市の資料に、堤体底部から一日約三万立方メートルの海水が流入していたことが記されている。そこには周辺からの雨水や生活排水も集まっていた。鹿忍でも、同じように海側から水が供給されている可能性を考えることができる。ただし、この数字は錦海のもので、鹿忍における流入量や経路を示すものではない。 [9](#source-9) [10](#source-10)
+
+<figure class="kashino-water-diagram">
+  <div class="kashino-water-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/kashino-water-balance.svg" alt="鹿忍旧塩田の水循環の推定断面。直接降雨、丘陵からの表流水と地下水、海側からの浸透流入、蒸発、停止した排水ポンプを示す。敷地外からの流入経路は未確認。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="kashino-water-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span><strong>SETOUCHI ATLAS独自の推定。</strong> 鹿忍の地形・内水浸水実績・近隣の錦海塩田の資料に基づく模式図。破線は鹿忍で未確認の流入経路。距離・標高・水位・堤防やポンプの位置は実測ではない。資料：[7] [8] [9] [10]。</figcaption>
+</figure>
+
+瀬戸内は雨が少なく、水が蒸発しやすい。塩づくりには好都合な気候だった。それでも、水の集まる面積が広ければ、敷地内で蒸発する量を上回る水が供給されることがある。海水の浸透があれば、雨の降らない日にも水が入ることになる。
+
+塩田跡地をリゾートとして使うには、このような水を排出し、低地を乾いた状態に保つ必要があった。ポンプが止まれば、流入と蒸発、自然排水が釣り合う水位まで水がたまり得る。
 
 ## 鳥が休む水辺で、人は暮らしている
 
