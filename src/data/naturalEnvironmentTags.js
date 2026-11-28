@@ -63,6 +63,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
+  'salt-fuel-pine-forests':['少雨','地質','土壌'],
   'nada-fushimi-watermill-rice-polishing':['断層','隆起','急流'],
   'busshozan-onsen-buried-volcano':['火山','温泉','地下水'],
   'dogo-onsen-earthquakes-and-yukito':['温泉','断層','地殻変動'],

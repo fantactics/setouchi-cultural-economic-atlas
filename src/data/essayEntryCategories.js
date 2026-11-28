@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'salt-fuel-pine-forests': ['industry','sea'],
   'nada-fushimi-watermill-rice-polishing': ['food','industry','urban'],
   'busshozan-onsen-buried-volcano': ['tourism','townscape','urban'],
   'dogo-onsen-earthquakes-and-yukito': ['townscape','tourism'],
