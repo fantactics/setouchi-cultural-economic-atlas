@@ -58,6 +58,13 @@ migration: {"status":"native-editorial","publicUrl":"/book/busshozan-onsen-burie
 
 だが、温泉を営むには利用できる水量だった。 [1](#source-1) [2](#source-2) [3](#source-3)
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/busshozan-crater-groundwater.svg" alt="高松平野の地下には幅約4キロメートル、深さ千数百メートルと推定される陥没構造があり、凝灰岩などで埋まっている。凝灰岩の微小空隙の水と岩盤の割れ目を流れる水を対比し、地下水調査の揚水量が限られる理由を示す。温泉井は深さ1750メートルだが地層との位置関係や熱源は未確定。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。高松クレーターの推定規模と、凝灰岩の空隙に含まれる水・岩盤の割れ目を流れる水の違いを整理。揚水量はクレーターの地下水調査の実績であり、仏生山温泉そのものの揚湯量ではない。地質断面・水の分布は実測の再現ではない。資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-3">[3]</a> <a href="#source-4">[4]</a> <a href="#source-5">[5]</a>。</figcaption>
+</figure>
+
 ## 父は温泉を掘り、息子は温泉を設計した
 
 岡昇平の父親は、以前から温泉を掘りたいと考えていた。

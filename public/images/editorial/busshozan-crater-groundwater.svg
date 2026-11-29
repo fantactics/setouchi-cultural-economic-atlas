@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc"><title id="title">仏生山：地下に水があっても、汲める量は限られる</title><desc id="desc">高松平野の地下には幅約4キロメートル、深さ千数百メートルと推定される陥没構造があり、凝灰岩などで埋まっている。凝灰岩の微小空隙の水と岩盤の割れ目を流れる水を対比し、地下水調査の揚水量が限られる理由を示す。温泉井は深さ1750メートルだが地層との位置関係や熱源は未確定。</desc><defs><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#557759"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#267c9d"/></marker><marker id="gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a87943"/></marker><marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66746f"/></marker><pattern id="rock" width="30" height="22" patternUnits="userSpaceOnUse"><path d="M4 6l5 3m10 9l4-5m-5-9l-3 2" stroke="#ae9f84" stroke-width="1.5" opacity=".65"/></pattern><pattern id="pores" width="32" height="28" patternUnits="userSpaceOnUse"><circle cx="8" cy="7" r="2.5" fill="#5c9db5"/><circle cx="25" cy="20" r="2.2" fill="#5c9db5"/></pattern></defs><rect width="1120" height="600" rx="18" fill="#fafaf5"/><g font-family="sans-serif"><text x="34" y="49" font-size="30" font-weight="700" fill="#30433d" text-anchor="start">仏生山：地下に水があっても、汲める量は限られる</text><text x="34" y="82" font-size="19" font-weight="400" fill="#63746a" text-anchor="start">SETOUCHI ATLAS｜独自の模式図</text>
+<rect x="34" y="111" width="1052" height="270" rx="12" fill="#edf2ee" stroke="#d3dbd0"/>
+<text x="52" y="145" font-size="25" font-weight="700" fill="#30433d" text-anchor="start">1　高松平野に埋もれた陥没構造</text>
+<path d="M56 200H1064V358H56Z" fill="#d0bfa2"/>
+<path d="M56 200H1064V358H56Z" fill="url(#rock)"/>
+<path d="M180 200Q235 334 550 343Q866 334 920 200Z" fill="#c9b5a0" stroke="#9d8b72" stroke-width="3"/>
+<path d="M180 200Q235 334 550 343Q866 334 920 200Z" fill="url(#pores)"/>
+<path d="M56 200H1064" stroke="#819571" stroke-width="4"/>
+<path d="M180 174H920M180 166V182M920 166V182" stroke="#66746f" stroke-width="2"/>
+<text x="550" y="168" font-size="20" font-weight="700" fill="#52665f" text-anchor="middle">直径 約4km（推定）</text>
+<text x="550" y="246" font-size="24" font-weight="700" fill="#5f5143" text-anchor="middle">凝灰岩・凝灰角礫岩など</text>
+<text x="550" y="275" font-size="19" font-weight="400" fill="#5f5143" text-anchor="middle">火山活動に由来する堆積物</text>
+<text x="72" y="313" font-size="20" font-weight="700" fill="#6b563c" text-anchor="start">周囲の岩盤</text>
+<text x="550" y="321" font-size="20" font-weight="700" fill="#5f5143" text-anchor="middle">深さ 千数百m（推定）</text>
+<path d="M950 218V344M943 218H957M943 344H957" stroke="#66746f" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1054" y="366" font-size="16" font-weight="400" fill="#63746a" text-anchor="end">※断面は概念図</text>
+<rect x="34" y="393" width="510" height="147" rx="12" fill="#f1ece1" stroke="#d3dbd0"/>
+<text x="52" y="423" font-size="23" font-weight="700" fill="#30433d" text-anchor="start">2　凝灰岩の微小な空隙</text>
+<rect x="52" y="439" width="151" height="82" rx="5" fill="#d2c2a9"/>
+<rect x="52" y="439" width="151" height="82" rx="5" fill="url(#pores)"/>
+<text x="221" y="468" font-size="20" font-weight="700" fill="#6b563c" text-anchor="start">水を含むが、取り出しにくい</text><text x="221" y="497" font-size="19" font-weight="400" fill="#6b563c" text-anchor="start">大きな地底湖ではない</text>
+<rect x="558" y="393" width="528" height="147" rx="12" fill="#e8f0ef" stroke="#d3dbd0"/>
+<text x="576" y="423" font-size="23" font-weight="700" fill="#30433d" text-anchor="start">3　岩盤の割れ目を流れる水</text>
+<rect x="576" y="439" width="140" height="82" rx="5" fill="#cbbfa6"/>
+<path d="M590 521L630 486L648 486L686 439" stroke="#5299b5" stroke-width="8" fill="none"/>
+<path d="M605 508L630 486L648 486L674 453" stroke="#267c9d" stroke-width="3" fill="none"  stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="730" y="460" font-size="19" font-weight="700" fill="#285d70" text-anchor="start">地下水調査の揚水実績</text><text x="730" y="489" font-size="24" font-weight="700" fill="#285d70" text-anchor="start">100〜150 t/日程度</text><text x="730" y="516" font-size="18" font-weight="400" fill="#285d70" text-anchor="start">都市水源には不足</text>
+<text x="34" y="570" font-size="16" font-weight="400" fill="#63746a" text-anchor="start">※ 井戸ごとの実際の地層・取水位置は示さない。仏生山温泉の掘削深度は1,750m。固有の熱源・水の起源は未特定。</text></g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc"><title id="title">道後温泉：地震が湯を止める仕組み</title><desc id="desc">通常時は岩盤の割れ目を通って温泉水が上昇する。1946年南海地震時には岩盤の体積膨張に伴う水圧低下で源泉水位が約14メートル低下し、自噴が停止したと考えられる。水位は約3か月で回復した。地質断面と割れ目の形は概念的なもの。</desc><defs><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#557759"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#267c9d"/></marker><marker id="gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a87943"/></marker><marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66746f"/></marker><pattern id="rock" width="30" height="22" patternUnits="userSpaceOnUse"><path d="M4 6l5 3m10 9l4-5m-5-9l-3 2" stroke="#ae9f84" stroke-width="1.5" opacity=".65"/></pattern><pattern id="pores" width="32" height="28" patternUnits="userSpaceOnUse"><circle cx="8" cy="7" r="2.5" fill="#5c9db5"/><circle cx="25" cy="20" r="2.2" fill="#5c9db5"/></pattern></defs><rect width="1120" height="600" rx="18" fill="#fafaf5"/><g font-family="sans-serif"><text x="34" y="49" font-size="30" font-weight="700" fill="#30433d" text-anchor="start">道後温泉：地震が湯を止める仕組み</text><text x="34" y="82" font-size="19" font-weight="400" fill="#63746a" text-anchor="start">SETOUCHI ATLAS｜独自の模式図</text><rect x="34" y="111" width="512" height="350" rx="12" fill="#edf2ee" stroke="#d3dbd0"/>
+<text x="54" y="146" font-size="24" font-weight="700" fill="#30433d" text-anchor="start">通常時｜水圧で湯が上昇する</text>
+<path d="M49 216H531V443H49Z" fill="#d5c7ad"/>
+<path d="M49 216H531V443H49Z" fill="url(#rock)"/>
+<path d="M49 216H531" stroke="#829472" stroke-width="3"/>
+<path d="M126 443L239 347L328 284L410 216" stroke="#a09278" stroke-width="32" opacity=".55" fill="none"/>
+<path d="M126 443L239 347L328 284L410 216" stroke="#527e8c" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M149 421L241 343L327 282L400 219" stroke="#267c9d" stroke-width="5" fill="none"  stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="394" y="186" width="47" height="30" rx="3" fill="#fffdf7" stroke="#7d9a8a"/>
+<path d="M408 195V222H424V195" stroke="#5e7168" stroke-width="2.5" fill="#f5f7f0"/>
+<path d="M411 196H421V222H411Z" fill="#589db9"/>
+<path d="M416 194V164" stroke="#267c9d" stroke-width="3" fill="none"  stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="276" y="400" font-size="21" font-weight="700" fill="#286f88" text-anchor="middle">温められた地下水</text>
+<text x="66" y="247" font-size="21" font-weight="700" fill="#6b563c" text-anchor="start">花崗岩</text>
+<text x="74" y="299" font-size="19" font-weight="700" fill="#52675d" text-anchor="start">断層・岩盤の割れ目</text>
+<text x="468" y="202" font-size="18" font-weight="700" fill="#286f88" text-anchor="start">源泉</text>
+<text x="54" y="435" font-size="17" font-weight="400" fill="#63746a" text-anchor="start">熱源・水の起源は未特定</text><rect x="572" y="111" width="512" height="350" rx="12" fill="#edf2ee" stroke="#d3dbd0"/>
+<text x="592" y="146" font-size="24" font-weight="700" fill="#30433d" text-anchor="start">地震時｜水圧低下で湯が止まる</text>
+<path d="M587 216H1069V443H587Z" fill="#d5c7ad"/>
+<path d="M587 216H1069V443H587Z" fill="url(#rock)"/>
+<path d="M587 216H1069" stroke="#829472" stroke-width="3"/>
+<path d="M664 443L777 347L866 284L948 216" stroke="#a09278" stroke-width="32" opacity=".55" fill="none"/>
+<path d="M664 443L777 347L866 284L948 216" stroke="#527e8c" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<path d="M687 421L779 343L865 282" stroke="#267c9d" stroke-width="5" fill="none" stroke-dasharray="8 7" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="932" y="186" width="47" height="30" rx="3" fill="#fffdf7" stroke="#7d9a8a"/>
+<path d="M946 195V323H962V195" stroke="#5e7168" stroke-width="2.5" fill="#f5f7f0"/>
+<path d="M949 302H959V323H949Z" fill="#589db9"/>
+<path d="M994 218V299" stroke="#66746f" stroke-width="3" fill="none" stroke-dasharray="8 7" stroke-linecap="round" marker-end="url(#gray)"/>
+<text x="987" y="272" font-size="17" font-weight="700" fill="#58665e" text-anchor="end">水位</text>
+<text x="986" y="295" font-size="17" font-weight="700" fill="#58665e" text-anchor="end">低下</text>
+<path d="M771 366H714" stroke="#a87943" stroke-width="3" fill="none"  stroke-linecap="round" marker-end="url(#gold)"/><path d="M826 366H883" stroke="#a87943" stroke-width="3" fill="none"  stroke-linecap="round" marker-end="url(#gold)"/>
+<text x="811" y="404" font-size="20" font-weight="700" fill="#946836" text-anchor="middle">岩盤のわずかな体積膨張</text>
+<text x="604" y="247" font-size="21" font-weight="700" fill="#6b563c" text-anchor="start">花崗岩</text>
+<text x="612" y="299" font-size="19" font-weight="700" fill="#52675d" text-anchor="start">断層・岩盤の割れ目</text>
+<text x="1006" y="202" font-size="18" font-weight="700" fill="#286f88" text-anchor="start">源泉</text>
+<text x="592" y="435" font-size="17" font-weight="400" fill="#63746a" text-anchor="start">水圧の低下は解釈モデル</text>
+<rect x="34" y="476" width="1052" height="66" rx="12" fill="#e3edf0" stroke="#d3dbd0"/>
+<text x="53" y="504" font-size="21" font-weight="700" fill="#285d70" text-anchor="start">1946年の南海地震</text><text x="333" y="504" font-size="24" font-weight="700" fill="#285d70" text-anchor="start">源泉水位 約14m低下</text><path d="M622 510H685" stroke="#267c9d" stroke-width="4" fill="none"  stroke-linecap="round" marker-end="url(#blue)"/><text x="707" y="504" font-size="23" font-weight="700" fill="#285d70" text-anchor="start">約3か月で元の水位へ</text>
+<text x="53" y="528" font-size="16" font-weight="400" fill="#536b72" text-anchor="start">観測記録に基づく。</text>
+<text x="34" y="573" font-size="16" font-weight="400" fill="#63746a" text-anchor="start">※ 1946年の水位変化の説明モデル。断層の傾斜・深さ・水位差の描画は縮尺によらない。現在の揚湯設備の図ではない。</text></g></svg>

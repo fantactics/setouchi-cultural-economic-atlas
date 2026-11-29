@@ -49,6 +49,13 @@ migration: {"status":"native-editorial","publicUrl":"/book/dogo-onsen-earthquake
 
 温泉そのものが失われたのではなく、湯を地表まで押し上げる力が弱まったと考えられるのだ。
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/dogo-earthquake-water-pressure.svg" alt="通常時は岩盤の割れ目を通って温泉水が上昇する。1946年南海地震時には岩盤の体積膨張に伴う水圧低下で源泉水位が約14メートル低下し、自噴が停止したと考えられる。水位は約3か月で回復した。地質断面と割れ目の形は概念的なもの。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。昭和南海地震に伴う源泉水位の低下と回復の観測、岩盤の体積ひずみによる水圧変化の説明モデルを整理した。実際の地質断面や当時の源泉設備を復元したものではない。資料：<a href="#source-3">[3]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a>。</figcaption>
+</figure>
+
 ## 湯を求めて、冬の海に入った人々
 
 湯神社の伝承によれば、宝永地震で温泉が止まったとき、人々は神社に湯の復活を祈った。翌年に温泉が湧き始めると、その日を記念して湯祈祷が行われるようになった。 [1](#source-1)
