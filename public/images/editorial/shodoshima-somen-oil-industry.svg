@@ -13,16 +13,16 @@
 <path d="M797 233H831" stroke="#557759" stroke-width="4" fill="none"  stroke-linecap="round" marker-end="url(#green)"/>
 <rect x="838" y="169" width="229" height="127" rx="12" fill="#e1ebd9" stroke="#d3dbd0"/><text x="952" y="213" font-size="23" font-weight="700" fill="#476847" text-anchor="middle">天日干し</text><text x="952" y="241" font-size="19" font-weight="400" fill="#476847" text-anchor="middle">冬の寒風・少雨</text>
 <path d="M874 258H1031M883 258v26m12-26v26m12-26v26m12-26v26m12-26v26m12-26v26m12-26v26m12-26v26m12-26v26m12-26v26m12-26v26m12-26v26" stroke="#c4b58d" stroke-width="2"/>
-<text x="52" y="335" font-size="20" font-weight="700" fill="#30433d" text-anchor="start">農閑期の手仕事　／　水は生地づくりや製粉に、少雨・寒風は乾燥に生かされる。</text>
+<text x="52" y="335" font-size="20" font-weight="700" fill="#30433d" text-anchor="start">水：生地づくり・製粉にも活用</text>
 <rect x="34" y="380" width="1052" height="160" rx="12" fill="#edf3f2" stroke="#d3dbd0"/>
 <text x="52" y="413" font-size="25" font-weight="700" fill="#30433d" text-anchor="start">2　製麺の需要が、もう一つの産業を育てる</text>
 <rect x="52" y="432" width="178" height="75" rx="12" fill="#e3ead5" stroke="#d3dbd0"/><text x="141" y="464" font-size="21" font-weight="700" fill="#476847" text-anchor="middle">島内のごま</text><text x="141" y="489" font-size="16" font-weight="400" fill="#476847" text-anchor="middle">かつての原料</text>
 <path d="M235 470H276" stroke="#a87943" stroke-width="4" fill="none"  stroke-linecap="round" marker-end="url(#gold)"/>
 <rect x="283" y="432" width="224" height="75" rx="12" fill="#f2e5cd" stroke="#d3dbd0"/><text x="395" y="463" font-size="23" font-weight="700" fill="#946836" text-anchor="middle">製油業</text><text x="395" y="489" font-size="17" font-weight="400" fill="#946836" text-anchor="middle">1858年　角屋創業</text>
 <path d="M507 447H652V301" stroke="#a87943" stroke-width="4" fill="none"  stroke-linecap="round" marker-end="url(#gold)"/>
-<text x="523" y="407" font-size="19" font-weight="700" fill="#946836" text-anchor="start">油の供給</text>
+<text x="540" y="350" font-size="19" font-weight="700" fill="#946836" text-anchor="start">油の供給</text>
 <path d="M703 304V430H513" stroke="#557759" stroke-width="3" fill="none" stroke-dasharray="8 7" stroke-linecap="round" marker-end="url(#green)"/>
-<text x="717" y="420" font-size="19" font-weight="700" fill="#476847" text-anchor="start">油の需要</text>
+<text x="718" y="350" font-size="19" font-weight="700" fill="#476847" text-anchor="start">油の需要</text>
 <path d="M512 482H752" stroke="#a87943" stroke-width="4" fill="none"  stroke-linecap="round" marker-end="url(#gold)"/>
 <rect x="759" y="432" width="307" height="75" rx="12" fill="#dce9ef" stroke="#d3dbd0"/><text x="912" y="460" font-size="21" font-weight="700" fill="#286f88" text-anchor="middle">土庄港の工場・島外市場</text><text x="912" y="488" font-size="16" font-weight="400" fill="#286f88" text-anchor="middle">1961年　新工場へ／原料は海外にも</text>
 <text x="34" y="570" font-size="17" font-weight="400" fill="#63746a" text-anchor="start">※ 実際の工場位置・生産量・取引比率は示していない。破線は需要の関係、実線は工程・原料の流れ。</text></g></svg>
