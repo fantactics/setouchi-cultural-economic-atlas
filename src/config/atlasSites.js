@@ -13,10 +13,12 @@ export const atlasSites = {
       { label: '一覧', path: 'book/' },
       { label: '地名から', path: 'places/' },
       { label: '自然条件から', path: 'book/nature/' },
-      { label: '文化・風習から', path: 'book/culture/' }
+      { label: '文化・風習から', path: 'book/culture/' },
+      { label: '図解', path: 'diagrams/' }
     ],
     footer: [
       { label: 'このサイトについて', path: 'about/' },
+      { label: '図解で読み解く瀬戸内', path: 'diagrams/' },
       { label: '調査と研究ノート', path: 'chapters/' }
     ]
   },

@@ -36,6 +36,14 @@ assert.ok(existsSync(path.join(dist, 'book', onomichiSlug, 'index.html')), 'Onom
 assert.ok(urls.some((url) => url.includes(`/book/${onomichiSlug}/`)), 'Onomichi essay missing from sitemap');
 assert.ok(urls.some((url) => url.includes('/book/')), 'The essay index must be included');
 assert.ok(urls.some((url)=>url.includes('/chapters/')), 'Research and methods index must be included');
+assert.ok(urls.some(url=>url.endsWith('/diagrams/')), 'Diagram gallery must be indexed');
+const gallery=read('diagrams/index.html');
+assert.ok(gallery.includes('図解で読み解く瀬戸内'));
+for(const match of gallery.matchAll(/<img[^>]+src="([^"]+\.svg)"/g)){
+  const relative=match[1].replace('/setouchi-cultural-economic-atlas/','');
+  if(relative.startsWith('images/'))assert.ok(existsSync(path.join(dist,relative)),'Missing gallery image '+relative);
+}
+for(const match of gallery.matchAll(/href="\/setouchi-cultural-economic-atlas\/book\/([^/"]+)\/"/g))assert.ok(existsSync(path.join(dist,'book',match[1],'index.html')),'Missing gallery essay '+match[1]);
 for(const oldPath of ['methodology','editorial-methodology','research-workflow']){
   assert.ok(!urls.some((url)=>url.includes('/'+oldPath+'/')), 'Internal or retired page must not be indexed: '+oldPath);
 }

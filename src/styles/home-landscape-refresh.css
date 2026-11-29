@@ -121,3 +121,11 @@
   .visual-home .visual-home-trail-copy{padding:13px 16px}
   .visual-home .visual-home-trail-copy>span{min-height:0}
 }
+
+/* Original diagrams are the third visual entry point beside photos and essays. */
+.visual-home .visual-home-diagram-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.visual-home .visual-home-diagram-grid a{display:block;min-width:0;border:1px solid #dce5db;border-radius:12px;overflow:hidden;background:#fffdf8;color:#315c4d;text-decoration:none}
+.visual-home .visual-home-diagram-grid img{display:block;width:100%;height:auto;aspect-ratio:1120/600;object-fit:contain;background:#fafaf5}
+.visual-home .visual-home-diagram-grid strong{display:block;padding:11px 12px;font-size:.9rem;line-height:1.5}
+.visual-home .visual-home-diagram-grid a:hover strong{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:660px){.visual-home .visual-home-diagram-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.visual-home .visual-home-diagram-grid a:first-child{grid-column:1/-1}.visual-home .visual-home-diagram-grid strong{padding:9px 10px;font-size:.8rem}}

@@ -200,6 +200,20 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
       </div>
     </section>
 
+    <section class="visual-home-section visual-home-diagrams" aria-labelledby="visual-home-diagrams-title">
+      <div class="visual-home-heading">
+        <div><p class="visual-home-eyebrow">ILLUSTRATED ATLAS</p><h2 id="visual-home-diagrams-title">図解で読み解く瀬戸内</h2><p>目に見える風景の奥にある仕組みを、独自の模式図で。</p></div>
+        <a href="/setouchi-cultural-economic-atlas/diagrams/">すべての図解を見る <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="visual-home-diagram-grid">
+        {[
+          ['kashino-water-balance.svg','水没ペンション村の水収支','鹿忍の水はどこから？'],
+          ['salt-pine-regeneration.svg','製塩業とマツ林の更新','塩田と山のマツ林'],
+          ['kurushima-tide-navigation.svg','順中逆西の航法','潮向きで変わる航路']
+        ].map(([file,alt,label])=><a href="/setouchi-cultural-economic-atlas/diagrams/"><img src={'/setouchi-cultural-economic-atlas/images/editorial/'+file} alt={alt} width="1120" height="600" loading="lazy" decoding="async" /><strong>{label}</strong></a>)}
+      </div>
+    </section>
+
     <nav class="visual-home-explore" aria-label="エッセイを探す">
       <a href="/setouchi-cultural-economic-atlas/book/nature/">
         <span class="visual-home-explore-symbol" aria-hidden="true">◌</span>
