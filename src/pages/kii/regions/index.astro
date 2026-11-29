@@ -8,8 +8,8 @@ import '../../../styles/kii-discovery.css';
 const site=atlasSites.kii;
 // Each published essay belongs to a real destination; do not expose empty regions.
 const destinations=[
-  {name:'那智勝浦',description:'滝と信仰の風景',slugs:['nachi-waterfall-where-rock-meets-faith']},
-  {name:'白浜',description:'白い砂浜と観光の風景',slugs:['shirarahama-white-sand-across-the-sea']},
+  {name:'那智勝浦',description:'滝と信仰の風景',slugs:['nachi-waterfall-where-rock-meets-faith','nankai-trough-hot-springs']},
+  {name:'白浜',description:'白い砂浜と観光の風景',slugs:['shirarahama-white-sand-across-the-sea','nankai-trough-hot-springs']},
   {name:'有田',description:'みかん山と石積みの風景',slugs:['arida-mikan-climbs-the-hillside']},
   {name:'熊野本宮',description:'川湯温泉と山あいの川',slugs:['kawayu-hot-spring-river-as-a-bath']},
   {name:'十津川',description:'深い谷と郷士たちの歴史',slugs:['totsukawa-mountain-villages-and-tenchugumi']},
@@ -127,6 +127,7 @@ const sideStories=[
       </div>)}
     </section>
 
+    <section class="kii-places-directory" aria-label="複数の地域をめぐるエッセイ"><h3>白浜・那智勝浦をめぐるエッセイ</h3><ul>{kiiArticles.filter(a=>a.slug==='nankai-trough-hot-springs').map(a=><li><a href={`${site.basePath}book/${a.slug}/`}>{a.title}</a></li>)}</ul></section>
     <div class="kii-places-map" id="kii-places-map">
       <AtlasRegionMap
         places={mapPins}
