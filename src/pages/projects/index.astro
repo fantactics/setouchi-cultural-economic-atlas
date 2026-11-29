@@ -1,151 +1,157 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { photoEvidence } from '../../data/photoEvidence.js';
-
+import { atlasSites } from '../../config/atlasSites.js';
 const photoById=Object.fromEntries(photoEvidence.map((photo)=>[photo.id,photo]));
 const heroPhoto=photoById['photo-imabari-kurushima'] || photoEvidence[0];
-const projectPhotos=[
-  photoById['photo-ako-salt-terrace'],
-  photoById['photo-yanai-whitewall'],
-  photoById['photo-niihama-main-port'],
-  photoById['photo-shodoshima-olive-sea']
-].filter(Boolean);
+const base=atlasSites.setouchi.basePath;
+const examples=[
+  {place:'牛窓・鹿忍',title:'なぜ、リゾートが水没したのか',field:'土地利用 × 水文学',slug:'kashino-sunken-pension-village',file:'kashino-water-balance.svg',alt:'後背地、旧塩田、海、堤防と水の移動を示す概念断面図',text:'旧塩田という土地の来歴と排水の仕組みを読み解く。風景から、土地利用の条件と維持管理の課題を考える。'},
+  {place:'児島',title:'原料が変わっても、なぜ産業は残ったのか',field:'自然条件 × 産業史',slug:'kojima-from-cotton-to-jeans',file:'kojima-cotton-textile-transition.svg',alt:'干拓地の綿花栽培と繊維産業の展開を示す模式図',text:'干拓地の綿花から、足袋・学生服・ジーンズへ。資源そのものより、土地に蓄積された技術や工程に目を向ける。'},
+  {place:'日生諸島',title:'人口の似た島で、なぜ排水処理が異なるのか',field:'居住形態 × 公共インフラ',slug:'kojima-island-infrastructure-per-capita',file:'hinase-islands-wastewater-systems.svg',alt:'大多府島の集合処理と鴻島の個別処理の比較図',text:'定住人口だけでは説明できないインフラの違いを、住宅の分布や既存施設、維持管理の観点から考える。'}
+];
+const outputs=[
+  ['01','地域の成り立ちを調べる','地形、気候、植生、水、歴史、交通、産業、信仰や食文化を横断して、地域の特徴と形成過程を整理します。'],
+  ['02','地域資源を読み直す','名所や文化財だけでなく、水路、農地、港、工場、日常の暮らしにも目を向け、それらの関係から地域の個性を見いだします。'],
+  ['03','地域の物語を編む','何があるかを紹介するだけではなく、なぜそこにあるのかを伝えるエッセイや特集、地域を巡る読書・旅のテーマを設計します。'],
+  ['04','仕組みを図解する','地形の断面、資源の循環、産業連関、都市の変遷を、地図・写真・独自の模式図で理解できる形にします。'],
+  ['05','知識を蓄積し、公開する','エッセイと図解をテーマや地名で結び、出典とともに蓄積するアトラス型のWebメディアとして編集・公開します。'],
+  ['06','次の地域構想に生かす','調査で見えてきた地域の特徴や変化を、観光・文化継承・土地利用・地域産業などの検討材料へ展開します。']
+];
+const process=[
+  ['問いを設定する','現地の風景や地域の課題から、何を知りたいのかを明確にする。'],
+  ['資料と現地を照らし合わせる','地図、統計、行政資料、学術文献、地域史、写真、現地観察を組み合わせる。'],
+  ['分野を越えてつなぐ','自然と人の営みの関係を、空間・時間・他地域との比較を通して考える。'],
+  ['文章と図に編集する','確認された事実と解釈・仮説を区別し、読み手に伝わる形へ編集する。'],
+  ['公開し、育てていく','出典を明らかにし、新しい資料や発見に応じて見直す。']
+];
 ---
-<BaseLayout
-  title="地域アトラスをつくる | SETOUCHI ATLAS"
-  description="地域を調査し、構造化し、地図・写真・文章・データを組み合わせて伝わる形へ編集する地域アトラス型プロジェクト。"
->
+<BaseLayout title="地域アトラスをつくる" description="地域の自然と文化を分野横断的に読み解き、エッセイ・写真・独自の模式図として蓄積する地域アトラス。SETOUCHI ATLASの実例から、観光、文化継承、地域政策、地域産業への活用を紹介します。" image={heroPhoto?.imageUrl} imageAlt={heroPhoto?.alt}>
   <section class="atlas-projects-cover">
     {heroPhoto && <img src={heroPhoto.imageUrl} alt={heroPhoto.alt} fetchpriority="high" />}
     <div class="atlas-projects-cover-scrim"></div>
     <div class="atlas-projects-cover-copy">
       <span>REGIONAL ATLAS PROJECTS</span>
-      <h1>地域を、<br/>調べて、編む。</h1>
-      <p>地域に散在する自然、歴史、産業、文化、交通、食、景観の情報を、単なる資源一覧ではなく、一つの地域像として構造化し、伝わる形へ編集します。</p>
+      <h1>地域アトラスをつくる</h1>
+      <p>地域を知ることから、地域の未来を考える。自然と人の営みをつなぎ、土地の成り立ちを読み解く知的基盤を育てます。</p>
     </div>
-    {heroPhoto && (
-      <div class="atlas-projects-cover-credit">
-        {heroPhoto.title} — Photo: {heroPhoto.author} / <a href={heroPhoto.sourcePage} target="_blank" rel="noreferrer">{heroPhoto.license}</a>
+    {heroPhoto && <div class="atlas-projects-cover-credit">{heroPhoto.title} — Photo: {heroPhoto.author} / <a href={heroPhoto.sourcePage} target="_blank" rel="noreferrer">{heroPhoto.license}</a></div>}
+  </section>
+
+  <div class="regional-atlas-page">
+    <nav class="regional-project-nav" aria-label="このページの目次">
+      <a href="#what">地域アトラスとは</a><a href="#examples">実例を見る</a><a href="#outputs">できること</a><a href="#uses">活用場面</a><a href="#process">制作の進め方</a>
+    </nav>
+    <section class="regional-section" id="what">
+      <p class="regional-kicker">WHAT IS A REGIONAL ATLAS?</p>
+      <h2>地域の情報を集めるだけでなく、地域を理解するために。</h2>
+      <p>観光名所、文化財、産業、自然環境、統計。地域についての情報は、すでにさまざまな場所に蓄積されています。しかし、それらがどのように関わり合い、現在の風景をつくってきたのかは、個々の情報を眺めるだけではわかりません。</p>
+      <p>地域アトラスは、地形や気候、歴史や文化、産業や暮らしを分野横断的に調べ、その土地の成り立ちを一つの地域像として伝える取り組みです。目に見える風景から始め、目に見えない仕組みを読み解き、写真・エッセイ・模式図に編集します。</p>
+      <div class="regional-formula">
+        <p class="atlas-formula" aria-label="LANDSCAPE = (NATURE × CULTURE)^∞">LANDSCAPE = (NATURE × CULTURE)<sup>∞</sup></p>
+        <p>自然が文化を育み、文化が自然を変える。その連鎖は、過去から未来へと続いていく。</p>
       </div>
-    )}
-  </section>
+      <p>その地域が歩んできた時間を知ることは、今ある自然や文化の価値を理解することでもあります。さらに、土地の制約や変化を知ることで、次にどのような選択ができるのかを考える手掛かりにもなります。</p>
+      <a class="regional-text-link" href={base+'about/'}>SETOUCHI ATLASの編集理念を読む ↗</a>
+    </section>
 
-  <section class="section atlas-projects-intro">
-    <div class="atlas-about-eyebrow">WHAT WE DO</div>
-    <h2>Webサイトをつくる前に、地域そのものを読み解く。</h2>
-    <div class="atlas-about-lead-grid">
-      <p>地域の情報発信では、観光資源、文化財、産業、統計、歴史などが分野ごとに整理されることが少なくありません。しかし、情報が増えるだけでは「この地域はどのような場所なのか」が伝わらないことがあります。</p>
-      <p>地域アトラス型のプロジェクトでは、既存資料、統計、地図、写真、現地観察などを横断し、情報の間にある因果関係や継承関係を整理します。そのうえで、地域の特徴を第三者が理解できる構造へ編集します。</p>
-    </div>
-  </section>
-
-  <section class="section atlas-projects-services">
-    <div class="atlas-about-section-head">
-      <div>
-        <div class="atlas-about-eyebrow">SCOPE</div>
-        <h2>対象になる仕事</h2>
+    <section class="regional-section" id="examples">
+      <p class="regional-kicker">FROM LANDSCAPE TO INSIGHT</p>
+      <h2>実際の風景から、地域の仕組みを読む。</h2>
+      <p>SETOUCHI ATLASで蓄積してきたエッセイと模式図は、地域アトラスの具体的な制作例です。同じ方法を、地域ごとの問いに応じて展開できます。</p>
+      <div class="regional-examples">
+        {examples.map(e=>(
+          <a class="regional-example" href={base+'book/'+e.slug+'/'}>
+            <img src={base+'images/editorial/'+e.file} alt={e.alt} width="1120" height="600" loading="lazy" decoding="async" />
+            <div><p class="regional-example-meta">{e.place} ／ {e.field}</p><h3>{e.title}</h3><p>{e.text}</p><span class="regional-text-link">エッセイと図解を読む ↗</span></div>
+          </a>
+        ))}
       </div>
-      <p>完成形はWebサイトに限りません。調査・構想・編集を中心に、目的に応じて成果物を組み合わせます。</p>
-    </div>
+      <div class="regional-link-row"><a href={base+'book/'}>エッセイ一覧 ↗</a><a href={base+'diagrams/'}>模式図ギャラリー ↗</a></div>
+    </section>
 
-    <div class="atlas-projects-service-grid">
-      <article>
-        <span>01</span>
-        <h3>地域構造の調査</h3>
-        <p>自然環境、歴史、生業、産業、交通、文化、食、都市形成を横断し、地域固有の構造を整理します。</p>
-      </article>
-      <article>
-        <span>02</span>
-        <h3>地域資源の再編集</h3>
-        <p>既存の観光資源や文化資産を単独で紹介するのではなく、その背景や相互関係を含めて再構成します。</p>
-      </article>
-      <article>
-        <span>03</span>
-        <h3>地域ストーリーの設計</h3>
-        <p>「何があるか」ではなく、「なぜここにあるのか」まで説明できる地域のストーリーラインを設計します。</p>
-      </article>
-      <article>
-        <span>04</span>
-        <h3>地図・写真・データの可視化</h3>
-        <p>位置関係、産業の系譜、自然条件、地域間ネットワークなどを、地図・写真・図表で理解できる形にします。</p>
-      </article>
-      <article>
-        <span>05</span>
-        <h3>アトラス型Webサイト</h3>
-        <p>調査成果を蓄積し、更新しながら公開できる地域アーカイブ／リサーチサイトとして実装します。</p>
-      </article>
-      <article>
-        <span>06</span>
-        <h3>報告書・構想資料</h3>
-        <p>地域計画、観光戦略、地域産業分析などの検討材料として、調査結果を報告書や構想資料へ展開します。</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="section atlas-projects-process">
-    <div class="atlas-about-eyebrow">PROCESS</div>
-    <h2>調査から公開まで</h2>
-    <div class="atlas-projects-process-list">
-      <article>
-        <span>01</span>
-        <div><strong>問いを設定する</strong><p>地域の課題や目的から、「何を明らかにするのか」を定めます。</p></div>
-      </article>
-      <article>
-        <span>02</span>
-        <div><strong>資料を集める</strong><p>行政資料、統計、地図、文献、写真、既存調査などを横断します。</p></div>
-      </article>
-      <article>
-        <span>03</span>
-        <div><strong>現地を見る</strong><p>地形、土地利用、港、町並み、産業施設など、現場でしか分からない関係を確認します。</p></div>
-      </article>
-      <article>
-        <span>04</span>
-        <div><strong>構造化する</strong><p>自然条件から現在の産業・文化まで、因果と継承の関係を組み立てます。</p></div>
-      </article>
-      <article>
-        <span>05</span>
-        <div><strong>編集する</strong><p>文章、写真、地図、図表を組み合わせ、第三者が理解できる地域像へ変換します。</p></div>
-      </article>
-      <article>
-        <span>06</span>
-        <div><strong>公開・活用する</strong><p>Web、報告書、地域資料、研修等、目的に合う形で利用できる成果物にします。</p></div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section atlas-projects-gallery">
-    <div class="atlas-about-section-head">
-      <div>
-        <div class="atlas-about-eyebrow">THE ATLAS METHOD</div>
-        <h2>地域の違いを、同じ物差しだけで消さない。</h2>
+    <section class="regional-section" id="outputs">
+      <p class="regional-kicker">SCOPE & OUTPUTS</p>
+      <h2>地域アトラスづくりでできること</h2>
+      <p>完成形はWebサイトに限りません。地域を読み解く調査と編集を中心に、目的に応じて成果物を組み合わせます。</p>
+      <div class="regional-output-grid">
+        {outputs.map(([num,title,body])=><article><span>{num}</span><h3>{title}</h3><p>{body}</p></article>)}
       </div>
-      <p>比較できる共通軸を持ちながら、その地域でしか成立しなかった条件や選択を残すことを重視します。</p>
-    </div>
-    <div class="atlas-projects-photo-grid">
-      {projectPhotos.map((photo)=>(
-        <figure>
-          <img src={photo.imageUrl} alt={photo.alt} loading="lazy" />
-          <figcaption>{photo.title}</figcaption>
-        </figure>
-      ))}
-    </div>
-  </section>
+    </section>
 
-  <section class="section atlas-projects-clients">
-    <div class="atlas-about-eyebrow">POSSIBLE PARTNERS</div>
-    <h2>想定している活用場面</h2>
-    <div class="atlas-projects-client-grid">
-      <article><strong>自治体・地域団体</strong><p>地域ビジョン、文化・産業資源の整理、政策検討の基礎資料。</p></article>
-      <article><strong>DMO・観光協会</strong><p>名所紹介を超えた地域理解、滞在価値や地域ストーリーの再構築。</p></article>
-      <article><strong>地域企業</strong><p>自社事業を地域の産業史や資源循環の中に位置づける調査・発信。</p></article>
-      <article><strong>NPO・文化団体</strong><p>地域文化、暮らし、産業遺産などの記録・継承・公開。</p></article>
-    </div>
-  </section>
+    <section class="regional-section" id="uses">
+      <p class="regional-kicker">POSSIBLE APPLICATIONS</p>
+      <h2>地域を訪ねる人から、地域の未来を考える人まで。</h2>
+      <div class="regional-output-grid regional-uses">
+        <article><h3>自治体・地域団体</h3><p>地域の成り立ちを共有するための資料、地域ビジョンや土地利用・政策検討の基礎情報。</p></article>
+        <article><h3>DMO・観光協会</h3><p>名所紹介にとどまらない地域の魅力の発見、ガイドや周遊テーマ、滞在価値の再編集。</p></article>
+        <article><h3>地域企業・産業団体</h3><p>産業史、原料や物流の関係、地域に蓄積された技術などを読み解き、事業を地域の物語の中に位置づける。</p></article>
+        <article><h3>教育・文化団体</h3><p>郷土を学ぶための教材や文化・産業遺産の記録、専門知識を幅広く伝える図解資料。</p></article>
+      </div>
+      <p>これらは活用の可能性を示したものです。個々の地域で何を調べ、何を伝えるかは、地域の目的や現場の問いから考えます。</p>
+    </section>
 
-  <section class="section atlas-projects-positioning">
-    <span>POSITIONING</span>
-    <h2>「きれいな地域紹介」をつくることが目的ではありません。</h2>
-    <p>目指すのは、その地域を深く理解するための知的基盤をつくることです。調査結果を蓄積し、地域内外の人が読み直し、比較し、次の構想へ使える状態にする。その表現手段の一つとして、アトラスという形を採用しています。</p>
-    <a href="/setouchi-cultural-economic-atlas/about/">このアトラスの考え方を見る →</a>
-  </section>
+    <section class="regional-section" id="process">
+      <p class="regional-kicker">HOW WE WORK</p>
+      <h2>問いを広げ、発見を絞る。</h2>
+      <ol class="regional-process">
+        {process.map(([title,body],i)=><li><span>{String(i+1).padStart(2,'0')}</span><div><h3>{title}</h3><p>{body}</p></div></li>)}
+      </ol>
+      <a class="regional-text-link" href={base+'chapters/'}>調査と研究ノートを見る ↗</a>
+    </section>
+
+    <section class="regional-section regional-series">
+      <p class="regional-kicker">ATLAS SERIES</p>
+      <h2>地域ごとに異なる風景を、地域ごとのアトラスへ。</h2>
+      <p>同じ編集理念を持ちながら、土地ごとに異なる自然条件と人々の応答を描きます。比較するための共通の視点を持ちつつ、その土地に固有の歴史や文化を一つの型に押し込めないことを大切にしています。</p>
+      <div class="regional-series-grid">
+        <a href={base}><img src={base+'images/branding/setouchi-atlas-logo-infinity.svg'} alt="SETOUCHI ATLAS" width="640" height="108" loading="lazy" /><strong>瀬戸内の風景を読み解く ↗</strong><span>島、海、港町、農業、産業、食文化</span></a>
+        <a href="https://kii-atlas.pia2.org/"><span class="regional-series-kii">KII ATLAS</span><strong>紀伊半島の風景を読み解く ↗</strong><span>山、川、森、海、信仰、暮らし</span></a>
+      </div>
+    </section>
+    <section class="regional-section regional-end">
+      <h2>地域の知識を、次の世代へ。</h2>
+      <p>地域を理解するための知識を、地域の内外で読み直し、学び、次の構想に活用できる形で残していく。そのためのアトラスを育てていきます。</p>
+      <a href={base+'about/'}>このサイトについて ↗</a>
+    </section>
+  </div>
+  <style>
+    .regional-atlas-page{max-width:1130px;margin:0 auto;padding:clamp(25px,5vw,54px) clamp(17px,4vw,42px) 85px;color:#294b41}
+    .regional-project-nav,.regional-link-row{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 20px}
+    .regional-project-nav a,.regional-link-row a{font-size:.84rem;font-weight:750;border:1px solid #d8e4d8;border-radius:99px;padding:8px 14px;background:#edf3ed;color:#315c4d;text-decoration:none}
+    .regional-section{margin:0 0 clamp(44px,7vw,78px);scroll-margin-top:24px}
+    .regional-kicker{font-size:.72rem;font-weight:800;letter-spacing:.13em;color:#b26752;margin:0 0 8px}
+    .regional-section h2{font-family:var(--book-serif,serif);font-size:clamp(1.48rem,3vw,2.28rem);line-height:1.48;font-weight:650;letter-spacing:-.035em;margin:0 0 16px;color:#294b41}
+    .regional-section>p:not(.regional-kicker){font-size:clamp(.95rem,1.35vw,1.06rem);line-height:1.95;color:#536c60;max-width:920px;margin:0 0 15px}
+    .regional-formula{padding:24px 12px;margin:25px 0;border:1px solid #dbe7d9;border-radius:14px;background:#eaf2e8;text-align:center}
+    .regional-formula p{margin:0;color:#436455;font-size:.9rem;line-height:1.75}
+    .regional-formula .atlas-formula{font-weight:750;font-size:clamp(.92rem,2.7vw,1.65rem);margin-bottom:8px}
+    .regional-text-link{display:inline-block;font-size:.83rem;font-weight:750;color:#286a5c;text-decoration:none}
+    .regional-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:24px 0 19px}
+    .regional-example{display:flex;flex-direction:column;min-width:0;border:1px solid #dce5db;border-radius:13px;overflow:hidden;background:#fffdf8;color:#294b41;text-decoration:none}
+    .regional-example img{width:100%;height:auto;aspect-ratio:1120/600;object-fit:contain;background:#fafaf5;display:block}
+    .regional-example>div{padding:15px;display:flex;flex-direction:column;flex:1}
+    .regional-example-meta{font-size:.72rem;font-weight:750;color:#a8664e;margin:0 0 6px}
+    .regional-example h3,.regional-output-grid h3,.regional-process h3{font-size:1.05rem;line-height:1.6;margin:0 0 8px;font-weight:750;color:#294b41}
+    .regional-example p:not(.regional-example-meta),.regional-output-grid p,.regional-process p{font-size:.9rem;line-height:1.8;color:#536c60;margin:0 0 13px}
+    .regional-example .regional-text-link{margin-top:auto}
+    .regional-output-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:22px 0}
+    .regional-output-grid article{background:#fffdf8;border:1px solid #dce5db;border-radius:13px;padding:19px;min-width:0}
+    .regional-output-grid article>span{font-size:.75rem;color:#a8664e;font-weight:800;display:block;margin-bottom:10px}
+    .regional-output-grid p,.regional-process p{margin:0}
+    .regional-uses{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .regional-process{padding:0;list-style:none;border-top:1px solid #dce5db;margin:20px 0}
+    .regional-process li{display:grid;grid-template-columns:45px minmax(0,1fr);gap:10px;padding:16px 0;border-bottom:1px solid #dce5db}
+    .regional-process li>span{font-size:1.1rem;font-weight:750;color:#a8664e}
+    .regional-series-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:22px}
+    .regional-series-grid a{display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center;background:#fffdf8;border:1px solid #dce5db;border-radius:13px;padding:20px 15px;text-decoration:none;color:#315c4d;min-width:0}
+    .regional-series-grid img{display:block;max-width:100%;width:auto;height:70px;object-fit:contain}
+    .regional-series-grid .regional-series-kii{font-family:var(--book-serif,serif);font-size:2rem;letter-spacing:.075em;font-weight:700;display:flex;align-items:center;justify-content:center;height:70px;color:#315c4d}.regional-series-grid strong{font-size:.96rem}.regional-series-grid span{font-size:.78rem;color:#657d6f}
+    .regional-end{background:#eaf2e8;border-radius:17px;padding:clamp(20px,4vw,35px);margin-bottom:0}
+    .regional-end a{font-size:.9rem;font-weight:750;color:#286a5c}
+    .regional-atlas-page a:hover{text-decoration:underline;text-underline-offset:3px}
+    .regional-atlas-page a:focus-visible{outline:3px solid #d9a36b;outline-offset:3px}
+    @media(max-width:760px){.regional-examples{grid-template-columns:1fr}.regional-output-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.regional-series-grid{grid-template-columns:1fr}}
+    @media(max-width:480px){.regional-output-grid{grid-template-columns:1fr}.regional-project-nav a{padding:7px 10px;font-size:.79rem}.regional-formula .atlas-formula{font-size:clamp(.75rem,3.6vw,1rem)}}
+  </style>
 </BaseLayout>

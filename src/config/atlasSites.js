@@ -19,7 +19,8 @@ export const atlasSites = {
     footer: [
       { label: 'このサイトについて', path: 'about/' },
       { label: '図解で読み解く瀬戸内', path: 'diagrams/' },
-      { label: '調査と研究ノート', path: 'chapters/' }
+      { label: '調査と研究ノート', path: 'chapters/' },
+      { label: '地域アトラスをつくる', path: 'projects/' }
     ]
   },
   kii: {
