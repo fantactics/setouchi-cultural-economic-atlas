@@ -1,37 +1,72 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { atlasSites } from '../../config/atlasSites.js';
+const base = atlasSites.setouchi.basePath;
+const examples = [
+  {place:'瀬戸内の塩田',field:'景観生態学 × 産業史',title:'塩をつくるために、山はマツの森になった',slug:'salt-fuel-pine-forests',image:'salt-pine-regeneration.svg',alt:'薪や松葉の利用とアカマツ林の更新の模式図',text:'海辺の製塩業が、離れた山の森林の樹種構成にも影響を与えていた。'},
+  {place:'道後温泉',field:'地震学 × 水文学 × 民俗学',title:'地震で湯が止まった町は、湯の復活を祭りにした',slug:'dogo-onsen-earthquakes-and-yukito',image:'dogo-earthquake-water-pressure.svg',alt:'通常時と地震時の地下水圧の変化を比較した模式図',text:'地下の岩盤と水圧の変化をたどると、温泉街に伝わる祭りの意味が見えてくる。'},
+  {place:'小豆島',field:'気候 × 食文化 × 産業史',title:'白い素麺の一本が、港のごま油工場につながった',slug:'shodoshima-somen-to-sesame-oil',image:'shodoshima-somen-oil-industry.svg',alt:'手延べ素麺の工程とごま油産業のつながりを示す模式図',text:'一本の麺の製法を手掛かりに、食文化と港の産業をつなぐ。'}
+];
 ---
 <BaseLayout
   title="このサイトについて | SETOUCHI ATLAS"
-  description="自然と文化の終わりのない相互作用を、瀬戸内の風景から読み解く。旅先で新しい発見に出会うエッセイ集。"
+  description="SETOUCHI ATLASは、瀬戸内の風景を入口に、自然科学・歴史・経済・文化を横断して世界の仕組みを読み解く知的メディアです。エッセイ・写真・独自の模式図で、自然と人の営みの相互作用を伝えます。"
+  image={base+'images/editorial/kashino-water-balance.svg'}
+  imageAlt="鹿忍の水没ペンション村に水がたまる仕組みを考える模式図"
 >
   <section class="reader-about-minimal" aria-labelledby="reader-about-title">
-    <p class="reader-about-kicker">HELLO, SETOUCHI! <span aria-hidden="true">✳</span></p>
+    <p class="reader-about-kicker">ABOUT SETOUCHI ATLAS <span aria-hidden="true">✳</span></p>
     <h1 id="reader-about-title">このサイトについて</h1>
     <div class="reader-about-description">
-      <p class="reader-about-concept"><strong class="atlas-formula" aria-label="LANDSCAPE = (NATURE × CULTURE)^∞">LANDSCAPE = (NATURE × CULTURE)<sup>∞</sup></strong></p>
-      <p>自然が文化を育み、文化が自然を変える。その連鎖は、過去から未来へと続いていく。</p>
-      <p>瀬戸内の海や島、山や町を歩いていると、ときどき不思議な風景に出会います。</p>
-      <p>どうして、この場所にこんな町ができたのだろう。なぜ、この土地ではこんな仕事が生まれたのだろう。同じ瀬戸内なのに、隣り合う土地で風景がこんなにも違うのはなぜだろう。</p>
-      <p>そんな小さな疑問から始まるのが、SETOUCHI ATLASのエッセイです。</p>
+      <h2 class="reader-about-mission">風景を入口に、世界の仕組みを読み解く。</h2>
+      <p>瀬戸内の海や島、山や町を歩いていると、ときどき不思議な風景に出会います。なぜ、海辺の町にジーンズの工場が集まったのだろう。なぜ、塩田の跡に建ったペンションは水に沈んだのだろう。</p>
+      <p>SETOUCHI ATLASは、そんな小さな疑問から出発する知的メディアです。地形や気候、生き物、産業や交通、歴史や信仰。さまざまな分野の知識をつなぎ、一つの土地に生まれた風景を読み解いていきます。</p>
 
-      <h2>風景には、理由がある</h2>
-      <p>瀬戸内の風景は、自然がつくったものでも、人間がつくったものでもありません。</p>
-      <p>雨の少なさがため池を生み、海水が残った土地から塩づくりが始まる。海と山に挟まれた狭い土地には寺や家が重なり、港を行き交う人々は町に新しい文化を運んできました。</p>
-      <p>自然は人々の暮らしに条件を与え、人々はその条件に工夫を重ね、ときには自然そのものをつくり変えてきました。</p>
-      <p>いま私たちの目の前にある風景は、その長い対話の途中にあります。変化した自然に人はまた応答し、新たな風景が生まれていく。式の右肩の∞には、この終わりのない相互作用を表す意味を込めています。</p>
+      <div class="reader-about-formula">
+        <p class="reader-about-concept"><span class="atlas-formula" aria-label="LANDSCAPE = (NATURE × CULTURE)^∞">LANDSCAPE = (NATURE × CULTURE)<sup>∞</sup></span></p>
+        <p>自然が文化を育み、文化が自然を変える。<br />その連鎖は、過去から未来へと続いていく。</p>
+      </div>
+      <p>雨の少ない土地にため池を築き、海を干拓して綿花を育て、木を燃料にするために山の植生を変えてきた人々。変化した自然は、次の世代の暮らしに新たな条件を与えます。</p>
+      <p>いま私たちが見ている風景は、自然と人の営みが繰り返し影響し合ってきた、その途中の姿です。式の右肩の∞には、この終わりのない相互作用を表す意味を込めています。</p>
 
-      <h2>見えない風景を、想像する</h2>
-      <p>岩城島では、塩をつくっていた池で、のちにクルマエビが育てられました。讃岐では、限られた水を田に分ける時間を、一本の線香で測っていました。</p>
-      <p>こうした話を知ると、何気ない池や水路にも、かつてそこで働いた人々の姿が浮かんできます。</p>
-      <p>もちろん、昔の人々が何を考え、なぜその選択をしたのか、記録だけではわからないこともあります。それでも、地形や気候、残された史料を手掛かりに、その理由を想像してみることはできます。</p>
-      <p>確かな事実を大切にしながら、その先にある「もしかしたら」にも目を向ける。それも、このエッセイ集の楽しみ方の一つです。</p>
+      <h2>学問の境界を越えて、土地を読む</h2>
+      <p>地質学も林学も、経済学も民俗学も、それぞれに豊かな知識を蓄積しています。しかし、一つの土地に存在するものは、学問分野ごとに分かれているわけではありません。</p>
+      <p>例えば、製塩業の歴史を調べていると山の植生に行き着き、温泉の祭りを調べていると地下の岩盤に行き着きます。異なる分野の知識をつないだときに、初めて見えてくる風景があります。</p>
+      <div class="reader-about-examples" aria-label="学問分野を横断したエッセイの例">
+        {examples.map(example=>(
+          <a class="reader-about-example" href={base+'book/'+example.slug+'/'}>
+            <img src={base+'images/editorial/'+example.image} alt={example.alt} width="1120" height="600" loading="lazy" decoding="async" />
+            <div>
+              <span class="reader-about-field">{example.place} ／ {example.field}</span>
+              <h3>{example.title}</h3>
+              <p>{example.text}</p>
+            </div>
+          </a>
+        ))}
+      </div>
 
-      <h2>次の旅で、風景が少し違って見える</h2>
-      <p>有名な観光名所だけでなく、港の片隅、古い水路、町家の裏側、山の斜面にも、その土地ならではの物語があります。</p>
-      <p>読み終えたあと、いつかその場所を訪ねたくなる。そして実際に訪ねたとき、以前は気づかなかったものが見えてくる。</p>
-      <p>SETOUCHI ATLASが、そんな旅のお供になればうれしく思います。</p>
-      <a class="reader-about-start" href="/setouchi-cultural-economic-atlas/book/">エッセイをのぞいてみる ↗</a>
+      <h2>写真、エッセイ、模式図</h2>
+      <p>写真は風景の姿を伝え、エッセイは風景の意味を伝え、模式図は風景の仕組みを伝える。</p>
+      <p>海底の地形や地下水の動きは、海辺や温泉街を歩いても直接見ることはできません。産業どうしのつながりや、長い年月にわたる自然の変化も、一枚の写真には収まりません。</p>
+      <p>そこで、文献や観察を手掛かりに、目に見えない仕組みを独自の模式図に描き起こしています。専門的な知識も、図を介することで、より多くの人と分かち合えると考えています。</p>
+      <a class="reader-about-gallery-link" href={base+'diagrams/'}>
+        <img src={base+'images/editorial/kashino-water-balance.svg'} alt="水没ペンション村への水の流入と排水停止の模式図" width="1120" height="600" loading="lazy" decoding="async" />
+        <span><small>ILLUSTRATED ATLAS</small><strong>図解で読み解く瀬戸内</strong><span>オリジナル模式図ギャラリーを見る ↗</span></span>
+      </a>
+
+      <h2>問いを広げ、発見を絞る</h2>
+      <p>現地の観察を出発点に、地図や統計、行政資料、学術論文、地域の歴史資料などをたどります。海辺の疑問なら後背地にも目を向け、現在の風景なら過去の土地利用にも目を向けます。</p>
+      <p>調査では問いを広げ、執筆では、その土地ならではの発見に焦点を絞ります。確認できた事実と、資料から考えられる解釈や仮説は区別し、参考文献をエッセイの末尾に示します。模式図についても、実測の再現ではない部分や独自の推定を明記します。</p>
+      <p>すべての疑問に答えが見つかるわけではありません。新しい資料や現地での発見に出会えば、エッセイや図も見直していきます。</p>
+
+      <h2>知ることで、風景は変わる</h2>
+      <p>旅先の港や山の斜面、古い水路や工場を、少し違った目で眺められるようになること。それは、旅の楽しさを広げるだけではありません。</p>
+      <p>なぜこの町は今の姿になったのか。どんな自然条件のもとで、どんな選択を重ねてきたのか。そうした理解は、これからの土地の使い方や、地域の自然や文化をどう受け継ぐかを考える手掛かりにもなるでしょう。</p>
+      <p>旅をする人にも、地域に暮らす人にも、学ぶ人にも、まちの未来を考える人にも。瀬戸内という身近な地域を通して、世界を読み解く楽しさを分かち合いたいと思っています。</p>
+      <div class="reader-about-actions">
+        <a class="reader-about-start" href={base+'book/'}>エッセイを読む ↗</a>
+        <a class="reader-about-start reader-about-start-secondary" href={base+'diagrams/'}>模式図を見る ↗</a>
+      </div>
     </div>
     <div class="reader-about-editor">
       <h2>編集主幹</h2>
@@ -43,7 +78,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </section>
   <style>
     .reader-about-minimal{
-      max-width:860px;margin:0 auto;
+      max-width:960px;margin:0 auto;
       padding:clamp(42px,6.5vw,78px) 24px 100px;
       color:#294b41;
       font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
@@ -130,5 +165,39 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .reader-about-editor{padding:17px 18px}
     }
     @media(prefers-reduced-motion:reduce){.reader-about-start{transition:none}}
+
+    .reader-about-description .reader-about-mission{margin:0 0 18px;font-family:var(--book-serif,serif);font-size:clamp(1.45rem,3.15vw,2.25rem);letter-spacing:-.035em;line-height:1.48;font-weight:650}
+    .reader-about-formula{margin:25px 0;padding:23px 16px;background:#eaf2e8;border:1px solid #dbe7d9;border-radius:14px;text-align:center}
+    .reader-about-formula .reader-about-concept{font-size:clamp(.85rem,2.4vw,1.5rem);font-weight:750;color:#2c574a;letter-spacing:.035em;margin:0 0 12px;line-height:1.6}
+    .reader-about-formula p:last-child{margin:0;font-size:.92rem;line-height:1.8}
+    .reader-about-examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 26px}
+    .reader-about-example{min-width:0;display:block;border:1px solid #dde7db;border-radius:12px;background:#fffdf8;overflow:hidden;text-decoration:none;color:#2c574a}
+    .reader-about-example img{display:block;width:100%;height:auto;aspect-ratio:1120/600;object-fit:contain;background:#fafaf5}
+    .reader-about-example>div{padding:12px}
+    .reader-about-field{display:block;font-size:.67rem;font-weight:750;color:#a8664e;line-height:1.6}
+    .reader-about-example h3{font-size:.94rem;line-height:1.6;margin:6px 0;color:#2c574a;font-weight:750}
+    .reader-about-example p{font-size:.78rem;line-height:1.65;margin:0}
+    .reader-about-gallery-link{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:center;margin:20px 0 27px;background:#fffdf8;border:1px solid #dde7db;border-radius:14px;overflow:hidden;text-decoration:none;color:#2c574a}
+    .reader-about-gallery-link img{width:100%;height:auto;display:block;aspect-ratio:1120/600;background:#fafaf5}
+    .reader-about-gallery-link>span{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:12px 16px 12px 0}
+    .reader-about-gallery-link small{font-size:.66rem;letter-spacing:.13em;font-weight:800;color:#a8664e}
+    .reader-about-gallery-link strong{font-size:1.17rem;background:none;padding:0;color:#2c574a}
+    .reader-about-gallery-link>span>span{font-size:.81rem}
+    .reader-about-example:hover h3,.reader-about-gallery-link:hover strong{text-decoration:underline;text-underline-offset:3px}
+    .reader-about-example:focus-visible,.reader-about-gallery-link:focus-visible{outline:3px solid #e6a373;outline-offset:3px}
+    .reader-about-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+    .reader-about-start-secondary{background:#e6f0e4;border:1px solid #cbdcc8;color:#2c574a!important}
+    .reader-about-start-secondary:hover{background:#d9e8d6}
+    @media(max-width:660px){
+      .reader-about-examples{grid-template-columns:1fr;gap:11px}
+      .reader-about-example{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);align-items:center}
+      .reader-about-example>div{padding:10px}
+      .reader-about-example h3{font-size:.86rem}
+      .reader-about-example p{font-size:.73rem}
+      .reader-about-gallery-link{grid-template-columns:1fr;gap:0}
+      .reader-about-gallery-link>span{padding:13px 16px 16px}
+      .reader-about-formula{padding:18px 6px}
+      .reader-about-formula .reader-about-concept{font-size:clamp(.72rem,3.3vw,1rem);letter-spacing:0}
+    }
   </style>
 </BaseLayout>
