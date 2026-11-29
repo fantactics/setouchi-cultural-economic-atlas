@@ -65,4 +65,5 @@
   <text x="553" y="223" text-anchor="middle" fill="#9b774c" font-size="14" font-weight="700" font-family="sans-serif">寺の参道を横切る近代の交通路</text>
   <rect x="43" y="443" width="1035" height="40" rx="8" fill="#fffdf7" opacity=".95"/>
   <text x="561" y="468" text-anchor="middle" fill="#687b6f" font-size="13" font-family="sans-serif">位置関係を理解するための模式図。距離・高低差・道幅・家屋配置は実測によらない。</text>
+<text x="1080" y="76" text-anchor="end" font-family="sans-serif" font-size="17" font-weight="700" fill="#48675d">SETOUCHI ATLAS</text>
 </svg>
