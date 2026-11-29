@@ -65,6 +65,13 @@ migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-somen-to-ses
 
 島の冬の素麺づくりから始まった油の仕事は、原料のごまを海の向こうから迎え、製品を広く送り出す産業へと育った。その行き来を支えたのが土庄港だった。
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/shodoshima-somen-oil-industry.svg" alt="少雨の気候と冬の寒風、麦づくり、湧水や製粉水車が素麺づくりを支え、手延べ工程で必要なごま油が島内の製油業の需要となり、海外原料と島外市場へ展開した関係を図示する。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。気候、水、手延べの製法とごま油需要、製油業の発展を整理した。破線は需要、実線は工程や供給の関係を表す。原料の島内自給率や取引量、工場の位置は示していない。資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a> <a href="#source-8">[8]</a> <a href="#source-9">[9]</a> <a href="#source-10">[10]</a> <a href="#source-11">[11]</a>。</figcaption>
+</figure>
+
 ## 冬の干し台へ戻る
 
 冬の小豆島。干し台には、風に揺れる細い素麺が並ぶ。延ばすたびに塗られたごま油は、白い麺の表からは見えない。

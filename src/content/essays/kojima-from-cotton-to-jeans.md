@@ -34,6 +34,13 @@ editorialPhotoPlacements:
 
 もっとも、綿が塩水を好むわけではない。塩分に比較的強くても、雨が降り、排水できる土地でなければ育てられない。しかも毎年実を収穫するには肥料が要る。下津井港には北前船が寄り、北の海で獲れたニシンを搾った粕や干鰯が肥料として運び込まれた。海を埋めた土地を耕す仕事は、別の海から届く魚にも支えられていた。 [2](#source-2) [3](#source-3) [15](#source-15)
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/kojima-cotton-textile-transition.svg" alt="児島周辺の浅海が干拓され、排水と残留塩分の条件のもと耐塩性の比較的高い綿花が栽培されたことを示す断面模式図。地元の綿に始まった繊維業が外部原料と技術を取り込みながら足袋、学生服、ジーンズへ展開したことを示す。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。干拓地の残留塩分と綿花の耐塩性、原料・製品を変えながら発展した繊維産業の関係を整理した。地盤高・排水施設・作付面積は実測ではなく、単一の企業系譜を示すものでもない。資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a> <a href="#source-10">[10]</a> <a href="#source-12">[12]</a> <a href="#source-15">[15]</a>。</figcaption>
+</figure>
+
 同じ海辺では、潮と日照を利用して塩をつくる仕事も広がった。後に『塩田王』と呼ばれる野﨑武左衛門は、実は足袋をつくり、売って蓄えた資金で1829年に塩田を築いている。綿から足袋へ、足袋の利益から塩田へ。児島には、衣料品の販売で蓄えた資金を塩田に投じた商人もいた。綿から足袋、足袋から学生服という製品の変遷とは別に、異なる産業へ資金を移す道もあった。 [5](#source-5) [9](#source-9) [16](#source-16)
 
 
