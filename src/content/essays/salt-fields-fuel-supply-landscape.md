@@ -29,6 +29,13 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fields-fuel-supp
 
 海辺の塩田と、海から離れた山林。この二つがそろって、製塩業は成り立っていた。
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/salt-fuel-landscape-area.svg" alt="塩田10ヘクタールに対し松林70～80ヘクタールという県史の比率を同面積の区画で比較し、薪・松葉の供給が周辺農村から石炭産地へ移る概念図。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>『愛媛県史』の近世の松林面積の記述（資料<a href="#source-1">[1]</a>）と本文の燃料転換史を基にしたSETOUCHI ATLAS独自の模式図。面積は10haの塩田を仮定した換算であり、特定の塩田の実測や供給経路を示さない。</figcaption>
+</figure>
+
 ## 塩をつくるにはよい気候だったが
 
 雨が少なく、日照時間が長い瀬戸内の気候は、海水を蒸発させるには好都合だった。

@@ -55,6 +55,13 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
 
 森林を利用するための作業が、次のアカマツ林を育てる作業にもなっていた。
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/salt-pine-regeneration.svg" alt="母樹を残し周囲の樹木や落葉を除去する山掃除、明るい鉱物質土壌でアカマツの実生が育つ過程、枝打ちした枝葉の燃料利用を示す三段階の模式図。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>資料<a href="#source-1">[1]</a>・<a href="#source-2">[2]</a>に基づくSETOUCHI ATLAS独自の模式図。母樹の保存、山掃除、天然下種更新、枝葉の燃料利用の関係を整理した。各塩木山の実際の作業順序や樹種構成を復元したものではない。</figcaption>
+</figure>
+
 ## 塩をつくるために守られた山
 
 愛媛県の弓削島は、中世に京都・東寺の荘園として塩を生産していた島である。

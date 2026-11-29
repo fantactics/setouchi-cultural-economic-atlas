@@ -75,6 +75,13 @@ migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermil
 
 酒造りのための良質な地下水は、もともと足元にあった。大量の米を磨くための新たな動力は、遠く琵琶湖から引いてきた水がもたらしたのである。
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/nada-fushimi-water-power.svg" alt="灘では六甲山地の急流が水車精米を支え、伏見では琵琶湖疏水・鴨川運河で引いた水が水車精米の動力となったことを対比する概念断面。醸造用地下水とは区別する。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>資料<a href="#source-1">[1]</a>〜<a href="#source-8">[8]</a>に基づくSETOUCHI ATLAS独自の模式図。灘の自然河川と伏見の人工水路を動力源として比較したもので、地形・水車の位置・水路の勾配は実測ではない。醸造用水と動力用水は別の役割として描いた。</figcaption>
+</figure>
+
 やがて蒸気機関や電力も普及し、伏見は近代的な醸造技術を積極的に取り入れ、全国有数の酒造地へと発展していった。
 
 ## 水車が消えたあと

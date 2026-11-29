@@ -60,6 +60,13 @@ migration: {"status":"generated-copy","publicUrl":"/book/setouchi-shrimp-middle-
 
 ただし、水深による分布の違いが調べられたのは瀬戸内海中央部であり、小豆島付近から児島湾まで同じ幼生を追跡したわけではない。湾外で生まれたアキアミが、上げ潮を利用して岸へ近づいたとしたら――その道筋を考えるための、興味深い手がかりである。 [4](#source-4) [6](#source-6)
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/akiami-tidal-depth.svg" alt="観測された幼生の鉛直分布は上げ潮時に浅い層、下げ潮時に深い層。岸向きの流れの利用や沖への流出抑制は仮説であり、小豆島から児島湾への実際の移動経路を追跡したものではない。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>本文の資料<a href="#source-4">[4]</a>・<a href="#source-6">[6]</a>を基にしたSETOUCHI ATLAS独自の推定模式図。浅層・深層の分布差は瀬戸内海中央部の観測に基づく。潮汐を利用した岸向き移動・流出抑制は解釈であり、児島湾への経路や移動距離・流速は未確認。</figcaption>
+</figure>
+
 ## 海には、人間より先にアミを食べる客がいる
 
 アキアミ自身も何かを食べて生きている。植物プランクトンばかりではなく、小さな動物プランクトンや有機物の破片なども取り込む、雑食性のエビだ。 [7](#source-7)
