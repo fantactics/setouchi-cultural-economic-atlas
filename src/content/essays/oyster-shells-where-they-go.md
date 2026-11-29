@@ -33,6 +33,13 @@ migration: {"status":"generated-copy","publicUrl":"/book/oyster-shells-where-the
 
 2025年4月の国会答弁では、年間約20万立方メートルの発生に対し、約14万立方メートルが利用され、約6万立方メートルが一時保管されると説明された。ただし、これは**当時の処理状況を説明した数字**で、毎年必ず6万立方メートルが余るという意味でも、2026年の在庫量でもない。発生も利用も、漁期と需要によって変動する。 [2](#source-2)
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/oyster-shell-material-flow.svg" alt="広島県で牡蠣の身と殻が産地で分離され、殻を管理された海中堆積場で3か月以上保管して付着物を落とし、陸上で粉砕・乾燥して農業・畜産等の資材にする流れ。海底利用は別の用途。2025年4月国会答弁の発生20万、利用14万、一時保管6万立方メートルを70対30の帯で比較する。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。牡蠣殻の処理工程と利用先、2025年4月の国会答弁に基づく利用・一時保管の概数を整理した。用途別の配分量や現在の在庫量は示していない。海中での管理された保管と、海底資材としての利用は異なる。資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-3">[3]</a> <a href="#source-4">[4]</a>。</figcaption>
+</figure>
+
 ## 殻を、もう一度海底の仕事に使う
 
 新しい出口を探すと、再び海へ戻る道が見えてくる。岡山県では、牡蠣殻を海底に敷き、底質を整え、底生生物のすみかを増やす技術の検証を進めてきた。広島県でも海底の環境改善や漁場造成への利用を検討し、施工の条件や効果の確かめ方をガイドラインにまとめている。 [1](#source-1) [3](#source-3)

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc"><title id="title">三原城：海の交通拠点から、陸の交通拠点へ</title><desc id="desc">三原は北に山、南に海がある。近世には海に面した城と港が一体となっていた。1894年山陽鉄道が本丸跡を貫き、1975年新幹線、1991年在来線高架化によって交通施設が重なる。天主台と堀は残る。北を上にした概念平面図であり、城郭域と海岸線を実測復元したものではない。</desc><defs><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#557759"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#267c9d"/></marker><marker id="gold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a87943"/></marker><marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#66746f"/></marker><pattern id="stones" width="28" height="14" patternUnits="userSpaceOnUse"><rect width="28" height="14" fill="#a5a393"/><path d="M0 0H28M0 7H28M14 0V7M7 7V14M21 7V14" stroke="#787d71" stroke-width="1"/></pattern></defs><rect width="1120" height="600" rx="18" fill="#fafaf5"/><g font-family="sans-serif"><text x="34" y="49" font-size="30" font-weight="700" fill="#30433d" text-anchor="start">三原城：海の交通拠点から、陸の交通拠点へ</text><text x="34" y="82" font-size="19" font-weight="400" fill="#63746a" text-anchor="start">SETOUCHI ATLAS｜独自の模式図</text><rect x="34" y="111" width="342" height="365" rx="12" fill="#edf2ee" stroke="#d3dbd0"/>
+<text x="51" y="143" font-size="23" font-weight="700" fill="#30433d" text-anchor="start">近世｜海城</text>
+<rect x="48" y="160" width="314" height="274" rx="6" fill="#e2dcc8"/>
+<path d="M48 160H362V211Q314 178 278 212Q234 174 193 210Q124 180 48 215Z" fill="#8da781"/>
+<text x="205" y="190" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">北・山</text>
+<rect x="48" y="345" width="314" height="89" fill="#a7d2df"/>
+<text x="205" y="423" font-size="18" font-weight="700" fill="#285d70" text-anchor="middle">南・瀬戸内海</text>
+<rect x="95" y="241" width="220" height="132" rx="12" fill="#8ebdd0" stroke="#6da5bb"/>
+<rect x="111" y="254" width="190" height="104" rx="5" fill="url(#stones)"/>
+<rect x="134" y="276" width="144" height="64" fill="#f0e8cf" stroke="#9e967f"/>
+<rect x="146" y="258" width="78" height="28" fill="#b6b7a6" stroke="#788477"/>
+<text x="185" y="277" font-size="15" font-weight="700" fill="#30433d" text-anchor="middle">天主台</text><text x="206" y="317" font-size="23" font-weight="700" fill="#30433d" text-anchor="middle">本丸</text>
+<path d="M205 384V361" stroke="#267c9d" stroke-width="3" fill="none"  stroke-linecap="round" marker-end="url(#blue)"/><text x="227" y="389" font-size="16" font-weight="400" fill="#285d70" text-anchor="start">船の往来</text>
+<text x="51" y="460" font-size="19" font-weight="700" fill="#30433d" text-anchor="start">海上交通のための城と港</text>
+<rect x="389" y="111" width="342" height="365" rx="12" fill="#edf2ee" stroke="#d3dbd0"/>
+<text x="406" y="143" font-size="23" font-weight="700" fill="#30433d" text-anchor="start">1894年｜山陽鉄道</text>
+<rect x="403" y="160" width="314" height="274" rx="6" fill="#e2dcc8"/>
+<path d="M403 160H717V211Q669 178 633 212Q589 174 548 210Q479 180 403 215Z" fill="#8da781"/>
+<text x="560" y="190" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">北・山</text>
+<rect x="403" y="368" width="314" height="66" fill="#a7d2df"/>
+<text x="560" y="423" font-size="18" font-weight="700" fill="#285d70" text-anchor="middle">南・瀬戸内海</text>
+<rect x="450" y="241" width="220" height="126" rx="10" fill="none" stroke="#a87943" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="473" y="250" width="87" height="48" rx="3" fill="#8ebdd0" stroke="#6493a6"/>
+<rect x="484" y="257" width="66" height="33" fill="url(#stones)"/>
+<text x="517" y="278" font-size="15" font-weight="700" fill="#30433d" text-anchor="middle">天主台</text>
+<path d="M403 319H717" stroke="#a19b8e" stroke-width="17"/>
+<path d="M403 315H717M403 323H717" stroke="#65747b" stroke-width="3"/>
+<rect x="492" y="304" width="139" height="34" rx="3" fill="#f8f6ee" stroke="#65747b"/>
+<text x="561" y="327" font-size="21" font-weight="700" fill="#30433d" text-anchor="middle">三原駅</text>
+<text x="704" y="351" font-size="17" font-weight="700" fill="#285d70" text-anchor="end">山陽鉄道</text>
+<text x="704" y="237" font-size="14" font-weight="400" fill="#946836" text-anchor="end">破線：旧城郭の範囲（概念）</text>
+<text x="406" y="460" font-size="19" font-weight="700" fill="#30433d" text-anchor="start">本丸を駅・線路の用地に</text>
+<rect x="744" y="111" width="342" height="365" rx="12" fill="#edf2ee" stroke="#d3dbd0"/>
+<text x="761" y="143" font-size="23" font-weight="700" fill="#30433d" text-anchor="start">現在｜鉄道と城跡</text>
+<rect x="758" y="160" width="314" height="274" rx="6" fill="#e2dcc8"/>
+<path d="M758 160H1072V211Q1024 178 988 212Q944 174 903 210Q834 180 758 215Z" fill="#8da781"/>
+<text x="915" y="190" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">北・山</text>
+<rect x="758" y="390" width="314" height="44" fill="#a7d2df"/>
+<text x="915" y="423" font-size="18" font-weight="700" fill="#285d70" text-anchor="middle">南・瀬戸内海</text>
+<rect x="805" y="241" width="220" height="126" rx="10" fill="none" stroke="#a87943" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="828" y="250" width="87" height="48" rx="3" fill="#8ebdd0" stroke="#6493a6"/>
+<rect x="839" y="257" width="66" height="33" fill="url(#stones)"/>
+<text x="872" y="278" font-size="15" font-weight="700" fill="#30433d" text-anchor="middle">天主台</text>
+<path d="M758 319H1072" stroke="#a19b8e" stroke-width="32"/>
+<path d="M758 311H1072M758 327H1072" stroke="#65747b" stroke-width="3"/>
+<rect x="847" y="304" width="139" height="34" rx="3" fill="#f8f6ee" stroke="#65747b"/>
+<text x="916" y="327" font-size="21" font-weight="700" fill="#30433d" text-anchor="middle">三原駅</text>
+<path d="M758 348H1072" stroke="#506c7b" stroke-width="15"/><path d="M758 344H1072M758 352H1072" stroke="#ebf2ef" stroke-width="1.6"/><text x="1059" y="370" font-size="16" font-weight="700" fill="#285d70" text-anchor="end">新幹線（概略）</text>
+<text x="1059" y="237" font-size="14" font-weight="400" fill="#946836" text-anchor="end">破線：旧城郭の範囲（概念）</text>
+<text x="761" y="460" font-size="19" font-weight="700" fill="#30433d" text-anchor="start">天主台・堀の一部を保存</text>
+
+<rect x="34" y="489" width="1052" height="63" rx="12" fill="#e4ece0" stroke="#d3dbd0"/>
+<text x="54" y="515" font-size="21" font-weight="700" fill="#476847" text-anchor="start">1894年　三原駅開業　　→　　1975年　山陽新幹線開業　　→　　1991年　在来線高架化</text>
+<text x="54" y="539" font-size="18" font-weight="400" fill="#52675d" text-anchor="start">北の山と南の海に挟まれた土地に、時代ごとの交通施設が重なる。</text>
+<text x="34" y="578" font-size="16" font-weight="400" fill="#63746a" text-anchor="start">※ 北を上とした概念図。城郭の範囲・海岸線・線路の位置や高低差は実測の復元ではない。ルート選定の経緯は未確認。</text></g></svg>

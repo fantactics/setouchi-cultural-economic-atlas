@@ -33,3 +33,10 @@ sources: [{"id":1,"title":"岡山県離島振興計画（2023〜2032年度）日
 鴻島は合併処理浄化槽による個別処理区域である。トイレや台所、風呂の排水を各戸の設備で処理する。斜面に広がる住宅を一本の下水道網にまとめる必要はない。住宅の配置は二島の違いを考える手掛かりになるが、方式を選んだ当時の経緯までは明らかでない。 [1](#source-1) [4](#source-4)
 
 個別処理でも浄化槽の清掃や汚泥の回収は欠かせない。2023年の県計画には、し尿の汲み取りを必要とする世帯も記されている。橋のない鴻島では、こうした維持管理にも船を介した往来が関わる。 [1](#source-1) [4](#source-4)
+
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/hinase-islands-wastewater-systems.svg" alt="大多府島は港近くに住宅が集中し、生活排水を管で集めて大多府浄化センターで処理する。鴻島は斜面に別荘が分散し各戸の合併処理浄化槽等で処理する。2020年国勢調査では47人と50人。住宅配置は概念的で、方式選定の原因を断定しない。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。大多府島の集合処理と鴻島の個別処理の違いを、2020年の定住人口と住宅の分布を手掛かりに比較した。施設・住宅の位置は概念的な表現で、排水処理方式を選んだ理由や個別の維持費を確定するものではない。資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-4">[4]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a>。</figcaption>
+</figure>

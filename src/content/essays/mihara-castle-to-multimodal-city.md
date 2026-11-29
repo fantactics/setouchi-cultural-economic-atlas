@@ -82,4 +82,11 @@ editorialPhotoPlacements:
 
 石垣の向こうを列車が走り、その上を新幹線が通る。城郭の大部分は失われたが、駅のすぐ隣には天主台と堀が残された。鉄道の利便と城跡の保存は、時代ごとに異なる形で重ねられてきた。 [4](#source-4) [9](#source-9)
 
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/mihara-castle-railway-layers.svg" alt="三原は北に山、南に海がある。近世には海に面した城と港が一体となっていた。1894年山陽鉄道が本丸跡を貫き、1975年新幹線、1991年在来線高架化によって交通施設が重なる。天主台と堀は残る。北を上にした概念平面図であり、城郭域と海岸線を実測復元したものではない。" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。北の山、南の海という実際の方位関係を保ちながら、海城から鉄道用地への変化を概念的に比較した。城郭域・海岸線・線路の位置は実測図に基づく復元ではなく、鉄道ルート選定の経緯も未確認である。資料：<a href="#source-2">[2]</a> <a href="#source-3">[3]</a> <a href="#source-4">[4]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a> <a href="#source-8">[8]</a> <a href="#source-9">[9]</a>。</figcaption>
+</figure>
+
 改札からすぐの天主台跡は、単なる「駅前の城跡」ではない。三原が新しい交通を受け入れるたびに、城が少しずつ場所を譲ってきた、その残りなのだ。
