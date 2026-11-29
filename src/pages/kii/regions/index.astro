@@ -17,7 +17,7 @@ const destinations=[
   {name:'七里御浜',description:'熊野川から続く石の浜',slugs:['shichirimihama-pebbles-from-river-to-pilgrimage']},
   {name:'串本',description:'橋杭岩と夜明けの海',slugs:['hashiguiiwa-rocks-sunrise-and-legends']},
   {name:'雑賀崎',description:'緑色の岩と庭園の石',slugs:['saikazaki-blue-green-stone-garden']},
-  {name:'高野山',description:'霧と山上の宗教都市',slugs:['koyasan-mountain-top-basin-city']}
+  {name:'高野山',description:'霧と山上の宗教都市',slugs:['koyasan-mountain-top-basin-city','koyamaki-wood-and-survival','koyasan-sacred-branches-supply-chain']}
 ].map(d=>({...d,stories:d.slugs.map(slug=>kiiArticles.find(a=>a.slug===slug)).filter(Boolean)})).filter(d=>d.stories.length);
 const essayLocations={
   'nachi-waterfall-where-rock-meets-faith':{lat:33.6753,lon:135.887,prefecture:'和歌山県那智勝浦町・那智の滝'},
@@ -128,6 +128,7 @@ const sideStories=[
     </section>
 
     <section class="kii-places-directory" aria-label="複数の地域をめぐるエッセイ"><h3>白浜・那智勝浦をめぐるエッセイ</h3><ul>{kiiArticles.filter(a=>a.slug==='nankai-trough-hot-springs').map(a=><li><a href={`${site.basePath}book/${a.slug}/`}>{a.title}</a></li>)}</ul></section>
+    <section class="kii-places-directory" aria-label="高野山と花園のエッセイ"><h3>高野山・花園をめぐるエッセイ</h3><ul>{kiiArticles.filter(a=>['koyamaki-wood-and-survival','koyasan-sacred-branches-supply-chain'].includes(a.slug)).map(a=><li><a href={`${site.basePath}book/${a.slug}/`}>{a.title}</a></li>)}</ul></section>
     <div class="kii-places-map" id="kii-places-map">
       <AtlasRegionMap
         places={mapPins}
