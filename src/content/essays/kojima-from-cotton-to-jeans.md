@@ -36,7 +36,7 @@ editorialPhotoPlacements:
 
 <figure class="atlas-explanatory-diagram">
   <div class="atlas-diagram-scroll">
-    <img src="/setouchi-cultural-economic-atlas/images/editorial/kojima-cotton-textile-transition.svg" alt="児島周辺の浅海が干拓され、排水と残留塩分の条件のもと耐塩性の比較的高い綿花が栽培されたことを示す断面模式図。地元の綿に始まった繊維業が外部原料と技術を取り込みながら足袋、学生服、ジーンズへ展開したことを示す。" width="1120" height="600" loading="lazy" decoding="async" />
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/kojima-cotton-textile-transition.svg" alt="左を陸側（西）、右を海側（東）とした概念断面。児島周辺の浅海が干拓され、排水と残留塩分の条件のもと耐塩性の比較的高い綿花が栽培されたことを示す断面模式図。地元の綿に始まった繊維業が外部原料と技術を取り込みながら足袋、学生服、ジーンズへ展開したことを示す。" width="1120" height="600" loading="lazy" decoding="async" />
   </div>
   <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。干拓地の残留塩分と綿花の耐塩性、原料・製品を変えながら発展した繊維産業の関係を整理した。地盤高・排水施設・作付面積は実測ではなく、単一の企業系譜を示すものでもない。資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a> <a href="#source-10">[10]</a> <a href="#source-12">[12]</a> <a href="#source-15">[15]</a>。</figcaption>
 </figure>
