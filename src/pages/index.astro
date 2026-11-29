@@ -1,6 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteSearch from '../components/SiteSearch.astro';
+import AtlasRegionMap from '../components/AtlasRegionMap.astro';
+import { regionalPlaces } from '../data/regionDirectory.js';
 import { cardPhotoId } from '../data/essayCardCopy.js';
 import { orderedBookArticles } from '../data/bookArticles.js';
 import { withMarkdownMetadata } from '../data/essayMarkdownMetadata.js';
@@ -151,6 +153,19 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
         })}
       </div>
     </section>
+
+    <div class="visual-home-section visual-home-map" id="home-region-map">
+      <AtlasRegionMap
+        places={regionalPlaces.filter(p=>Number.isFinite(p.lat)&&Number.isFinite(p.lon))}
+        headingLevel="h2"
+        fitMarkers={true}
+        kicker="MAP / 瀬戸内をひとめぐり"
+        title="地図で、寄り道。"
+        description="気になる港や島を地図から見つけよう。ピンを開くと、地域の紹介やエッセイへ進めます。"
+        actionHref="/setouchi-cultural-economic-atlas/places/"
+        actionLabel="写真と地名の一覧へ ↗"
+      />
+    </div>
 
     <section class="visual-home-section" aria-labelledby="visual-home-trails-title">
       <div class="visual-home-heading">
