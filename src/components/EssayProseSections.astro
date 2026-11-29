@@ -10,6 +10,11 @@ const allPhotoEvidence=[...photoEvidence,...tomoTwoActPortPhotos,...Object.value
 const photoById=Object.fromEntries(allPhotoEvidence.map((photo)=>[photo.id,photo]));
 const hero=article.heroPhoto?.imageUrl ? article.heroPhoto : photoById[article.heroPhotoId];
 const inlinePhotos=providedInlinePhotos || selectEssayInlinePhotos(article,photoById,hero);
+const explanatoryDiagrams={
+  'setouchi-250-submarine-caldrons':{heading:'水面の渦は、いくつもの条件が出会う場所に',file:'naruto-whirlpool-seafloor.svg',alt:'中央の速い潮と沿岸の遅い潮の境界に生じる渦と、海峡の縦断面にある海釜を示す模式図',caption:'SETOUCHI ATLAS独自の模式図。資料[1] [3] [5]に基づき、鳴門海峡を例に流速差と海底地形を整理。渦の位置・数・断面・水深は実測ではない。海釜だけで渦潮の有無が決まるわけではない。',refs:[1,3,5]},
+  'kurushima-tides-and-navigation':{heading:'北へ流れる日は右側、南へ流れる日は左側',file:'kurushima-tide-navigation.svg',alt:'北流時と南流時における来島海峡の西水道と中水道の航路の切り替わり',caption:'SETOUCHI ATLAS独自の模式図。海上保安庁の航法案内（資料[3]）と海上交通安全法（資料[4]）を基に整理。航路の形状は簡略化しており、航海用ではない。転流前後などには別途規定がある。',refs:[3,4]}
+};
+const explanatoryDiagram=explanatoryDiagrams[article.slug];
 const sections=(article.sections||[]).map((section,index)=>{
   const phrase=essayEmphasisForSection(article,index);
   let used=false;
@@ -45,6 +50,10 @@ const sections=(article.sections||[]).map((section,index)=>{
         </p>
       ))}
     </section>
+    {explanatoryDiagram?.heading===section.heading && <figure class="explanatory-figure">
+      <div class="explanatory-scroll"><img src={`/setouchi-cultural-economic-atlas/images/editorial/${explanatoryDiagram.file}`} alt={explanatoryDiagram.alt} width="1120" height="600" loading="lazy" decoding="async" /></div>
+      <figcaption><span class="explanatory-mobile">スマートフォンでは図を左右に動かしてご覧ください。</span>{explanatoryDiagram.caption} 参照：{explanatoryDiagram.refs.map(ref=><a href={`#source-${ref}`}>[{ref}] </a>)}</figcaption>
+    </figure>}
     {section.inlinePhoto && <figure class="essay-inline-photo">
       <a href={section.inlinePhoto.sourcePage} target="_blank" rel="noopener noreferrer" aria-label={`${section.inlinePhoto.title||'写真'}の出典を開く`}>
         <img src={section.inlinePhoto.imageUrl} alt={section.inlinePhoto.alt || section.inlinePhoto.title} loading="lazy" decoding="async" />
@@ -57,3 +66,12 @@ const sections=(article.sections||[]).map((section,index)=>{
     </figure>}
   </>
 ))}
+
+<style>
+.explanatory-figure{width:100%;max-width:920px;margin:2rem auto 2.5rem;padding:0}
+.explanatory-scroll{overflow-x:auto;overscroll-behavior-x:contain}
+.explanatory-scroll img{display:block;width:100%;height:auto;aspect-ratio:1120 / 600;border-radius:14px}
+.explanatory-figure figcaption{font-size:.83rem;line-height:1.9;margin:10px 2px 0;color:#697b70}
+.explanatory-mobile{display:none}
+@media(max-width:640px){.explanatory-scroll img{min-width:760px;max-width:none}.explanatory-mobile{display:block;font-weight:700;margin-bottom:6px}}
+</style>

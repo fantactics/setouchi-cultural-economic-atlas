@@ -36,7 +36,14 @@ editorialPhotoPlacements: []
 
 <figure class="hiketa-terrain-figure">
   <img src="/setouchi-cultural-economic-atlas/images/hiketa-sand-formation-diagram.svg" alt="左から安戸池、城山、引田の町を並べ、砂の堆積による地形変化を説明する模式図" loading="lazy" style="width:100%;height:auto;border-radius:12px" />
-  <figcaption>地形の形成過程を示すイメージ図。位置関係を理解するための概念図で、縮尺・方位・過去の海岸線、河川流路や土砂移動の方向を正確に復元したものではありません。城山の陸繋化の時期も確定していません。</figcaption>
+  <figcaption>SETOUCHI ATLAS独自の推定に基づくイメージ図。位置関係を理解するための概念図で、縮尺・方位・過去の海岸線、河川流路や土砂移動の方向を正確に復元したものではありません。城山の陸繋化の時期も確定していません。</figcaption>
+</figure>
+
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll">
+    <img src="/setouchi-cultural-economic-atlas/images/editorial/hiketa-tombolo-lagoon.svg" alt="城山の陸繋島と安戸池の潟湖を形成する砂の堆積過程を対比した概念図" width="1120" height="600" loading="lazy" decoding="async" />
+  </div>
+  <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の推定。資料<a href="#source-8">[8]</a> <a href="#source-13">[13]</a> <a href="#source-14">[14]</a>に基づく形成過程の模式図。過去の海岸線・年代・方位・土砂の移動方向を復元したものではない。</figcaption>
 </figure>
 
 同じ砂の動きは、少し西では別の風景を残した。安戸池である。

@@ -41,4 +41,5 @@
 <text x="57" y="621" font-size="24" font-weight="700" fill="#234659">地形変化のイメージ図</text>
 <text x="57" y="650" font-size="18" fill="#515d5f">※ 実際の縮尺・方位、古い海岸線、河道・土砂移動経路を正確に再現したものではありません。</text>
 <text x="57" y="677" font-size="18" fill="#515d5f">※ 城山が陸続きになった年代は未確定です。小海川の矢印は地形形成の説明用で、特定年代の流路を示しません。</text>
+<text x="1150" y="85" text-anchor="end" font-family="sans-serif" font-size="19" font-weight="700" fill="#455a66">SETOUCHI ATLAS</text>
 </svg>
