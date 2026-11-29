@@ -26,7 +26,7 @@ import '../styles/site-footer.css';
 const {
   siteKey = 'setouchi',
   title = 'SETOUCHI ATLAS',
-  description = 'ランドスケープ ＝ ネイチャー ｘ カルチャー。港町の路地、島の食卓、海辺の工場をめぐる瀬戸内のエッセイ集。',
+  description = '自然と文化の終わりのない相互作用を、瀬戸内の風景から読み解くエッセイ集。',
   image = 'https://www.city.takehara.lg.jp/material/images/group/14/9.jpg',
   imageAlt = '瀬戸内の町並み',
   structuredData = null,
@@ -163,8 +163,8 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
         {siteKey === 'setouchi' ? (
           <img
             class="setouchi-site-logo"
-            src={`${baseUrl}images/branding/setouchi-atlas-logo.webp`}
-            alt="SETOUCHI ATLAS — LANDSCAPE = NATURE × CULTURE"
+            src={`${baseUrl}images/branding/setouchi-atlas-logo-infinity.svg`}
+            alt="SETOUCHI ATLAS — LANDSCAPE = (NATURE × CULTURE)^∞"
             width="640"
             height="108"
             decoding="async"
@@ -172,8 +172,8 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
         ) : (
           <img
             class="kii-site-logo"
-            src={`${baseUrl}images/branding/kii-atlas-logo.webp`}
-            alt="KII ATLAS — ランドスケープ = ネイチャー × カルチャー"
+            src={`${baseUrl}images/branding/kii-atlas-logo-infinity.svg`}
+            alt="KII ATLAS — LANDSCAPE = (NATURE × CULTURE)^∞"
             width="500"
             height="167"
             decoding="async"
@@ -216,8 +216,8 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
           <a href={baseUrl} class="site-footer-logo-link" aria-label="SETOUCHI ATLAS トップへ">
             <img
               class="site-footer-logo"
-              src={`${baseUrl}images/branding/setouchi-atlas-logo.webp`}
-              alt="SETOUCHI ATLAS"
+              src={`${baseUrl}images/branding/setouchi-atlas-logo-infinity.svg`}
+              alt="SETOUCHI ATLAS — LANDSCAPE = (NATURE × CULTURE)^∞"
               width="640"
               height="108"
               loading="lazy"
@@ -235,8 +235,8 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
           </div>
           <a href={baseUrl} class="kii-site-footer-logo-link" aria-label="KII ATLAS トップへ">
             <img class="kii-site-footer-logo"
-              src={`${baseUrl}images/branding/kii-atlas-logo.webp`}
-              alt="KII ATLAS"
+              src={`${baseUrl}images/branding/kii-atlas-logo-infinity.svg`}
+              alt="KII ATLAS — LANDSCAPE = (NATURE × CULTURE)^∞"
               width="500" height="167" loading="lazy" decoding="async" />
           </a>
         </div>

@@ -4,7 +4,7 @@ export const atlasSites = {
   setouchi: {
     id: 'setouchi',
     name: 'SETOUCHI ATLAS',
-    tagline: 'ランドスケープ ＝ ネイチャー ｘ カルチャー',
+    tagline: 'LANDSCAPE = (NATURE × CULTURE)^∞',
     description: '港町の路地、島の食卓、海辺の工場をめぐる瀬戸内のエッセイ集。',
     basePath: '/setouchi-cultural-economic-atlas/',
     theme: 'sea',
@@ -23,7 +23,7 @@ export const atlasSites = {
   kii: {
     id: 'kii',
     name: 'KII ATLAS',
-    tagline: 'ランドスケープ = ネイチャー x カルチャー',
+    tagline: 'LANDSCAPE = (NATURE × CULTURE)^∞',
     description: '山、川、森、海。紀伊半島の風景から自然と文化のつながりをたどるエッセイ。',
     // Internal shared-build path; the standalone KII bundle rewrites this to its own domain.
     basePath: '/setouchi-cultural-economic-atlas/kii/',
