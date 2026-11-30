@@ -12,98 +12,88 @@ import { natureTopics } from '../../../data/natureTopics.js';
 const essays=publishedEssays.map((a)=>applyEssayEditorialOverride(enhanceBookArticle(a)));
 const natureGroups=naturalConditionTagIndex(essays);
 const tagCount=natureGroups.length;
-// Reader-facing broad entrances; detailed scientific tags remain intact.
+// Natural processes first, essays as evidence and further reading.
 const categoryDefinitions=[
-  {id:'weather',title:'雨・風・気候',description:'雨の少なさや風向き、日差しが、暮らしと仕事をどう変えた？',tags:['少雨','雨陰','日照','季節風','西風','潮風','台風']},
-  {id:'tides',title:'潮・海の動き',description:'潮の満ち引きや海流が、港や食卓に何をもたらした？',tags:['潮汐','潮流','急流','波浪','黒潮','海水交換','水温']},
-  {id:'coast',title:'島・海岸のかたち',description:'島、岬、浅瀬、入り江。そのかたちに人はどう応えた？',tags:['多島海','海峡','岬','入り江','リアス海岸','干潟','遠浅','砂州','砂嘴','砂底','砂礫底','岩礁']},
-  {id:'earth',title:'山・川・大地',description:'斜面や川、地層や土が、町と産業の形をどう決めた？',tags:['斜面','河口','洪水','地質','鉱床','土壌','津波','軟水','火山','断層','隆起','地殻変動','温泉','地下水']},
-  {id:'ecology',title:'海の豊かさを育む条件',description:'塩分や栄養、藻場など、目に見えにくい自然の働きに注目。',tags:['塩分','栄養塩','植物プランクトン','アマモ場']}
+  {id:'coast',number:'01',english:'COAST & LANDFORMS',title:'島々と海岸地形',description:'島、海峡、湾、干潟。海面の変動や地殻の動き、波・潮による侵食と堆積が、複雑な海岸線を形づくってきました。',observe:'岬の両側で波の当たり方を比べる。干潮時には、海岸の傾斜や砂の広がりにも注目したい。',photoId:'photo-ushimado-islands',tags:['多島海','海峡','岬','入り江','リアス海岸','干潟','遠浅','砂州','砂嘴','砂底','砂礫底','岩礁','斜面','海底地形']},
+  {id:'tides',number:'02',english:'TIDES & CURRENTS',title:'潮汐と潮流',description:'潮汐は海面の高さの周期的な変化、潮流はそれに伴う水の動きです。外海とつながる水道、広い灘、狭い海峡の組み合わせが、場所ごとに異なる流れを生みます。',observe:'海峡では流れの境界や水面の模様を、浜では潮位による水際の移動を観察する。安全な陸上から眺めたい。',photoId:'photo-naruto-whirlpool',topic:'tides',tags:['潮汐','潮流','急流','波浪','黒潮','海水交換','水温','津波']},
+  {id:'weather',number:'03',english:'CLIMATE & ATMOSPHERE',title:'気候・雨・風',description:'中国山地と四国山地に挟まれた瀬戸内では、比較的少雨の地域が広がります。ただし、季節風、海陸風、山の向きによって、同じ瀬戸内でも天候や風の通り道は異なります。',observe:'山の両側の雲の量や、海に面した斜面の向き、時間帯による風向きの変化を比べる。',tags:['少雨','雨陰','日照','季節風','西風','潮風','台風']},
+  {id:'earth',number:'04',english:'GEOLOGY & SOILS',title:'地質・岩石・土壌',description:'花崗岩や火山岩など、異なる時代に生まれた岩石が分布します。風化の進み方や断層、隆起は山の形や土の性質、地下水の通り道にも関係します。',observe:'露頭や海岸の岩の粒、色、割れ方、風化の様子を観察する。見た目だけで岩種や年代を断定しない。',topic:'geology',tags:['地質','鉱床','土壌','火山','断層','隆起','地殻変動']},
+  {id:'water',number:'05',english:'RIVERS & GROUNDWATER',title:'川と地下水',description:'降った雨は川を流れ、土や岩盤にも浸透します。流域の広さ、傾斜、岩盤の割れ目などによって、川の流れや地下水の分布、水質は変わります。',observe:'川の上流と下流で勾配や川底の石を比べる。湧水のある場所では周囲の地形にも目を向ける。',photoId:'photo-iwakuni-nishiki-river',topic:'water',tags:['河口','洪水','軟水','温泉','地下水']},
+  {id:'ecology',number:'06',english:'MARINE ECOLOGY',title:'海の生態系',description:'光、水温、塩分、栄養塩、海底の性質。これらの条件によって植物プランクトンや海藻、海草、魚介類の分布や季節変化が異なります。干潟や藻場は多様な生き物の生息場所です。',observe:'干潮時に露出する岩場の生き物の帯状分布や、砂浜と岩礁で見られる生き物の違いに注目する。',photoId:'photo-hijiki-species',tags:['塩分','栄養塩','植物プランクトン','アマモ場','海藻','生物の季節移動']},
+  {id:'forest',number:'07',english:'VEGETATION & SUCCESSION',title:'植生と森林の変化',description:'降水量や日照、岩石からできた土壌などは植生に関わります。森林の構成は一定ではなく、撹乱の頻度や種子の供給、遷移によっても変わっていきます。',observe:'尾根と谷で樹種や林床の明るさを比べる。アカマツの多い林では若木や広葉樹の混生にも注目したい。',tags:['植生','アカマツ林','植生遷移']}
 ];
 const assignedTags=new Set(categoryDefinitions.flatMap((group)=>group.tags));
 const unassigned=natureGroups.filter((group)=>!assignedTags.has(group.tag)).map((group)=>group.tag);
-const categories=[...categoryDefinitions,...(unassigned.length ? [{id:'other',title:'そのほかの自然条件',description:'新しいエッセイから見つかった自然の手がかり。',tags:unassigned}] : [])]
+const categories=[...categoryDefinitions,...(unassigned.length ? [{id:'other',title:'そのほかの自然条件',english:'OTHER NATURAL PROCESSES',number:'08',description:'自然環境に関わる追加の観察項目。',tags:unassigned}] : [])]
   .map((category)=>({
     ...category,
     groups:category.tags.map((tag)=>natureGroups.find((entry)=>entry.tag===tag)).filter(Boolean)
   }))
-  .filter((category)=>category.groups.length>0);
+  ;
 const photoById=Object.fromEntries([...photoEvidence,...Object.values(additionalPlacePhotos).flat()].map(photo=>[photo.id,photo]));
-const natureFeatures=natureTopics.map(topic=>{
-  const photo=topic.photoEssay ? essays.find(article=>article.slug===topic.photoEssay)?.heroPhoto : photoById[topic.photoId];
-  if(!photo?.imageUrl) throw Error('Missing nature topic cover: '+topic.id);
-  return {...topic,photo};
-});
+const hero=photoById['photo-ushimado-islands'];
+const natureFeatures=natureTopics.map(topic=>({...topic,displayTitle:({geology:'火山・断層・岩石',water:'少雨と水の循環',tides:'潮汐・潮流・海底地形'})[topic.id]||topic.title}));
+const naturePhotos=[...new Map([hero,...categories.map(category=>photoById[category.photoId])].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
+
 ---
-<BaseLayout title="自然条件から探す | SETOUCHI ATLAS" description="雨が少ないのに池が多い？ 潮が満ちると港が変わる？ 風景に隠れた自然のヒントから、瀬戸内の物語へ。">
-  <main class="nature-index">
-    <nav class="nature-back"><a href="/setouchi-cultural-economic-atlas/book/">← エッセイ一覧へ</a>　<a href="/setouchi-cultural-economic-atlas/book/culture/">文化・風習から探す →</a></nav>
+<BaseLayout title="瀬戸内の自然環境を読む | SETOUCHI ATLAS" description="多島海、潮汐と潮流、気候、地質、川と地下水、海の生態系、植生。瀬戸内の自然環境を観察し、その仕組みを読み解く自然誌の入口。">
+  <main class="nature-index nature-field-guide">
     <header class="nature-intro">
-      <p class="nature-kicker">NATURE × STORIES <span aria-hidden="true">✳</span></p>
-      <h1>風景の「なんで？」を探そう。</h1>
-      <p>雨が少ないのに、池がいっぱい。潮が満ちれば、港の景色が変わる。海へ落ちる斜面には、段々畑。<br />いつもの風景の裏にある、自然のヒントを探してみよう。</p>
+      <p class="nature-kicker">SETOUCHI NATURAL ATLAS</p>
+      <h1>自然環境から、瀬戸内を読む。</h1>
+      <p>島々の輪郭、海の流れ、山の岩石、風の通り道、森と海の生き物。瀬戸内の自然は、どのような仕組みで形づくられ、いまも変化しているのだろう。</p>
     </header>
-    <section class="nature-featured" aria-labelledby="nature-featured-title">
-      <div class="nature-section-title"><span>START HERE <span aria-hidden="true">✦</span></span><h2 id="nature-featured-title">自然と文化を、読み比べる。</h2></div>
-      <div class="nature-feature-grid">
-        {natureFeatures.map(({id,title,question,eyebrow,photo})=>
-          <a class="nature-feature-card" href={`/setouchi-cultural-economic-atlas/book/nature/${id}/`}>
-            <div class="nature-feature-image"><img src={photo.imageUrl} alt={photo.alt || photo.title} loading="eager" /></div>
-            <div class="nature-feature-copy"><small>{eyebrow}</small><h3>{title}</h3><p>{question}</p><span>総論・比較を読む <span aria-hidden="true">↗</span></span></div>
-          </a>
-        )}
-      </div>
-    </section>
+    {hero && <figure class="nature-landscape-hero"><img src={hero.imageUrl} alt={hero.alt||hero.title} fetchpriority="high" decoding="async" /><figcaption>{hero.title} — 瀬戸内の自然を見渡す</figcaption></figure>}
     <section class="nature-overview" aria-labelledby="nature-overview-title">
-      <div class="nature-section-title"><span>PICK A CLUE <span aria-hidden="true">✳</span></span><h2 id="nature-overview-title">どんな自然から、旅を始める？ <small>{tagCount}のヒント</small></h2></div>
-      <p>まず大きなテーマを選んで、気になる自然条件へ。詳しい言葉もそのまま残しています。</p>
-      <nav class="nature-category-nav" aria-label="自然条件の大きな分類">
-        {categories.map((category)=>(
-          <a href={`#nature-category-${category.id}`}>
-            <strong>{category.title}</strong>
-            <small>{category.groups.length}の自然条件</small>
-          </a>
-        ))}
+      <div class="nature-section-title"><span>NATURAL SYSTEMS</span><h2 id="nature-overview-title">瀬戸内の自然を構成するもの</h2></div>
+      <p>自然環境を七つの視点で見ていく。地形、気候、水、生き物は互いに関わりながら変化しています。</p>
+      <nav class="nature-category-nav" aria-label="自然環境の分類">
+        {categories.map(category=><a href={'#nature-category-'+category.id}><small>{category.number} / {category.english}</small><strong>{category.title}</strong><span>{category.groups.length}の自然条件 →</span></a>)}
       </nav>
     </section>
-    <div class="nature-category-results" aria-label="自然条件ごとのエッセイ">
-      {categories.map((category)=>(
-        <section class="nature-category" id={`nature-category-${category.id}`} aria-labelledby={`nature-heading-${category.id}`}>
+    <div class="nature-category-results" aria-label="自然環境の解説と観察の手がかり">
+      {categories.map(category=>{
+        const photo=photoById[category.photoId];
+        const topic=natureFeatures.find(t=>t.id===category.topic);
+        return <section class="nature-category" id={'nature-category-'+category.id} aria-labelledby={'nature-heading-'+category.id}>
           <div class="nature-category-heading">
-            <div>
-              <h2 id={`nature-heading-${category.id}`}>{category.title}</h2>
+            <div><p class="nature-system-number">{category.number} / {category.english}</p><h2 id={'nature-heading-'+category.id}>{category.title}</h2></div>
+            <a href="#nature-overview-title">分類一覧へ ↑</a>
+          </div>
+          <div class:list={['nature-system-intro',photo && 'nature-system-intro--photo']}>
+            {photo && <figure class="nature-system-photo"><img src={photo.imageUrl} alt={photo.alt||photo.title} loading="lazy" decoding="async"/><figcaption>{photo.title}</figcaption></figure>}
+            <div class="nature-system-text">
               <p>{category.description}</p>
+              {category.observe && <div class="nature-observation"><span>FIELD NOTES / 観察の手がかり</span><p>{category.observe}</p></div>}
+              {topic && <a class="nature-deep-link" href={'/setouchi-cultural-economic-atlas/book/nature/'+topic.id+'/'}>詳しい解説・比較：{topic.displayTitle} ↗</a>}
             </div>
-            <a href="#nature-overview-title" aria-label={`${category.title}から分類一覧に戻る`}>分類一覧へ ↑</a>
           </div>
-          <nav class="nature-chip-list" aria-label={`${category.title}の自然条件`}>
-            {category.groups.map(({tag,essays})=><a href={`#nature-${encodeURIComponent(tag)}`}><span>{tag}</span><small>{essays.length}篇</small></a>)}
-          </nav>
-          <div class="nature-results">
-            {category.groups.map(({tag,essays})=>(
-              <section class="nature-group" id={`nature-${tag}`} aria-label={tag}>
-                <header><h3>{tag}</h3><span>{essays.length}篇の物語</span><a href={`#nature-category-${category.id}`} aria-label={`${tag}から${category.title}に戻る`}>↑</a></header>
-                <ul>
-                  {essays.slice(0,4).map((article)=><li><a href={`/setouchi-cultural-economic-atlas/book/${article.slug}/`}><strong>{article.title}</strong><small>{article.subtitle||''}</small></a></li>)}
-                </ul>
-                {essays.length>4 && <details class="nature-more">
-                  <summary>ほかの物語も見る <span>{essays.length-4}篇</span></summary>
-                  <ul>{essays.slice(4).map((article)=><li><a href={`/setouchi-cultural-economic-atlas/book/${article.slug}/`}><strong>{article.title}</strong><small>{article.subtitle||''}</small></a></li>)}</ul>
-                </details>}
-              </section>
-            ))}
-          </div>
-        </section>
-      ))}
+          {category.groups.length>0 && <>
+            <h3 class="nature-conditions-title">自然条件をさらに読む</h3>
+            <nav class="nature-chip-list" aria-label={category.title+'の自然条件'}>
+              {category.groups.map(({tag,essays})=><a href={'#nature-'+encodeURIComponent(tag)}><span>{tag}</span><small>{essays.length}篇</small></a>)}
+            </nav>
+            <div class="nature-results">
+              {category.groups.map(({tag,essays})=><details class="nature-group" id={'nature-'+tag}>
+                <summary><strong>{tag}</strong><span>関連エッセイ {essays.length}篇</span></summary>
+                <ul>{essays.map(article=><li><a href={'/setouchi-cultural-economic-atlas/book/'+article.slug+'/'}><strong>{article.title}</strong><small>{article.subtitle||''}</small></a></li>)}</ul>
+              </details>)}
+            </div>
+          </>}
+        </section>;
+      })}
     </div>
     <details class="nature-notes">
-      <summary>自然条件タグと写真について <span aria-hidden="true">＋</span></summary>
-      <p>自然環境の条件だけをタグにしています。産業・料理・地名は含みません。記事の本文をもとに抽出した候補に、編集上の確認と補正を加えています。</p>
-      <p>写真の出典・撮影者・ライセンス：</p>
-      <ul>{natureFeatures.map(({photo})=><li><a href={photo.sourcePage} target="_blank" rel="noreferrer">{photo.title}</a> / {photo.author||'出典先参照'} / {photo.license||'利用条件は出典参照'}{photo.licenseUrl&&<>（<a href={photo.licenseUrl} target="_blank" rel="noreferrer">利用条件</a>）</>}</li>)}</ul>
+      <summary>自然条件タグと写真について</summary>
+      <p>自然環境の条件だけをタグにしています。記事の本文をもとに抽出した候補に編集上の確認と補正を加えています。観察の手がかりは一般的な視点であり、個々の地点での現象を保証するものではありません。</p>
+      <p>自然条件タグ：{tagCount}件。写真の出典・撮影者・ライセンス：</p>
+      <ul>{naturePhotos.map(photo=><li><a href={photo.sourcePage||photo.imageUrl} target="_blank" rel="noreferrer">{photo.title}</a> / {photo.author||'出典先参照'} / {photo.license||'利用条件は出典参照'}{photo.licenseUrl&&<>（<a href={photo.licenseUrl} target="_blank" rel="noreferrer">利用条件</a>）</>}</li>)}</ul>
     </details>
-    <p class="nature-end"><a href="/setouchi-cultural-economic-atlas/book/">ほかのエッセイも、のぞいてみる ↗</a></p>
+    <nav class="nature-end" aria-label="他の読み方"><a href="/setouchi-cultural-economic-atlas/book/">エッセイ一覧 ↗</a> <a href="/setouchi-cultural-economic-atlas/book/culture/">文化・風習から ↗</a></nav>
   </main>
+  <script is:inline>
+    (()=>{function openTarget(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(_){return}const target=document.getElementById(id);if(target?.matches('details.nature-group'))target.open=true;}openTarget();window.addEventListener('hashchange',openTarget);document.querySelectorAll('.nature-chip-list a').forEach(a=>a.addEventListener('click',()=>{const target=document.getElementById(decodeURIComponent(a.hash.slice(1)));if(target)target.open=true;}));})();
+  </script>
 </BaseLayout>
 
 <style>
@@ -190,4 +180,44 @@ const natureFeatures=natureTopics.map(topic=>{
   @media(max-width:700px){.nature-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nature-results{grid-template-columns:1fr}.nature-category-nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:530px){.nature-index{padding:17px 15px 54px}.nature-feature-grid{grid-template-columns:1fr;gap:14px}.nature-feature-image{aspect-ratio:16/9}.nature-intro>p:not(.nature-kicker) br{display:none}.nature-overview{padding:22px 16px;border-radius:18px}.nature-featured{margin-bottom:34px}.nature-section-title{gap:8px}.nature-category-nav{grid-template-columns:1fr}.nature-category-heading{align-items:start}.nature-category-heading>a{padding-top:5px}.nature-chip-list{gap:7px}.nature-chip-list a{padding:8px 12px}}
   @media(prefers-reduced-motion:reduce){.nature-feature-card,.nature-feature-image img,.nature-chip-list a{transition:none}}
+  /* A natural-history field guide, distinct from the cultural essay directory. */
+  .nature-field-guide{color:#203e42;padding-top:clamp(25px,4vw,48px);--nature-ink:#203e42;--nature-accent:#2d6d76}
+  .nature-field-guide .nature-kicker,.nature-field-guide .nature-system-number{color:#417b80;letter-spacing:.15em;font-weight:800;font-size:.71rem}
+  .nature-field-guide .nature-intro{max-width:880px;margin-bottom:24px}
+  .nature-field-guide .nature-intro h1{font-family:var(--book-serif,serif);font-size:clamp(2rem,4.5vw,3.5rem);font-weight:650;color:var(--nature-ink)}
+  .nature-landscape-hero{margin:0 0 38px;overflow:hidden}
+  .nature-landscape-hero img{display:block;width:100%;height:clamp(210px,36vw,455px);object-fit:cover;border-radius:8px}
+  .nature-landscape-hero figcaption,.nature-system-photo figcaption{font-size:.73rem;color:#637b7d;margin-top:7px}
+  .nature-field-guide .nature-overview{background:#edf5f4;border:1px solid #d5e3e1;border-radius:8px;padding:clamp(18px,3vw,30px);margin-bottom:48px}
+  .nature-field-guide .nature-section-title>span{background:transparent;color:#39747a;padding:0;letter-spacing:.13em}
+  .nature-field-guide .nature-section-title h2{font-family:var(--book-serif,serif)}
+  .nature-field-guide .nature-category-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#d5e3e1;border:1px solid #d5e3e1}
+  .nature-field-guide .nature-category-nav a{border:0;border-radius:0;background:#fcfdfb;color:var(--nature-ink);padding:16px;gap:7px}
+  .nature-field-guide .nature-category-nav a:hover{background:#e5f0ed}
+  .nature-field-guide .nature-category-nav small{font-size:.62rem;letter-spacing:.07em;color:#538087}
+  .nature-field-guide .nature-category-nav span{font-size:.75rem;color:#52777a}
+  .nature-field-guide .nature-category-results{gap:50px}
+  .nature-field-guide .nature-category-heading{border-color:#b6ced0;padding-bottom:12px;margin-bottom:20px}
+  .nature-system-number{margin:0 0 8px}
+  .nature-field-guide .nature-category-heading h2{font-family:var(--book-serif,serif);font-size:clamp(1.65rem,3vw,2.35rem);color:var(--nature-ink)}
+  .nature-system-intro{display:grid;gap:22px;margin:0 0 22px}
+  .nature-system-intro--photo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+  .nature-system-photo{margin:0;min-width:0}
+  .nature-system-photo img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
+  .nature-system-text>p{font-size:1rem;line-height:1.95;margin:0 0 16px;color:#3c5658}
+  .nature-observation{border-left:3px solid #86a8a0;padding:10px 15px;background:#f0f6f2;margin:12px 0}
+  .nature-observation span{font-size:.67rem;letter-spacing:.07em;font-weight:800;color:#45766a}
+  .nature-observation p{margin:6px 0 0;font-size:.88rem;line-height:1.8;color:#435e56}
+  .nature-deep-link{display:inline-block;font-size:.86rem;font-weight:700;color:#286b72;margin-top:8px;text-decoration:underline;text-underline-offset:4px}
+  .nature-conditions-title{font-size:.82rem;letter-spacing:.04em;color:#57797b;margin:18px 0 11px}
+  .nature-field-guide .nature-chip-list a{background:#eff6f5;color:#2e666d;border:1px solid #cbdfe0;border-radius:5px}
+  .nature-field-guide .nature-results{gap:9px}
+  .nature-field-guide .nature-group{border:1px solid #d6e2df;border-radius:5px;padding:12px 15px;background:#fff;box-shadow:none}
+  .nature-field-guide .nature-group summary{cursor:pointer;color:#274d51;font-size:.92rem}
+  .nature-field-guide .nature-group summary span{font-size:.72rem;color:#708789;margin-left:10px}
+  .nature-field-guide .nature-group[open] summary{padding-bottom:9px;border-bottom:1px solid #dbe7e4}
+  .nature-field-guide .nature-group li a:hover strong{color:#286b72}
+  .nature-field-guide .nature-end a{background:transparent;color:#316d73;border:1px solid #bad3d2;margin:3px}
+  @media(max-width:700px){.nature-system-intro--photo{grid-template-columns:1fr}.nature-field-guide .nature-category-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.nature-field-guide .nature-category-results{gap:36px}}
+  @media(max-width:380px){.nature-field-guide .nature-category-nav{grid-template-columns:1fr}}
 </style>

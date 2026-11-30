@@ -141,8 +141,8 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
       </div>
     </section>
 
-    {/* Template images are inert until selected, but remain visible to our build-time photo cache and link checker. */}
-    <template id="home-random-stories">
+    {/* Hidden lazy-loaded candidate cards remain available to our build-time photo cache and link checker. */}
+    <div id="home-random-stories" hidden aria-hidden="true" style="display:none">
       {randomStories.map(({article,photo})=>(
         <div data-random-slug={article.slug} data-photo-key={photo.imageUrl}>
           <a class="visual-home-feature" data-home-story={article.slug} href={'/setouchi-cultural-economic-atlas/book/'+article.slug+'/'} aria-label={article.title+'を読む'}>
@@ -156,7 +156,7 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
           <ul><li data-home-photo-key={photo.imageUrl}>{photo.sourcePage ? <a href={photo.sourcePage} target="_blank" rel="noreferrer">{photo.title || photo.alt}</a> : <span>{photo.title || photo.alt}</span>} — {photo.author || '出典はエッセイ参照'} {photo.licenseUrl ? <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a> : photo.license}</li></ul>
         </div>
       ))}
-    </template>
+    </div>
 
     <div class="visual-home-section visual-home-map" id="home-region-map">
       <AtlasRegionMap
@@ -261,7 +261,7 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
       const template=document.getElementById('home-random-stories');
       const credits=document.querySelector('[data-home-photo-credits]');
       if(!grid || !template || !credits) return;
-      const pool=[...template.content.querySelectorAll('[data-random-slug]')];
+      const pool=[...template.querySelectorAll('[data-random-slug]')];
       if(pool.length<4) return;
       const storageKey='setouchi-home-last-essay';
       let previous='';

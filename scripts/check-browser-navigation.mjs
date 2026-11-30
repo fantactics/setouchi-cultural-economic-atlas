@@ -11,7 +11,7 @@ const base='https://setouchi-atlas.pia2.org';
 const checks=[
   ['/', '偶然出会う、3篇。'],
   ['/book/', '今日は、どの瀬戸内へ？'],
-  ['/book/nature/', '風景の「なんで？」を探そう。'],
+  ['/book/nature/', '自然環境から、瀬戸内を読む。'],
   ['/book/culture/', '文化・風習から、瀬戸内を読む。'],
   ['/book/kojima-from-cotton-to-jeans/', 'この風景から、次の問いへ。']
 ];

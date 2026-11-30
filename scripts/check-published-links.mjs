@@ -204,7 +204,7 @@ for(const title of ["地下に隠れた風景","海を渡る知恵と祈り","�
 for(const slug of ["sanukite-stone-soundscape","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","kurushima-tides-and-navigation","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sanuki-store-the-rain","oysters-taste-of-small-seas","shodoshima-somen-to-sesame-oil"]) assert.ok(homepage.includes('/book/'+slug+'/'),'Missing reading trail essay: '+slug);
 
 // Verify the static fallback, plus a pool of distinct published essays for browser rotation.
-const randomPool=homepage.match(/<template id="home-random-stories">([\s\S]*?)<\/template>/)?.[1];
+const randomPool=homepage.includes('id="home-random-stories"') ? homepage : null;
 assert.ok(randomPool, "Homepage random essay template missing");
 const randomSlugs=[...randomPool.matchAll(/data-random-slug="([^"]+)"/g)].map(match=>match[1]);
 assert.ok(randomSlugs.length>=4 && new Set(randomSlugs).size===randomSlugs.length,"Random homepage essay pool must be distinct");
