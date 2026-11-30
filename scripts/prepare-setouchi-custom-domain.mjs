@@ -130,7 +130,7 @@ assert.ok(!saltSeriesHtml.includes('/book/four-salt-fields/'), 'Collection links
 assert.ok(!saltSeriesHtml.includes('/setouchi-cultural-economic-atlas/'), 'Old base path remains in salt-pan series');
 const featuredHomeHtml=await readFile(path.join(dist,'index.html'),'utf8');
 assert.ok(featuredHomeHtml.includes('/collections/salt-afterlife/'), 'Homepage lost comparison-series link');
-assert.ok(featuredHomeHtml.includes('初めての3篇'), 'Homepage introduction is no longer editorially curated');
+assert.ok(featuredHomeHtml.includes('偶然出会う、3篇。') && featuredHomeHtml.includes('home-random-stories'), 'Homepage random essay entry is missing');
 
 for (const slug of ['fish-waste-to-feed-and-citrus','citrus-pomace-cascade']) {
   assert.ok(!(await stat(path.join(dist,'book',slug,'index.html')).then(()=>true).catch(()=>false)), 'Withdrawn essay still published: '+slug);

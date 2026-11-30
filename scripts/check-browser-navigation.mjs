@@ -9,7 +9,7 @@ for(const name of candidates){try{await access(name);chrome=name;break;}catch{}}
 if(!chrome)throw Error('No Chrome executable for mobile navigation check');
 const base='https://setouchi-atlas.pia2.org';
 const checks=[
-  ['/', '初めての3篇'],
+  ['/', '偶然出会う、3篇。'],
   ['/book/', '今日は、どの瀬戸内へ？'],
   ['/book/nature/', '風景の「なんで？」を探そう。'],
   ['/book/culture/', '文化・風習から、瀬戸内を読む。'],
@@ -33,6 +33,13 @@ try {
       errors.push({pathname,http:res?.status(),...state});
     console.log('MOBILE NAV',pathname,JSON.stringify({http:res?.status(),...state}));
     if(pathname==='/'){
+      const readPicks=()=>page.$eval('[data-home-random-grid] a[data-home-story]',cards=>cards.map(card=>({slug:card.dataset.homeStory,href:card.getAttribute('href'),title:card.querySelector('h3')?.textContent,img:card.querySelector('img')?.getAttribute('src')})));
+      const first=await readPicks();
+      await page.reload({waitUntil:'domcontentloaded',timeout:45000});
+      const next=await readPicks();
+      const valid=picks=>picks.length===3 && new Set(picks.map(p=>p.slug)).size===3 && picks.every(p=>p.href?.endsWith('/book/'+p.slug+'/')&&p.title&&p.img);
+      if(!valid(first)||!valid(next)||first[0]?.slug===next[0]?.slug)errors.push({pathname,reason:'homepage random essay rotation failed',first,next});
+      console.log('HOMEPAGE ROTATION',JSON.stringify({first:first.map(p=>p.slug),next:next.map(p=>p.slug)}));
       const input=await page.$('.atlas-search-input');
       if(!input)errors.push({pathname,reason:'search input missing'});
       else {

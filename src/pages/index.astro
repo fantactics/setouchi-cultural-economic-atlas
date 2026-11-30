@@ -4,29 +4,14 @@ import SiteSearch from '../components/SiteSearch.astro';
 import AtlasRegionMap from '../components/AtlasRegionMap.astro';
 import { regionalPlaces } from '../data/regionDirectory.js';
 import { cardPhotoId } from '../data/essayCardCopy.js';
-import { orderedBookArticles } from '../data/bookArticles.js';
-import { withMarkdownMetadata } from '../data/essayMarkdownMetadata.js';
-import { kadaEssays } from '../data/kadaEssays.js';
-import { kadaIndustryEssay } from '../data/kadaIndustryEssay.js';
-import { cycleTourismEssay } from '../data/cycleTourismEssay.js';
-import { tomoTwoActPortEssay } from '../data/tomoTwoActPortEssay.js';
-import { portSystemEssays } from '../data/portSystemEssays.js';
-import { setouchiSushiEssay } from '../data/setouchiSushiEssay.js';
-import { setouchiShrimpEssay } from '../data/setouchiShrimpEssay.js';
-import { setouchiItinerantTradeBoatsEssay } from '../data/setouchiItinerantTradeBoatsEssay.js';
-import { setouchiShipMaterialsEssay } from '../data/setouchiShipMaterialsEssay.js';
-import { niboshiShirasuEssay } from '../data/niboshiShirasuEssay.js';
-import { kojimaCircularEssay } from '../data/kojimaCircularEssay.js';
-import { kojimaIslandEssays } from '../data/kojimaIslandEssays.js';
-import { quageoSetouchiEssays } from '../data/quageoSetouchiEssays.js';
-import { saltLandscapeNatureEssays } from '../data/saltLandscapeNatureEssays.js';
+import { publishedEssays } from '../data/publishedEssayList.js';
 import { essayIndexPhotoOverrides } from '../data/essayIndexPhotos.js';
 import { photoEvidence } from '../data/photoEvidence.js';
 import { additionalPlacePhotos } from '../data/additionalPlacePhotos.js';
 import '../styles/reader-navigation.css';
 import '../styles/home-landscape-refresh.css';
 
-const allEssays=[...orderedBookArticles,...kadaEssays,kadaIndustryEssay,cycleTourismEssay,tomoTwoActPortEssay,...portSystemEssays,kojimaCircularEssay,...kojimaIslandEssays,...quageoSetouchiEssays,...saltLandscapeNatureEssays,setouchiSushiEssay,setouchiShrimpEssay,setouchiItinerantTradeBoatsEssay,setouchiShipMaterialsEssay,niboshiShirasuEssay].filter(Boolean).map(withMarkdownMetadata);
+const allEssays=publishedEssays;
 const photoById=Object.fromEntries([...photoEvidence,...Object.values(additionalPlacePhotos).flat()].map((p)=>[p.id,p]));
 const essayPhoto=(article)=>{
   const curated=essayIndexPhotoOverrides[article.slug];
@@ -37,7 +22,7 @@ const essayPhoto=(article)=>{
   const ids=[article.heroPhotoId,...(article.sections||[]).flatMap((section)=>section.photoIds||[])].filter(Boolean);
   return ids.map((id)=>photoById[id]).find((photo)=>photo?.imageUrl) || null;
 };
-// The homepage's three representative essays are deliberately fixed by editorial choice.
+// Static fallback for crawlers and visitors without JavaScript. Browser visits rotate the three cards.
 const featuredSlugs=["setouchi-250-submarine-caldrons","nada-fushimi-watermill-rice-polishing","tatara-bridge-citrus-seasons"];
 const featuredArticles=featuredSlugs.map((slug)=>allEssays.find((article)=>article.slug===slug)).filter(Boolean);
 
@@ -104,11 +89,12 @@ const saltContrasts=[
   article:allEssays.find((article)=>article.slug===item.slug),
   photo:homePhotos[item.photoId]
 }));
-const homepagePhotos=[...new Map([
-  ...featuredArticles.map(featuredPhoto),
-  ...trailCards.map(trail=>trail.coverPhoto),
-  ...saltContrasts.map(item=>item.photo)
-].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
+const fixedSlugs=new Set([...readingTrails.flatMap(trail=>trail.slugs),...saltContrasts.map(item=>item.slug)]);
+const randomStories=allEssays.filter(article=>!fixedSlugs.has(article.slug)).map(article=>({article,photo:featuredPhoto(article)})).filter(story=>story.photo?.imageUrl);
+const fixedPhotos=[...new Map([...trailCards.map(trail=>trail.coverPhoto),...saltContrasts.map(item=>item.photo)].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
+const homepagePhotos=[...new Map([...fixedPhotos,...featuredArticles.map(featuredPhoto)].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
+const fixedPhotoKeys=new Set(fixedPhotos.map(photo=>photo.imageUrl));
+if(randomStories.length<4 || new Set(randomStories.map(story=>story.photo.imageUrl)).size<4) throw new Error('Not enough distinct published homepage essay photographs');
 if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhoto(article)?.imageUrl) ||
   trailCards.length!==3 || trailCards.some((trail)=>!trail.coverPhoto?.imageUrl || trail.articles.length!==3) ||
   saltContrasts.some((item)=>!item.article || !item.photo?.imageUrl) ||
@@ -126,15 +112,16 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
 
     <section class="visual-home-featured" aria-labelledby="visual-home-feature-title">
       <div class="visual-home-heading visual-home-heading--small">
-        <h2 id="visual-home-feature-title">初めての3篇</h2>
+        <h2 id="visual-home-feature-title">偶然出会う、3篇。</h2>
         <a href="/setouchi-cultural-economic-atlas/book/">すべてのエッセイ <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="visual-home-feature-grid">
+      <div class="visual-home-feature-grid" data-home-random-grid>
         {featuredArticles.map((article,index)=>{
           const photo=featuredPhoto(article);
           return <a
             class:list={['visual-home-feature',index===0 && 'visual-home-feature--large']}
             href={'/setouchi-cultural-economic-atlas/book/'+article.slug+'/'}
+            data-home-story={article.slug}
             aria-label={article.title+'を読む'}
           >
             <img
@@ -153,6 +140,23 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
         })}
       </div>
     </section>
+
+    {/* Template images are inert until selected, but remain visible to our build-time photo cache and link checker. */}
+    <template id="home-random-stories">
+      {randomStories.map(({article,photo})=>(
+        <div data-random-slug={article.slug} data-photo-key={photo.imageUrl}>
+          <a class="visual-home-feature" data-home-story={article.slug} href={'/setouchi-cultural-economic-atlas/book/'+article.slug+'/'} aria-label={article.title+'を読む'}>
+            <img src={photo.imageUrl} alt={photo.alt || article.title} loading="lazy" decoding="async" />
+            <div class="visual-home-feature-copy">
+              <span>{article.cities?.slice(0,2).join('・') || '瀬戸内'}</span>
+              <h3>{article.title}</h3>
+              <span class="visual-home-feature-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <ul><li data-home-photo-key={photo.imageUrl}>{photo.sourcePage ? <a href={photo.sourcePage} target="_blank" rel="noreferrer">{photo.title || photo.alt}</a> : <span>{photo.title || photo.alt}</span>} — {photo.author || '出典はエッセイ参照'} {photo.licenseUrl ? <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a> : photo.license}</li></ul>
+        </div>
+      ))}
+    </template>
 
     <div class="visual-home-section visual-home-map" id="home-region-map">
       <AtlasRegionMap
@@ -247,8 +251,63 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
     </section>
     <details class="visual-home-photo-credits">
       <summary>トップページの写真出典</summary>
-      <ul>{homepagePhotos.map(photo=><li>{photo.sourcePage ? <a href={photo.sourcePage} target="_blank" rel="noreferrer">{photo.title || photo.alt}</a> : <span>{photo.title || photo.alt}</span>} — {photo.author || '出典はエッセイ参照'} {photo.licenseUrl ? <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a> : photo.license}</li>)}</ul>
+      <ul data-home-photo-credits>{homepagePhotos.map(photo=><li data-home-photo-key={photo.imageUrl} data-home-fixed-credit={fixedPhotoKeys.has(photo.imageUrl) ? "true" : "false"}>{photo.sourcePage ? <a href={photo.sourcePage} target="_blank" rel="noreferrer">{photo.title || photo.alt}</a> : <span>{photo.title || photo.alt}</span>} — {photo.author || '出典はエッセイ参照'} {photo.licenseUrl ? <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a> : photo.license}</li>)}</ul>
     </details>
     <p class="visual-home-directory"><a href="/setouchi-cultural-economic-atlas/book/">すべてのエッセイを一覧で見る <span aria-hidden="true">↗</span></a></p>
   </main>
+  <script is:inline>
+    (() => {
+      const grid=document.querySelector('[data-home-random-grid]');
+      const template=document.getElementById('home-random-stories');
+      const credits=document.querySelector('[data-home-photo-credits]');
+      if(!grid || !template || !credits) return;
+      const pool=[...template.content.querySelectorAll('[data-random-slug]')];
+      if(pool.length<4) return;
+      const storageKey='setouchi-home-last-essay';
+      let previous='';
+      try { previous=sessionStorage.getItem(storageKey)||''; } catch (_) {}
+      function rotate(){
+        const shuffled=[...pool];
+        for(let i=shuffled.length-1;i>0;i--){
+          const j=Math.floor(Math.random()*(i+1));
+          [shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];
+        }
+        if(shuffled[0].dataset.randomSlug===previous){
+          const j=1+Math.floor(Math.random()*(shuffled.length-1));
+          [shuffled[0],shuffled[j]]=[shuffled[j],shuffled[0]];
+        }
+        const chosen=[];
+        const images=new Set();
+        for(const story of shuffled){
+          if(images.has(story.dataset.photoKey)) continue;
+          images.add(story.dataset.photoKey);
+          chosen.push(story);
+          if(chosen.length===3) break;
+        }
+        if(chosen.length!==3) return;
+        const cards=chosen.map((story,index)=>{
+          const card=story.querySelector('a.visual-home-feature').cloneNode(true);
+          const img=card.querySelector('img');
+          card.classList.toggle('visual-home-feature--large',index===0);
+          img.loading=index===0?'eager':'lazy';
+          img.fetchPriority=index===0?'high':'auto';
+          return card;
+        });
+        grid.replaceChildren(...cards);
+        credits.querySelectorAll('li:not([data-home-fixed-credit="true"])').forEach(li=>li.remove());
+        const credited=new Set([...credits.querySelectorAll('[data-home-photo-key]')].map(li=>li.dataset.homePhotoKey));
+        for(const story of chosen){
+          const key=story.dataset.photoKey;
+          if(credited.has(key)) continue;
+          const li=story.querySelector('li[data-home-photo-key]').cloneNode(true);
+          credits.append(li);
+          credited.add(key);
+        }
+        previous=chosen[0].dataset.randomSlug;
+        try { sessionStorage.setItem(storageKey,previous); } catch (_) {}
+      }
+      rotate();
+      window.addEventListener('pageshow',event=>{if(event.persisted)rotate()});
+    })();
+  </script>
 </BaseLayout>

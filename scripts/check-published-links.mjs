@@ -175,7 +175,7 @@ for(const id of ["awaji","tatsuno","kojima","kojima-bay","hiroshima","hinase-isl
 }
 assert.ok(regionIndex.includes('44 PLACES') || regionIndex.includes('45 PLACES') || /\d+ PLACES/.test(regionIndex),'Region directory count missing');
 const homepage=readFileSync(path.join(dist,'index.html'),'utf8');
-for(const fragment of ['初めての3篇','3つの読書の旅','塩田の、その先。']){
+for(const fragment of ['偶然出会う、3篇。','3つの読書の旅','塩田の、その先。']){
   assert.ok(homepage.includes(fragment),`Missing homepage editorial section: ${fragment}`);
 }
 // Photo-first layout should preserve all three entry points, three expandable
@@ -203,7 +203,12 @@ assert.ok(indexHtml.includes(setodaPhoto), 'Setoda discovery card must use the a
 for(const title of ["地下に隠れた風景","海を渡る知恵と祈り","水が育てた食の風景"]) assert.ok(homepage.includes(title),'Missing refreshed trail: '+title);
 for(const slug of ["sanukite-stone-soundscape","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","kurushima-tides-and-navigation","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sanuki-store-the-rain","oysters-taste-of-small-seas","shodoshima-somen-to-sesame-oil"]) assert.ok(homepage.includes('/book/'+slug+'/'),'Missing reading trail essay: '+slug);
 
-// Verify the current representative essays, in addition to the reading trails.
+// Verify the static fallback, plus a pool of distinct published essays for browser rotation.
+const randomPool=homepage.match(/<template id="home-random-stories">([\s\S]*?)<\/template>/)?.[1];
+assert.ok(randomPool, "Homepage random essay template missing");
+const randomSlugs=[...randomPool.matchAll(/data-random-slug="([^"]+)"/g)].map(match=>match[1]);
+assert.ok(randomSlugs.length>=4 && new Set(randomSlugs).size===randomSlugs.length,"Random homepage essay pool must be distinct");
+for(const slug of randomSlugs) assertPage("book/"+slug);
 for(const slug of ["setouchi-250-submarine-caldrons","nada-fushimi-watermill-rice-polishing","tatara-bridge-citrus-seasons"]) assert.ok(homepage.includes('/book/'+slug+'/'),'Missing representative homepage essay: '+slug);
 
  
