@@ -15,6 +15,7 @@ for(const item of items){
   if(!existsSync(resolve('public/images',item.file)))throw Error('Missing explanatory diagram: '+item.file);
 }
 const essayCount=new Set(items.map(item=>item.slug)).size;
+const essayHref=(item)=>base+'book/'+item.slug+'/';
 ---
 <BaseLayout title="図解で読み解く瀬戸内" description="SETOUCHI ATLASのオリジナル模式図ギャラリー。地形、潮流、森林、産業、都市、公共インフラ。目に見える風景の奥にある仕組みを、図解とエッセイで読み解く。" image={base+'images/editorial/kashino-water-balance.svg'} imageAlt="水没ペンション村の水収支の模式図">
   <main class="diagram-gallery" id="top">
@@ -28,7 +29,7 @@ const essayCount=new Set(items.map(item=>item.slug)).size;
     <nav class="gallery-contents" aria-label="図解のテーマ">
       {groups.map(group=><a href={'#'+group.id}>{group.name}<small>{group.items.length}</small></a>)}
     </nav>
-    <p class="gallery-method">図は文献や観察に基づく概念図です。実測の再現ではない部分や独自の推定は、図と注記に示しています。詳しい根拠・参考文献は各エッセイをご覧ください。</p>
+    <p class="gallery-method">図は文献や観察に基づく概念図です。実測の再現ではない部分や独自の推定は、図と注記に示しています。図やタイトルを選ぶと、その図を掲載したエッセイを読めます。図だけを拡大したい場合は「図を拡大」を選んでください。詳しい根拠・参考文献は各エッセイに掲載しています。</p>
     {groups.map(group=>(
       <section class="gallery-group" id={group.id} aria-labelledby={group.id+'-title'}>
         <header class="gallery-group-heading">
@@ -37,16 +38,18 @@ const essayCount=new Set(items.map(item=>item.slug)).size;
         <div class="gallery-grid">
           {group.items.map(item=>(
             <article class="gallery-card" id={item.id}>
-              <a class="gallery-image" href={base+'images/'+item.file} target="_blank" rel="noopener" aria-label={item.title+'の図を拡大表示（新しいタブ）'}>
-                <img src={base+'images/'+item.file} alt={item.title+'。'+item.description} width={item.width} height={item.height} loading="lazy" decoding="async" />
-                <span class="gallery-enlarge">拡大表示 ↗</span>
-              </a>
+              <div class="gallery-image-wrap">
+                <a class="gallery-image" href={essayHref(item)} aria-label={bySlug.get(item.slug).title+'を読む'}>
+                  <img src={base+'images/'+item.file} alt={item.title+'。'+item.description} width={item.width} height={item.height} loading="lazy" decoding="async" />
+                </a>
+                <a class="gallery-enlarge" href={base+'images/'+item.file} target="_blank" rel="noopener" aria-label={item.title+'の図を拡大表示（新しいタブ）'}>図を拡大 ↗</a>
+              </div>
               <div class="gallery-card-content">
                 <p class="gallery-place">{item.place}</p>
-                <h3>{item.title}</h3>
+                <h3><a href={essayHref(item)}>{item.title}</a></h3>
                 <p class="gallery-description">{item.description}</p>
                 <p class="gallery-note">{item.note}</p>
-                <a class="gallery-essay-link" href={base+'book/'+item.slug+'/'}>エッセイを読む <span aria-hidden="true">↗</span><span class="gallery-essay-title">{bySlug.get(item.slug).title}</span></a>
+                <a class="gallery-essay-link" href={essayHref(item)}><span class="gallery-essay-label">エッセイを読む <span aria-hidden="true">→</span></span><span class="gallery-essay-title">{bySlug.get(item.slug).title}</span></a>
               </div>
             </article>
           ))}
@@ -73,16 +76,16 @@ const essayCount=new Set(items.map(item=>item.slug)).size;
     .gallery-group-heading p{font-size:.88rem;margin:0;color:#63786c;line-height:1.65}
     .gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
     .gallery-card{min-width:0;display:flex;flex-direction:column;border:1px solid #dce5db;border-radius:14px;background:#fffdf8;overflow:hidden}
-    .gallery-image{display:flex;position:relative;align-items:center;justify-content:center;aspect-ratio:1120/650;padding:8px;background:#fafaf5;color:#365d4f;text-decoration:none}
+    .gallery-image-wrap{position:relative}.gallery-image{display:flex;position:relative;align-items:center;justify-content:center;aspect-ratio:1120/650;padding:8px;background:#fafaf5;color:#365d4f;text-decoration:none}
     .gallery-image img{width:100%;height:100%;object-fit:contain;display:block;min-width:0}
-    .gallery-enlarge{position:absolute;right:9px;bottom:9px;background:#fffdf5;border:1px solid #d7dfd2;color:#385e50;font-size:.72rem;padding:5px 8px;border-radius:5px;line-height:1.2}
+    .gallery-enlarge{position:absolute;right:9px;bottom:9px;background:#fffdf5;border:1px solid #d7dfd2;color:#385e50;font-size:.78rem;padding:10px 12px;border-radius:5px;line-height:1.2;text-decoration:none}
     .gallery-card-content{padding:17px 20px 18px;display:flex;flex:1;flex-direction:column}
     .gallery-place{color:#a8664e;font-size:.75rem;font-weight:750;margin:0 0 5px}
     .gallery-card h3{font-size:clamp(1.05rem,1.6vw,1.27rem);font-weight:750;color:#294b41;margin:0 0 9px;line-height:1.5}
     .gallery-description{font-size:.91rem;color:#435f53;line-height:1.7;margin:0 0 9px}
     .gallery-note{font-size:.76rem;color:#6a776b;line-height:1.65;margin:0 0 16px}
-    .gallery-essay-link{display:block;padding-top:11px;margin-top:auto;border-top:1px solid #e4e9e0;font-size:.84rem;font-weight:750;text-decoration:none;color:#286a5c}
-    .gallery-essay-title{display:block;font-size:.8rem;font-weight:500;margin-top:5px;line-height:1.6}
+    .gallery-card h3 a{color:inherit;text-decoration:none}.gallery-essay-link{display:block;padding:12px 14px;margin-top:auto;border:1px solid #dce5db;border-radius:8px;background:#edf3ed;font-size:.88rem;font-weight:750;text-decoration:none;color:#286a5c}.gallery-essay-label{display:block}
+    .gallery-essay-title{display:block;font-size:.94rem;font-weight:700;margin-top:5px;line-height:1.6}
     .gallery-back{display:block;text-align:right;margin-top:13px;color:#527467;font-size:.78rem;text-decoration:none}
     .diagram-gallery a:hover{text-decoration:underline;text-underline-offset:3px}
     .diagram-gallery a:focus-visible{outline:3px solid #d9a36b;outline-offset:3px}
