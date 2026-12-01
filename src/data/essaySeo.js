@@ -16,6 +16,7 @@ const finishSentence=(value)=>{
 // These are hypotheses about reader questions, not measured search volumes.
 // The title shown to readers in the article remains article.title.
 export const essaySeoFocus={
+  'akitsu-saijo-soft-water-sake':{title:'安芸津・西条の日本酒はなぜ有名？軟水醸造法と杜氏の歴史',description:'広島の安芸津で米と海運を背景に生まれた酒造業。三浦仙三郎の軟水醸造法が西条へ伝わり、中硬水、鉄道、精米技術と結びついた歴史をたどる。'},
   'granite-soils-peach-olive':{title:'花崗岩の真砂土はなぜ白桃とオリーブに適する？岡山・小豆島の地質',description:'岡山の白桃と小豆島のオリーブに共通する花崗岩由来の土壌。排水性と窒素、土石流による扇状地形成、1976年の災害とオリーブ公園の関係を読み解く。'},
   'mihara-castle-to-multimodal-city':{
     title:'三原城はなぜ鉄道に貫かれた？山陽鉄道と新幹線が残した城跡',

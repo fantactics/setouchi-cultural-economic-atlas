@@ -120,6 +120,17 @@ export const diagramGroups = [
     "intro": "自然条件が仕事を育み、人の仕事が自然や土地利用を変える。",
     "items": [
       {
+        "id": "akitsu-saijo-rice-and-brewing",
+        "file": "editorial/akitsu-saijo-rice-and-brewing.svg",
+        "slug": "akitsu-saijo-soft-water-sake",
+        "place": "安芸津・西条",
+        "title": "米は海へ、酒造りの知恵は山へ",
+        "description": "西条盆地から安芸津へ米が運ばれ、安芸津から西条へ杜氏と醸造技術が伝わった。",
+        "note": "時代の異なる移動を示す概念図。経路・量は復元していない。",
+        "width": 1120,
+        "height": 600
+      },
+      {
         "id": "pine-forest",
         "file": "editorial/salt-pine-regeneration.svg",
         "slug": "salt-fuel-pine-forests",

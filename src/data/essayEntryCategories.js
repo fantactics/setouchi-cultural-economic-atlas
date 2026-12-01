@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'akitsu-saijo-soft-water-sake':['food','townscape','industry','ports'],
   'granite-soils-peach-olive':['agriculture','food'],
   'salt-fields-fuel-supply-landscape': ['industry','ports'],
   'salt-fuel-pine-forests': ['industry','sea'],
