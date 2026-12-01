@@ -5889,8 +5889,8 @@ bookArticles.push({
 bookArticles.push({
   "slug": "kashino-sunken-pension-village",
   "part": "土地は、何度でも使い直される",
-  "title": "海に戻ったのではない。ポンプが止まり、ペンションが沈んだ",
-  "subtitle": "牛窓・鹿忍の塩田跡に、水面から屋根だけが残る理由",
+  "title": "水没ペンション村の水は、どこから来るのか",
+  "subtitle": "牛窓・鹿忍の旧塩田に流れ込む、山の水と海の水の可能性",
   "cities": [
     "牛窓",
     "鹿忍",
