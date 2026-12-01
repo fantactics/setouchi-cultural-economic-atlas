@@ -11,7 +11,7 @@ lead: "宮島へ渡るフェリーの運賃と一緒に徴収される百円。�
 narrativeMode: "sketch"
 provisionalConclusion: "来訪者によって増える行政需要への費用負担を求め、海に囲まれた地理的条件と船舶の運賃徴収を活用した。"
 openQuestions: ["訪問税導入前後の行政需要と税収の長期的な変化"]
-sources: [{"id":1,"title":"新しい財源確保策について（2020年）","publisher":"宮島財源確保検討委員会","url":"https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/48644.pdf"},{"id":2,"title":"宮島訪問税の概要","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/59551.html"},{"id":3,"title":"宮島訪問税の導入までの過程","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/92470.html"},{"id":4,"title":"議会広報さくら第67号 議員全員協議会","publisher":"廿日市市議会","url":"https://www.city.hatsukaichi.hiroshima.jp/site/shigikai/59897.html"},{"id":5,"title":"沖縄県市町村における法定外税の概要","publisher":"沖縄県","url":"https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/016/781/houteigaizei_gaiyou.pdf"},{"id":6,"title":"宮島訪問税の令和7年度活用事業","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/98132.pdf"},{"id":7,"title":"宮島訪問税の活用","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/135335.html"},{"id":8,"title":"橋の維持・管理のための施策","publisher":"岩国市 錦帯橋公式サイト","url":"https://kintaikyo.iwakuni-city.net/tech/build3.html"}]
+sources: [{"id":1,"title":"新しい財源確保策について（2020年）","publisher":"宮島財源確保検討委員会","url":"https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/48644.pdf"},{"id":2,"title":"宮島訪問税の概要","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/59551.html"},{"id":3,"title":"宮島訪問税の導入までの過程","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/92470.html"},{"id":4,"title":"議会広報さくら第67号 議員全員協議会","publisher":"廿日市市議会","url":"https://www.city.hatsukaichi.hiroshima.jp/site/shigikai/59897.html"},{"id":5,"title":"沖縄県市町村における法定外税の概要","publisher":"沖縄県","url":"https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/016/781/houteigaizei_gaiyou.pdf"},{"id":6,"title":"宮島訪問税の令和7年度活用事業","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/98132.pdf"},{"id":7,"title":"宮島訪問税の活用","publisher":"廿日市市","url":"https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/135335.html"},{"id":8,"title":"橋の維持・管理のための施策","publisher":"岩国市 錦帯橋公式サイト","url":"https://kintaikyo.iwakuni-city.net/tech/build3.html"},{"id":9,"title":"山梨県富士山吉田口県有登下山道の通行について","publisher":"山梨県","url":"https://www.pref.yamanashi.jp/fujisan/siyouryou.html"},{"id":10,"title":"静岡県各3登山口における登山規制の実施","publisher":"静岡県","url":"https://www.pref.shizuoka.jp/kankosports/kanko/mtfuji/1002809/1086228/1072062.html"},{"id":11,"title":"令和8年度の富士登山について","publisher":"山梨県","url":"https://www.pref.yamanashi.jp/fujisan/annzenn/documents/r8fujitozan.html"}]
 researchLinks: [{"label":"岩国・錦帯橋の橋出米","href":"/setouchi-cultural-economic-atlas/book/iwakuni-river-city/"},{"label":"宮島の下水道と景観","href":"/setouchi-cultural-economic-atlas/book/miyajima-sewage-and-sacred-landscape/"},{"label":"安芸津・西条の酒造りと水源保全","href":"/setouchi-cultural-economic-atlas/book/akitsu-saijo-soft-water-sake/"}]
 migration: {"status":"native-editorial","publicUrl":"/book/miyajima-visitor-tax/"}
 ---
@@ -116,6 +116,16 @@ migration: {"status":"native-editorial","publicUrl":"/book/miyajima-visitor-tax/
 ただし、沖縄の四村では税の使途を定めた法定外目的税として導入されているのに対し、宮島訪問税は法定外普通税で、使途は法的に限定されていない。島民の課税上の扱いにも違いがある。 [2](#source-2) [5](#source-5)
 
 それぞれの島が、地域の事情に応じて制度を設計してきたのである。
+
+## 山にも、徴収のための入口がある
+
+海だけではない。山岳地形も、人の移動経路を限ることがある。
+
+富士山では2025年から、山梨県側と静岡県側の四つの主要登山ルートで、原則として一人一回四千円の支払いが必要になった。2026年の開山期間も同額で、登山口などで徴収される。 [9](#source-9) [10](#source-10) [11](#source-11)
+
+ただし、宮島のような税ではない。山梨県側は県有登下山道の使用料、静岡県側は入山手続に係る手数料である。登山者の安全確保や環境保全を目的とする登山規制と一体の制度だ。 [9](#source-9) [10](#source-10) [11](#source-11)
+
+海を渡る船と、山を登る道。制度は異なるが、自然地理的な条件によって来訪経路が限られることが、費用を徴収する仕組みを成立させやすくしている点では共通している。
 
 ## 百円が四億円になる
 

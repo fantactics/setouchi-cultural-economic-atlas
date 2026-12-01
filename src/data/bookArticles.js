@@ -8623,6 +8623,24 @@ bookArticles.push({
       "title": "橋の維持・管理のための施策",
       "publisher": "岩国市 錦帯橋公式サイト",
       "url": "https://kintaikyo.iwakuni-city.net/tech/build3.html"
+    },
+    {
+      "id": 9,
+      "title": "山梨県富士山吉田口県有登下山道の通行について",
+      "publisher": "山梨県",
+      "url": "https://www.pref.yamanashi.jp/fujisan/siyouryou.html"
+    },
+    {
+      "id": 10,
+      "title": "静岡県各3登山口における登山規制の実施",
+      "publisher": "静岡県",
+      "url": "https://www.pref.shizuoka.jp/kankosports/kanko/mtfuji/1002809/1086228/1072062.html"
+    },
+    {
+      "id": 11,
+      "title": "令和8年度の富士登山について",
+      "publisher": "山梨県",
+      "url": "https://www.pref.yamanashi.jp/fujisan/annzenn/documents/r8fujitozan.html"
     }
   ],
   "researchLinks": [
@@ -8874,6 +8892,36 @@ bookArticles.push({
         },
         {
           "text": "それぞれの島が、地域の事情に応じて制度を設計してきたのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "山にも、徴収のための入口がある",
+      "paragraphs": [
+        {
+          "text": "海だけではない。山岳地形も、人の移動経路を限ることがある。",
+          "refs": []
+        },
+        {
+          "text": "富士山では2025年から、山梨県側と静岡県側の四つの主要登山ルートで、原則として一人一回四千円の支払いが必要になった。2026年の開山期間も同額で、登山口などで徴収される。",
+          "refs": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "text": "ただし、宮島のような税ではない。山梨県側は県有登下山道の使用料、静岡県側は入山手続に係る手数料である。登山者の安全確保や環境保全を目的とする登山規制と一体の制度だ。",
+          "refs": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "text": "海を渡る船と、山を登る道。制度は異なるが、自然地理的な条件によって来訪経路が限られることが、費用を徴収する仕組みを成立させやすくしている点では共通している。",
           "refs": []
         }
       ],
