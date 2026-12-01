@@ -33,7 +33,7 @@ try {
       errors.push({pathname,http:res?.status(),...state});
     console.log('MOBILE NAV',pathname,JSON.stringify({http:res?.status(),...state}));
     if(pathname==='/'){
-      const readPicks=()=>page.$eval('[data-home-random-grid] a[data-home-story]',cards=>cards.map(card=>({slug:card.dataset.homeStory,href:card.getAttribute('href'),title:card.querySelector('h3')?.textContent,img:card.querySelector('img')?.getAttribute('src')})));
+      const readPicks=()=>page.evaluate(()=>Array.from(document.querySelectorAll('[data-home-random-grid] a[data-home-story]')).map(card=>({slug:card.dataset.homeStory,href:card.getAttribute('href'),title:card.querySelector('h3')?.textContent,img:card.querySelector('img')?.getAttribute('src')})));
       const first=await readPicks();
       await page.reload({waitUntil:'domcontentloaded',timeout:45000});
       const next=await readPicks();
