@@ -7,6 +7,17 @@ export const diagramGroups = [
     "intro": "海岸線の変化、地中の水、目に見えない地質構造。",
     "items": [
       {
+  "id": "granite-olive-fan",
+  "file": "editorial/granite-olive-fan.svg",
+  "slug": "granite-soils-peach-olive",
+  "place": "小豆島・西村",
+  "title": "花崗岩の風化とオリーブ畑",
+  "description": "真砂土の斜面から運ばれた砂礫が栽培適地を形成し、豪雨時には再び土砂が流れ込む。",
+  "note": "形成過程の概念図。実測断面・災害経路の復元ではない。",
+  "width": 1120,
+  "height": 600
+},
+      {
         "id": "hiketa-tombolo-lagoon",
         "file": "editorial/hiketa-tombolo-lagoon.svg",
         "slug": "hiketa-castle-port-town",

@@ -7785,7 +7785,302 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "granite-soils-peach-olive",
+  "part": "海と島",
+  "title": "水はけのよい土が、白桃とオリーブを育てた",
+  "subtitle": "瀬戸内の花崗岩――果樹の栽培適地と土砂災害を生む大地",
+  "cities": [
+    "岡山",
+    "小豆島"
+  ],
+  "primaryPlaces": [
+    "shodoshima"
+  ],
+  "keywords": [
+    "花崗岩",
+    "真砂土",
+    "まさ土",
+    "白桃",
+    "清水白桃",
+    "オリーブ",
+    "岡山",
+    "小豆島",
+    "西村",
+    "扇状地",
+    "土石流",
+    "窒素",
+    "排水性",
+    "通気性",
+    "福家梅太郎"
+  ],
+  "heroPhoto": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shodoshima%20Olive%20Park%20Shodo%20Island%20Japan12bs3.jpg?width=1600",
+    "title": "オリーブ園から海を見る",
+    "alt": "小豆島オリーブ公園の斜面と瀬戸内海",
+    "caption": "小豆島オリーブ公園（2012年撮影）。1976年の被災状況を示す写真ではない。",
+    "author": "663highland",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Shodoshima_Olive_Park_Shodo_Island_Japan12bs3.jpg"
+  },
+  "lead": "関西から瀬戸内で見かける白っぽい土。花崗岩が風化してできた真砂土の性質を手掛かりに、岡山の白桃、小豆島のオリーブ、そして土石流が形づくった風景を読み解く。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "排水性と通気性は両果樹の栽培条件の一つで、白桃では成熟期の窒素過剰を避けることも重要。西村では風化花崗岩と土石流堆積物の上にオリーブ園が広がり、1976年の被災地が公園として整備された。",
+  "openQuestions": [
+    "西村地区の個別園地の粒径・保水力と母材の差",
+    "福家梅太郎の栽培地選定に関する当時の調査記録"
+  ],
+  "researchLinks": [
+    {
+      "label": "小豆島のオリーブと食文化",
+      "href": "/setouchi-cultural-economic-atlas/book/shodoshima-open-island/"
+    },
+    {
+      "label": "製塩業とアカマツ林",
+      "href": "/setouchi-cultural-economic-atlas/book/salt-fuel-pine-forests/"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "土の地域差と地質",
+      "publisher": "DOWAエコジャーナル",
+      "url": "https://www.dowa-ecoj.jp/sonomichi/chishitsugaku/01.html"
+    },
+    {
+      "id": 2,
+      "title": "黒ボク土",
+      "publisher": "農研機構 日本土壌インベントリー",
+      "url": "https://soil-inventory.rad.naro.go.jp/explain/D.html"
+    },
+    {
+      "id": 3,
+      "title": "花崗岩の風化",
+      "publisher": "中国地質調査業協会",
+      "url": "https://www.chugoku-geo.or.jp/geological_encyclopedia/chugoku001.html"
+    },
+    {
+      "id": 4,
+      "title": "藤井雄一郎「岡山の白桃―独自の発達と品質向上への努力―」（2011）",
+      "publisher": "日本食生活学会誌 21巻4号 268–271頁",
+      "url": "https://www.jstage.jst.go.jp/article/jisdh/21/4/21_4_268/_article/-char/ja/"
+    },
+    {
+      "id": 5,
+      "title": "モモの高糖度園における土壌特性",
+      "publisher": "岡山県農業総合センター農業試験場（農研機構掲載）",
+      "url": "https://www.naro.go.jp/org/warc/research_results/h12/kankyo/cgk00115.html"
+    },
+    {
+      "id": 6,
+      "title": "オリーブの栽培条件と管理",
+      "publisher": "香川県",
+      "url": "https://www.pref.kagawa.lg.jp/noshishozu/noshi_olive/saibai.html"
+    },
+    {
+      "id": 7,
+      "title": "香川県とオリーブ",
+      "publisher": "香川県",
+      "url": "https://www.pref.kagawa.lg.jp/noshishozu/noshi_olive/kagawa.html"
+    },
+    {
+      "id": 8,
+      "title": "小豆島オリーブ植栽110周年記念収穫祭",
+      "publisher": "小豆島観光協会",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000039045.html"
+    },
+    {
+      "id": 9,
+      "title": "長谷川修一「小豆島はなぜオリーブの島になったのか？」（2018）",
+      "publisher": "ビジネス香川",
+      "url": "https://www.bk-web.jp/post.php?id=734"
+    },
+    {
+      "id": 10,
+      "title": "防府市における土石流災害（2009年7月21日）について",
+      "publisher": "産総研 地質調査総合センター",
+      "url": "https://www.gsj.jp/hazards/landslide/houhu.html"
+    },
+    {
+      "id": 11,
+      "title": "花崗岩の風化特性に着目した降雨に対する切土のり面の安定性に関する検討",
+      "publisher": "地盤工学ジャーナル",
+      "url": "https://www.jstage.jst.go.jp/article/jgs/11/1/11_103/_article/-char/ja/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "関西の土は白い",
+      "paragraphs": [
+        {
+          "text": "関西の土は白い、といわれる。",
+          "refs": []
+        },
+        {
+          "text": "山道や公園でよく見かける白っぽい砂のような土。関西の多くの地域では見慣れた光景だが、日本中の土がこうした色をしているわけではない。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "関東の台地には、火山灰を母材とし、有機物を蓄積した黒ボク土が広く分布する。一方、関西から瀬戸内にかけてよく見られる白っぽい土の一つが、花崗岩の風化による真砂土（まさど）である。",
+          "refs": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "瀬戸内では、この土が岡山の白桃と小豆島のオリーブの栽培にも関わっている。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "硬い岩石が、砂になる",
+      "paragraphs": [
+        {
+          "text": "花崗岩は地下深くでマグマがゆっくり冷えて固まった岩石で、主に石英、長石、雲母からなる。硬く、石材にも使われるが、地表近くでは長い時間をかけて風化する。",
+          "refs": []
+        },
+        {
+          "text": "水が岩石の割れ目に入り、長石や雲母の一部は粘土鉱物へ変化する。風化に強い石英などが砂粒として残り、岩石は崩れやすい真砂土になる。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "砂の割合が多い真砂土は水を通しやすい反面、水分や養分を保持する力が弱い傾向がある。農業にとっては、必ずしも恵まれた土とはいえない。",
+          "refs": []
+        },
+        {
+          "text": "ところが、育てる植物によっては、その性質が好都合に働くのがおもしろい。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "果樹の根は、呼吸している",
+      "paragraphs": [
+        {
+          "text": "植物の根には水や養分だけでなく、酸素も必要だ。土の隙間が長時間水で満たされると、根の呼吸が妨げられ、水や養分を吸収する働きも低下する。",
+          "refs": []
+        },
+        {
+          "text": "桃もオリーブも過湿を苦手とする果樹である。特にオリーブは根の通気性を必要とし、香川県の栽培指針でも、排水の悪い土や地下水位の高い土地では生育が悪くなるとされている。",
+          "refs": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "水を蓄えることと同じくらい、余分な水を逃がすことが大切なのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "肥料が残りにくい土で、甘い桃をつくる",
+      "paragraphs": [
+        {
+          "text": "岡山県南部の果樹産地には花崗岩由来の砂壌土が広がる。岡山県の農業研究所で果樹を研究していた藤井雄一郎氏は、白桃の栽培が発達した背景として、少雨と長い日照時間に加え、肥料の効き目が長く残りにくい土壌の性質を挙げている。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "窒素は枝や葉の成長に必要だが、果実が熟す時期に過剰になると品質に悪影響を及ぼす。",
+          "refs": []
+        },
+        {
+          "text": "岡山県農業試験場が清水白桃の36園地（高糖度園23、低糖度園13）を比較したところ、水を通しやすく硬すぎない土の園地に高糖度園が多かった。さらに、透水性の高い園地でも土壌中の窒素が過剰になると、低糖度園の割合が増える傾向が見られた。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "肥料を保持する力が弱い土は、成熟期に窒素を過剰に残さないという点では利点にもなる。もちろん、窒素が少なければ少ないほどよいわけではない。岡山の白桃のおいしさは、こうした土壌の性質と、品種改良や栽培技術の組み合わせによって育まれてきた。",
+          "refs": [
+            4,
+            5
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "土石流がつくったオリーブ畑",
+      "paragraphs": [
+        {
+          "text": "1908年、国は三重、香川、鹿児島の三県でオリーブの試験栽培を始めた。栽培が定着したのは小豆島だった。",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "text": "香川県農事試験場の初代場長、福家梅太郎は、苗木を携えて島に渡り、山野を歩いて土質を調べたと伝えられている。選ばれた西村地区は、南に向かって緩やかに傾斜する日当たりのよい土地だった。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "text": "香川大学の長谷川修一氏によれば、西村には花崗岩が風化してできた真砂土の斜面と、そこから土石流で運ばれた砂礫が堆積した緩斜面があり、オリーブはその両方に植えられている。",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "text": "山から運ばれた砂や礫が、根の過湿を防ぐ水はけのよい土地をつくった。オリーブにも適度な水分と養分が必要なので、不足する分は栽培管理で補う。",
+          "refs": [
+            6,
+            9
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "オリーブ畑をつくった力が、オリーブ畑を襲う",
+      "paragraphs": [
+        {
+          "text": "1976年9月、台風17号による豪雨が小豆島を襲った。",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "text": "花崗岩が風化した斜面では、豪雨で浸透した水が透水性の低い層の上などに滞留し、斜面が崩れることがある。崩れた土砂は水と混じり、谷を流れ下る。",
+          "refs": [
+            3,
+            10,
+            11
+          ]
+        },
+        {
+          "text": "西村でも土石流が発生した。かつて砂礫が運ばれて栽培適地となった場所に、再び土砂が流れ込んだのである。その被災地は後にオリーブ公園として整備された。",
+          "refs": [
+            9
+          ]
+        },
+        {
+          "text": "花崗岩が風化して生まれる真砂土。水はけのよさは白桃とオリーブの栽培に好都合に働く。一方、山の斜面の真砂土は豪雨で崩れ、土砂災害を引き起こすこともある。",
+          "refs": []
+        },
+        {
+          "text": "小豆島のオリーブ公園には、花崗岩の風化がもたらす恩恵と災害の歴史が、一つの風景の中に刻まれている。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+});
+
+export const storyOrder = ["granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));

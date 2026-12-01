@@ -16,6 +16,7 @@ const finishSentence=(value)=>{
 // These are hypotheses about reader questions, not measured search volumes.
 // The title shown to readers in the article remains article.title.
 export const essaySeoFocus={
+  'granite-soils-peach-olive':{title:'花崗岩の真砂土はなぜ白桃とオリーブに適する？岡山・小豆島の地質',description:'岡山の白桃と小豆島のオリーブに共通する花崗岩由来の土壌。排水性と窒素、土石流による扇状地形成、1976年の災害とオリーブ公園の関係を読み解く。'},
   'mihara-castle-to-multimodal-city':{
     title:'三原城はなぜ鉄道に貫かれた？山陽鉄道と新幹線が残した城跡',
     description:'海上交通の拠点だった三原城は、1894年に本丸を山陽鉄道が横切り、近代の駅に場所を譲った。城跡と石垣、港湾整備、歴史的景観の喪失をたどる。'

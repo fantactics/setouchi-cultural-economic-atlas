@@ -56,6 +56,9 @@ export const naturalConditionRules = [
   {tag:'台風', pattern:/台風|暴風雨|高潮/},
   {tag:'砂州', pattern:/砂州|州が伸び|砂が堆積/},
   {tag:'砂嘴', pattern:/砂嘴|海へ伸びた砂の土地|細長い砂の土地/},
+  {tag:'花崗岩',pattern:/花崗岩/},
+  {tag:'真砂土',pattern:/真砂土|マサ土|まさ土/},
+  {tag:'土石流',pattern:/土石流/},
   {tag:'海底地形',pattern:/海釜|海底地形|海底の凹地/},
   {tag:'植生',pattern:/植生|樹種構成|二次林/},
   {tag:'アカマツ林',pattern:/アカマツ林|マツ林|松林/},
@@ -67,6 +70,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
+  'granite-soils-peach-olive':['花崗岩','真砂土','土石流'],
   'setouchi-250-submarine-caldrons':['海底地形','潮流','海峡'],
   'kashino-sunken-pension-village':['地下水','潮汐','洪水'],
   'salt-fields-fuel-supply-landscape':['少雨','日照','土壌'],

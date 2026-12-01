@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'granite-soils-peach-olive':['agriculture','food'],
   'salt-fields-fuel-supply-landscape': ['industry','ports'],
   'salt-fuel-pine-forests': ['industry','sea'],
   'nada-fushimi-watermill-rice-polishing': ['food','industry','urban'],
