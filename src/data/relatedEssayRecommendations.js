@@ -4,6 +4,7 @@ import { getNaturalConditionTags } from './naturalEnvironmentTags.js';
 import { getCultureTags } from './cultureTraditionTags.js';
 // Explicit connections outrank broad theme similarity; no research notes are included.
 const curated = {
+  'miyajima-visitor-tax':['iwakuni-river-city','miyajima-sewage-and-sacred-landscape','akitsu-saijo-soft-water-sake'],
   'granite-soils-peach-olive':['shodoshima-open-island','salt-fuel-pine-forests','mikan-slope-and-varieties'],
   'salt-fields-fuel-supply-landscape':['salt-fuel-pine-forests','takehara-salt-capital-to-townscape','ako-after-salt-fields'],
   'salt-fuel-pine-forests':['salt-fields-fuel-supply-landscape','takehara-salt-capital-to-townscape','ako-after-salt-fields'],
@@ -49,7 +50,7 @@ const curated = {
   'niboshi-shirasu-two-food-cultures':['ibuki-fat-sardines-revalued','kitan-strait-tai-to-shirasu','setouchi-shrimp-middle-layer'],
   'oyster-shells-after-the-meal':['oyster-shells-where-they-go','oysters-taste-of-small-seas','kojima-jeans-circular-economy'],
   'shodoshima-somen-to-sesame-oil':['shodoshima-open-island','tatsuno-water-castle-and-soy-sauce','sanuki-store-the-rain'],
-  'iwakuni-river-city':['sanuki-store-the-rain','mihara-castle-to-multimodal-city','takamatsu-sea-castle-to-gateway'],
+  'iwakuni-river-city':['miyajima-visitor-tax','sanuki-store-the-rain','mihara-castle-to-multimodal-city'],
   'shimonoseki-resource-made-by-market':['kada-sea-bream-one-line','oysters-taste-of-small-seas'],
   'matsuyama-three-centers-one-city':['takamatsu-sea-castle-to-gateway','mihara-castle-to-multimodal-city','setouchi-itinerant-trade-boats'],
   'hiketa-castle-port-town':['takamatsu-sea-castle-to-gateway','iwagi-salt-pans-to-shrimp-ponds','ushimado-nagahama-kinkai-two-reclaimed-landscapes'],

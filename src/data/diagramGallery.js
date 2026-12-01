@@ -204,6 +204,17 @@ export const diagramGroups = [
     "intro": "土地の使い方と、暮らしや産業を支える施設の仕組み。",
     "items": [
       {
+        "id": "miyajima-visitor-tax-gateway",
+        "file": "editorial/miyajima-visitor-tax-gateway.svg",
+        "slug": "miyajima-visitor-tax",
+        "place": "宮島",
+        "title": "海という天然の徴税境界",
+        "description": "来訪経路が多い観光都市と、フェリーで入島する宮島を比較する。",
+        "note": "課税・徴収の概念図。実際の航路・地形は再現していない。",
+        "width": 1120,
+        "height": 600
+      },
+      {
         "id": "naoshima-water",
         "file": "naoshima-two-water-sources.svg",
         "slug": "naoshima-water-across-sea",

@@ -8519,7 +8519,455 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "miyajima-visitor-tax",
+  "part": "町は、何度でもつくり直される",
+  "title": "海に囲まれた島だからこそ、徴収できる税がある",
+  "subtitle": "宮島訪問税と、観光地の社会インフラを守る仕組み",
+  "cities": [
+    "宮島",
+    "廿日市"
+  ],
+  "primaryPlaces": [
+    {
+      "id": "miyajima",
+      "name": "宮島",
+      "prefecture": "広島県",
+      "group": "islands",
+      "lat": 34.296,
+      "lon": 132.319,
+      "aliases": [
+        "厳島",
+        "廿日市市宮島町"
+      ],
+      "subtitle": "海に囲まれた世界遺産の島。",
+      "photoEssay": "miyajima-visitor-tax"
+    }
+  ],
+  "keywords": [
+    "宮島訪問税",
+    "入域税",
+    "宿泊税",
+    "入湯税",
+    "原因者課税",
+    "地方財政",
+    "コモンズ",
+    "地域経営",
+    "観光",
+    "フェリー",
+    "社会インフラ",
+    "自然環境保全"
+  ],
+  "heroPhoto": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Itsukushima_Island%2C_Mt_Misen%2C_Torii_of_Itsukushima_Shrine_and_Ferry_for_Miyajima_Route_001.jpg?width=1400",
+    "title": "海から望む宮島",
+    "alt": "海上から見た宮島と厳島神社の鳥居",
+    "caption": "海から望む宮島と厳島神社の大鳥居、宮島航路のフェリー。",
+    "kind": "photo",
+    "author": "Naokijp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Itsukushima_Island%2C_Mt_Misen%2C_Torii_of_Itsukushima_Shrine_and_Ferry_for_Miyajima_Route_001.jpg"
+  },
+  "lead": "宮島へ渡るフェリーの運賃と一緒に徴収される百円。宿泊税では届かない日帰り客にも費用を分担してもらうため、海という天然の境界と既存の航路を生かした地域経営の仕組みをたどる。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "来訪者によって増える行政需要への費用負担を求め、海に囲まれた地理的条件と船舶の運賃徴収を活用した。",
+  "openQuestions": [
+    "訪問税導入前後の行政需要と税収の長期的な変化"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "新しい財源確保策について（2020年）",
+      "publisher": "宮島財源確保検討委員会",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/48644.pdf"
+    },
+    {
+      "id": 2,
+      "title": "宮島訪問税の概要",
+      "publisher": "廿日市市",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/59551.html"
+    },
+    {
+      "id": 3,
+      "title": "宮島訪問税の導入までの過程",
+      "publisher": "廿日市市",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/92470.html"
+    },
+    {
+      "id": 4,
+      "title": "議会広報さくら第67号 議員全員協議会",
+      "publisher": "廿日市市議会",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/site/shigikai/59897.html"
+    },
+    {
+      "id": 5,
+      "title": "沖縄県市町村における法定外税の概要",
+      "publisher": "沖縄県",
+      "url": "https://www.pref.okinawa.lg.jp/_res/projects/default_project/_page_/001/016/781/houteigaizei_gaiyou.pdf"
+    },
+    {
+      "id": 6,
+      "title": "宮島訪問税の令和7年度活用事業",
+      "publisher": "廿日市市",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/98132.pdf"
+    },
+    {
+      "id": 7,
+      "title": "宮島訪問税の活用",
+      "publisher": "廿日市市",
+      "url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/110/135335.html"
+    },
+    {
+      "id": 8,
+      "title": "橋の維持・管理のための施策",
+      "publisher": "岩国市 錦帯橋公式サイト",
+      "url": "https://kintaikyo.iwakuni-city.net/tech/build3.html"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "岩国・錦帯橋の橋出米",
+      "href": "/setouchi-cultural-economic-atlas/book/iwakuni-river-city/"
+    },
+    {
+      "label": "宮島の下水道と景観",
+      "href": "/setouchi-cultural-economic-atlas/book/miyajima-sewage-and-sacred-landscape/"
+    },
+    {
+      "label": "安芸津・西条の酒造りと水源保全",
+      "href": "/setouchi-cultural-economic-atlas/book/akitsu-saijo-soft-water-sake/"
+    }
+  ],
+  "migration": {
+    "status": "native-editorial",
+    "publicUrl": "/book/miyajima-visitor-tax/"
+  },
+  "sections": [
+    {
+      "heading": "フェリーに乗るときに払う百円",
+      "paragraphs": [
+        {
+          "text": "宮島口からフェリーに乗り、海を渡る。船が進むにつれて、緑豊かな山の麓に、厳島神社の朱色の大鳥居が見えてくる。",
+          "refs": []
+        },
+        {
+          "text": "宮島を訪れる人は、2023年10月から、原則として一人百円の税を納めることになった。",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "宮島訪問税である。",
+          "refs": []
+        },
+        {
+          "text": "通常はフェリーの乗船券を購入するときに、運賃と一緒に徴収される。交通系ICカードで改札を通る場合も同じだ。",
+          "refs": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "ところで、観光客から税を徴収したいと考えている自治体は、全国にある。なぜ宮島では、宿泊する人だけでなく、島を訪れる人そのものに課税することができたのだろうか。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "人口千数百人の島に、年間数百万人が訪れる",
+      "paragraphs": [
+        {
+          "text": "制度検討当時、宮島の人口は1,548人（2020年4月）、2019年の来島者数は延べ460万人を超えていた。島の住民の何千倍もの人々が、毎年訪れる。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "観光客が増えれば、飲食店や土産物店、旅館などの売上が増え、地域経済は潤う。",
+          "refs": []
+        },
+        {
+          "text": "一方で、公衆トイレの清掃、ごみの処理、道路や歩道の維持、消防・救急体制の整備など、行政が担う仕事も増える。自然環境や歴史的な町並みを守るためにも費用がかかる。",
+          "refs": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "こうした費用を賄うのは、主として地域の住民や企業が納める税金と、国などから配分される財源である。",
+          "refs": []
+        },
+        {
+          "text": "しかし、観光客が増えたからといって、行政需要の増加に見合う税収が得られるとは限らない。普通地方交付税の算定においても、外部から訪れる観光客の数を直接の基礎とする措置はない。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "観光地に特有の社会インフラを、地域の住民や企業の納税だけで支え続けることには限界がある。",
+          "refs": []
+        },
+        {
+          "text": "そこで、観光客にも費用の一部を負担してもらおうという議論が生まれる。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "観光客から税を徴収する難しさ",
+      "paragraphs": [
+        {
+          "text": "全国の温泉地では、古くから入湯税が徴収されてきた。近年では、宿泊税を導入する自治体も増えている。",
+          "refs": []
+        },
+        {
+          "text": "入湯税は鉱泉浴場で、宿泊税はホテルや旅館などで徴収できる。利用者が必ず通る場所があり、代金を支払う機会もあるからだ。",
+          "refs": []
+        },
+        {
+          "text": "いわば、徴税のための「関所」が存在する。",
+          "refs": []
+        },
+        {
+          "text": "ところが、日帰りで観光地を訪れ、町並みを眺め、散策を楽しんで帰る人からは、どこで税を徴収すればよいのだろうか。",
+          "refs": []
+        },
+        {
+          "text": "自家用車で訪れる人もいれば、鉄道やバスを利用する人もいる。入場料の必要な観光施設に立ち寄る人ばかりでもない。",
+          "refs": []
+        },
+        {
+          "text": "すべての観光客に公平に負担を求めようとしても、共通の徴収場所を設けるのは難しい。",
+          "refs": []
+        },
+        {
+          "text": "宮島でも、制度の検討当時、宿泊者は来島者の一割に満たなかった。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "宿泊税を導入したとしても、大多数の日帰り観光客には直接的な税負担を求めることができない。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海という天然の境界",
+      "paragraphs": [
+        {
+          "text": "ところが、宮島には他の多くの観光地にはない条件がある。",
+          "refs": []
+        },
+        {
+          "text": "海に囲まれていることである。",
+          "refs": []
+        },
+        {
+          "text": "宮島には本土と結ぶ橋がない。通常、島へ渡るには船に乗らなければならない。",
+          "refs": []
+        },
+        {
+          "text": "日帰り客も宿泊客も、温泉に入る人も入らない人も、同じように海を渡る。",
+          "refs": []
+        },
+        {
+          "text": "フェリーという、ほぼすべての訪問者が利用する交通機関が存在するのである。",
+          "refs": []
+        },
+        {
+          "text": "廿日市市は、この交通機関を税の徴収にも利用することにした。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "新たに島の入口に徴税窓口を設けるのではなく、船舶運航事業者などが運賃とともに税を徴収し、市に納める。自家用船などで上陸する場合も、別途申告納付の仕組みがある。",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "海が課税区域の境界となり、フェリー乗り場が徴収の拠点となった。",
+          "refs": []
+        },
+        {
+          "text": "島であることは、交通や物流の面では不便な条件である。しかし、訪問者から広く税を徴収するという点では、むしろ好都合に働くのがおもしろい。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "島に住む人は、なぜ払わないのか",
+      "paragraphs": [
+        {
+          "text": "宮島の住民は訪問税の課税対象外である。一定の条件を満たす島内への通勤者や通学者も対象外となる。",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "ここには、廿日市市が制度を検討する過程で行った、課税の考え方の転換がある。",
+          "refs": []
+        },
+        {
+          "text": "当初検討された入域税は、宮島の自然や文化、公共サービスから利益を得る人に負担を求めるという、応益課税の考え方に基づいていた。",
+          "refs": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "しかし、それでは日常生活のために島を出入りする住民にも、負担を求めることになる。",
+          "refs": []
+        },
+        {
+          "text": "最終的に採用されたのは、観光客などの来訪によって新たに生じたり、増加したりする行政需要の費用を、その来訪者にも負担してもらうという考え方だった。",
+          "refs": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "原因者課税と呼ばれる。",
+          "refs": []
+        },
+        {
+          "text": "観光客の来訪が地域にもたらす経済的な利益と、来訪によって増える行政の仕事。その二つを区別して考えた制度なのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "沖縄の離島でも",
+      "paragraphs": [
+        {
+          "text": "海を越えて訪れる人に税を課す仕組みは、宮島が初めてではない。",
+          "refs": []
+        },
+        {
+          "text": "沖縄県の伊是名村では2005年に環境協力税が導入された。その後、伊平屋村、渡嘉敷村、座間味村でも同様の制度が始まった。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "いずれも入域一回につき百円を徴収し、自然環境の保全や観光施設の維持管理などに活用している。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "ただし、沖縄の四村では税の使途を定めた法定外目的税として導入されているのに対し、宮島訪問税は法定外普通税で、使途は法的に限定されていない。島民の課税上の扱いにも違いがある。",
+          "refs": [
+            2,
+            5
+          ]
+        },
+        {
+          "text": "それぞれの島が、地域の事情に応じて制度を設計してきたのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "百円が四億円になる",
+      "paragraphs": [
+        {
+          "text": "一人が支払う金額は百円だが、毎年数百万人が訪れる宮島では、まとまった財源になる。",
+          "refs": []
+        },
+        {
+          "text": "2024年度の宮島訪問税の税収は約3億9,400万円。2025年度には約4億2,400万円となった。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "税収は、公衆トイレの維持管理、海岸の漂着ごみの回収、町家の修理、弥山の展望休憩所の管理、救急搬送体制の整備などに活用されている。",
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "2025年度、宮島地域では244件の救急搬送があり、そのうち159件は訪問者の搬送だった。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "観光客が増えることで、どのような行政需要が生まれるのかを示す、具体的な数字である。",
+          "refs": []
+        },
+        {
+          "text": "宮島口の交通渋滞対策にも訪問税が活用されている。観光による負荷は、島の中だけで生じるわけではないからだ。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "もちろん、税を徴収する仕組みを維持するためにも費用がかかる。2025年度には、船舶運航事業者などへの徴収事務奨励金や証明書発行機の保守管理など、徴収関連の主な経費が約3,000万円に上った。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "既存の交通機関を利用できるという地理的な利点はあるが、それでも徴収には人の仕事と費用が必要なのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "風景を守るための百円",
+      "paragraphs": [
+        {
+          "text": "広島湾の西岸に位置する岩国では、江戸時代、錦帯橋を維持するために「橋出米」という制度が設けられた。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "text": "橋を架ける技術だけでは、美しい木造橋を何百年も残すことはできない。修理や架け替えの費用を集め続ける仕組みが必要だった。",
+          "refs": []
+        },
+        {
+          "text": "宮島の風景を守るためにも、継続的に費用を集める仕組みが必要である。",
+          "refs": []
+        },
+        {
+          "text": "ただし、今日の宮島を訪れるのは、地域の住民だけではない。国内外から数百万人もの人々がやってくる。",
+          "refs": []
+        },
+        {
+          "text": "そこで宮島は、海に囲まれた島という地理的条件を生かし、風景を守る費用を、広く訪問者にも分担してもらうことにした。",
+          "refs": []
+        },
+        {
+          "text": "フェリーの甲板から眺める大鳥居、手入れされた町並み、弥山の山道。",
+          "refs": []
+        },
+        {
+          "text": "次に宮島を訪れるときには、乗船券に含まれる百円が、どのような仕事を支えているのかにも目を向けてみたい。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+});
+
+export const storyOrder = ["miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
