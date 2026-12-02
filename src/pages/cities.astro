@@ -1,62 +1,261 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { publishedEssays } from '../data/publishedEssayList.js';
-import { regionIdForName, regionById, regionalPlaces } from '../data/regionDirectory.js';
-import { kadaEssays } from '../data/kadaEssays.js';
-import { places } from '../data/places.js';
-import { hinasePlace } from '../data/hinasePlace.js';
-import { additionalPlaces } from '../data/additionalPlaces.js';
-import { setouchiItinerantTradeBoatsEssay } from '../data/setouchiItinerantTradeBoatsEssay.js';
-import { setouchiShipMaterialsEssay } from '../data/setouchiShipMaterialsEssay.js';
+import { regionById, regionPhotoFor } from '../data/regionDirectory.js';
+import { essayIndexPhotoOverrides } from '../data/essayIndexPhotos.js';
+import { photoEvidence } from '../data/photoEvidence.js';
 
-const allPlaces=[...places,hinasePlace,...additionalPlaces];
-const allBookArticles=publishedEssays;
-const aliases={
-  '児島':['shimotsui'],'下津井':['shimotsui'],'倉敷':['shimotsui'],'井原':[],
-  '今治':['imabari'],'波止浜':['imabari'],'来島海峡':['imabari'],
-  '新居浜':['niihama'],'別子':['niihama'],'東平':['niihama'],
-  '小豆島':['shodoshima'],'御手洗':['mitarai'],'多度津':['tadotsu'],'尾道':['onomichi'],
-  '鞆の浦':['tomonoura'],'赤穂':['ako'],'竹原':['takehara'],'坂出':['sakaide'],
-  '防府（三田尻）':['hofu'],'牛窓':['ushimado'],'日生':['hinase'],
-  '加太':['kada'],'鳴門':['naruto'],'明石':['akashi']
-};
-const essayCities=[...kadaEssays,setouchiItinerantTradeBoatsEssay,setouchiShipMaterialsEssay].flatMap((article)=>article.cities);
-const allCities=[...new Set([...regionalPlaces.map(p=>p.name),...publishedEssays.flatMap(a=>a.cities||[])])].sort((a,b)=>a.localeCompare(b,'ja'));
-const placeById=Object.fromEntries(allPlaces.map((p)=>[p.id,p]));
-const placeFor=(city)=>{
-  const id=regionIdForName(city);
-  if(id) return regionById[id];
-  const exact=allPlaces.find((p)=>p.name===city);
-  if(exact) return exact;
-  const ids=aliases[city]||[];
-  return ids.length?placeById[ids[0]]:null;
-};
+const base='/setouchi-cultural-economic-atlas/';
+const bySlug=new Map(publishedEssays.map(a=>[a.slug,a]));
+const photoById=Object.fromEntries(photoEvidence.map(p=>[p.id,p]));
+const akitsuPhoto={imageUrl:'https://commons.wikimedia.org/wiki/Special:FilePath/Port%20of%20Akitsu.JPG?width=1200',alt:'瀬戸内海に面した安芸津港',author:'妖精書士',license:'CC BY-SA 3.0',sourcePage:'https://commons.wikimedia.org/wiki/File:Port_of_Akitsu.JPG'};
+const pairs=[
+  {
+    "id": "tidal-ports",
+    "theme": "潮と港町",
+    "title": "船が進めない時間が、港町を育てた",
+    "intro": "潮や風を待つ船が集まった二つの港。海の上で生まれた待ち時間は、陸の上でどんな仕事になったのだろう。",
+    "sides": [
+      {
+        "place": "鞆の浦",
+        "id": "tomonoura",
+        "slug": "tomo-two-act-tidal-port",
+        "text": "東西から伝わる潮が出会う海。出航の時刻が潮に左右され、港に人と商いが集まった。"
+      },
+      {
+        "place": "御手洗",
+        "id": "mitarai",
+        "slug": "mitarai-economy-of-waiting",
+        "text": "沖乗り航路の船が潮と風を待つ島の港。船宿や茶屋が並び、狭い海辺に町が育った。"
+      }
+    ]
+  },
+  {
+    "id": "sea-castles",
+    "theme": "海城と近代交通",
+    "title": "海へ開いていた城は、鉄道の時代にどう変わったか",
+    "intro": "かつて海に接していた城が、今では駅のすぐそばにある。似た立地を持つ二つの城下町で、水際と鉄道の関係を読み比べる。",
+    "sides": [
+      {
+        "place": "高松",
+        "id": "takamatsu",
+        "slug": "takamatsu-sea-castle-to-gateway",
+        "text": "海を埋め立て、港と駅をつくり直した。海水の堀は、かつての海岸線を伝えている。"
+      },
+      {
+        "place": "三原",
+        "id": "mihara",
+        "slug": "mihara-castle-to-multimodal-city",
+        "text": "城の敷地に鉄道を通し、さらに新幹線を迎えた。駅の下に残る石垣が、その変化を物語る。"
+      }
+    ]
+  },
+  {
+    "id": "white-walls",
+    "theme": "商いと町並み",
+    "title": "同じ白壁の町、その富はどこから来たのか",
+    "intro": "似た白壁の町並みも、その背景にある土地の条件や商いは異なる。建築の背後に、かつての産業と物流の風景を探す。",
+    "sides": [
+      {
+        "place": "竹原",
+        "id": "takehara",
+        "slug": "takehara-salt-capital-to-townscape",
+        "text": "塩分の多い干拓地を塩田に変え、塩で得た富を酒造りや商家の建築につないだ。"
+      },
+      {
+        "place": "柳井",
+        "id": "yanai",
+        "slug": "yanai-trade-profit-to-whitewalls",
+        "text": "周辺の農村や遠方から原料を集め、木綿や油を商った。白壁の奥には蔵や搾油の作業場があった。"
+      }
+    ]
+  },
+  {
+    "id": "salt-towns",
+    "theme": "製塩と土地利用",
+    "title": "塩田が消えたあと、二つの町は何を残したか",
+    "intro": "太陽と風を使った製塩業が大きく変わった時代。塩田の土地と、塩をつくる仕事は、それぞれ別の道をたどった。",
+    "sides": [
+      {
+        "place": "赤穂",
+        "id": "ako",
+        "slug": "ako-after-salt-fields",
+        "text": "塩田を売却して新しい製塩設備を導入した。広い土地を手放しても、塩づくりを続けた。"
+      },
+      {
+        "place": "坂出",
+        "id": "sakaide",
+        "slug": "sakaide-salt-fields-to-industry",
+        "text": "旧塩田を使い直す一方で、沖合を埋め立てて番の州の工業地帯を造成した。"
+      }
+    ]
+  },
+  {
+    "id": "industrial-towns",
+    "theme": "自然条件と産業",
+    "title": "海辺の工業都市は、海と山から生まれた",
+    "intro": "大型の工場が並ぶ海岸線。似た工業景観を持つ二つの町の起点は、静かな入り江と山の鉱床だった。",
+    "sides": [
+      {
+        "place": "今治",
+        "id": "imabari",
+        "slug": "imabari-why-shipbuilding",
+        "text": "潮待ちの船を受け入れた静かな湾で修船の仕事が育ち、造船業へ。船の大型化に合わせて港も変わった。"
+      },
+      {
+        "place": "新居浜",
+        "id": "niihama",
+        "slug": "niihama-after-copper",
+        "text": "山から運んだ銅鉱石を海辺で製錬した。製錬に伴う課題や機械の需要が、化学・機械工業につながった。"
+      }
+    ]
+  },
+  {
+    "id": "sake-towns",
+    "theme": "水と醸造",
+    "title": "米が集まる港と、酒が育った盆地",
+    "intro": "近接する二つの酒どころ。米が山から海へ運ばれた道を、やがて杜氏と醸造技術が逆にたどった。水の性質の違いにも注目する。",
+    "sides": [
+      {
+        "place": "安芸津",
+        "id": "akitsu",
+        "slug": "akitsu-saijo-soft-water-sake",
+        "photo": "akitsu",
+        "text": "米の積出港で酒造りが発達した。軟水の難しさに向き合う中で、三浦仙三郎が醸造技術を確立した。"
+      },
+      {
+        "place": "西条",
+        "id": "saijo",
+        "slug": "akitsu-saijo-soft-water-sake",
+        "text": "安芸津の技術を受け継ぎ、盆地の冷涼な冬や中硬水、鉄道、精米技術と結びつけた。"
+      }
+    ]
+  },
+  {
+    "id": "hot-spring-towns",
+    "theme": "地下水と温泉",
+    "title": "火山のない町で、なぜ湯が湧くのか",
+    "intro": "道後の古い温泉街と、仏生山に生まれた新しい温泉。地下の構造をたどると、湯と町の関係にも違いが見えてくる。",
+    "sides": [
+      {
+        "place": "松山・道後",
+        "id": "matsuyama",
+        "slug": "dogo-onsen-earthquakes-and-yukito",
+        "photo": "essay",
+        "text": "断層と地下水に着目する。地震で湯が止まった経験は、湯の復活を祈る風習にも刻まれた。"
+      },
+      {
+        "place": "高松・仏生山",
+        "id": "takamatsu",
+        "slug": "busshozan-onsen-buried-volcano",
+        "photo": "essay",
+        "text": "古い火山に由来する地下構造の調査と渇水対策への期待が、現代の温泉開発につながった。"
+      }
+    ]
+  },
+  {
+    "id": "commons",
+    "theme": "コモンズと地域経営",
+    "title": "美しい風景を守る費用は、誰が負担するのか",
+    "intro": "橋も観光地も、維持する仕事がなければ残らない。江戸時代と現代の二つの地域で、継続的な財源を確保する仕組みを読み比べる。",
+    "sides": [
+      {
+        "place": "岩国",
+        "id": "iwakuni",
+        "slug": "iwakuni-river-city",
+        "text": "洪水にさらされる錦帯橋を維持するため、橋出米を毎年集める制度が設けられた。"
+      },
+      {
+        "place": "宮島",
+        "id": "miyajima",
+        "slug": "miyajima-visitor-tax",
+        "photo": "essay",
+        "text": "フェリーの運賃とともに百円の訪問税を徴収し、来訪者によって増える行政需要への費用を分担する。"
+      }
+    ]
+  }
+];
+for(const pair of pairs) for(const side of pair.sides) if(!bySlug.has(side.slug)) throw new Error('Unknown comparison essay: '+side.slug);
+const essayPhoto=(a)=>essayIndexPhotoOverrides[a.slug]||a.heroPhoto||photoById[a.heroPhotoId]||null;
+const photoFor=(side)=>side.photo==='akitsu'?akitsuPhoto:side.photo==='essay'?(essayPhoto(bySlug.get(side.slug))||(regionById[side.id]&&regionPhotoFor(regionById[side.id]))):((regionById[side.id]&&regionPhotoFor(regionById[side.id]))||essayPhoto(bySlug.get(side.slug)));
+const articleHref=(slug)=>base+'book/'+slug+'/';
 ---
-<BaseLayout title="都市から読む | 瀬戸内文化経済アトラス" description="都市名・地域名から連載記事と地域資料を逆引きする索引。">
-  <section class="index-hero">
-    <div class="kicker">CITY INDEX</div>
-    <h1>都市から読む</h1>
-    <p>町の名前から、関連する連載と地域資料へ戻れます。同じ都市が塩、港、信仰、産業と別の文脈で何度も登場します。</p>
+<BaseLayout title="二つの町を、読み比べる" description="鞆の浦と御手洗、高松と三原、竹原と柳井。瀬戸内の二つの町に共通する風景から、地形、水、産業、文化、地域経営の違いを読み解く比較エッセイガイド。" image={photoFor(pairs[0].sides[0])?.imageUrl}>
+  <section class="pair-intro">
+    <div class="kicker">LANDSCAPE / COMPARISONS</div>
+    <h1>二つの町を、読み比べる。</h1>
+    <p class="pair-lead">似ている風景には、違う物語がある。</p>
+    <p>潮を待つ港、海に面した城、白壁の町並み、海辺の工場。共通する風景を手がかりに二つの町を並べてみると、土地の条件や人々の選択の違いが見えてくる。瀬戸内を比較して読む、八つの入口。</p>
+    <nav class="pair-jump" aria-label="比較テーマの一覧">
+      {pairs.map(pair=><a href={'#'+pair.id}>{pair.theme}</a>)}
+    </nav>
   </section>
-  <section class="section alpha-index">
-    {allCities.map((city)=>{
-      const related=allBookArticles.filter((a)=>a.cities.includes(city));
-      const place=placeFor(city);
-      return (
-        <article class="reverse-index-entry" id={city}>
-          <div class="reverse-index-title">
-            <h2>{city}</h2>
-            {place && <a href={`/setouchi-cultural-economic-atlas/places/${place.id}/`}>地域データ →</a>}
-          </div>
-          {related.length>0 ? (
-            <div class="reverse-index-links">
-              {related.map((a)=><a href={`/setouchi-cultural-economic-atlas/book/${a.slug}/`}><span>{a.number ? `第${a.number}回` : 'ESSAY'}</span><strong>{a.title}</strong><small>{a.subtitle}</small></a>)}
-            </div>
-          ) : (
-            <p class="index-coming">この地域を主題にした連載は準備中です。地域データ・写真・地図から先に辿れます。</p>
-          )}
-        </article>
-      )
-    })}
+  <section class="pair-list" aria-label="二つの町の比較">
+    {pairs.map((pair,i)=>(
+      <article class="pair-entry" id={pair.id}>
+        <header class="pair-heading">
+          <div class="pair-number">{String(i+1).padStart(2,'0')} <span>{pair.theme}</span></div>
+          <h2>{pair.title}</h2>
+          <p>{pair.intro}</p>
+        </header>
+        <div class="pair-grid">
+          {pair.sides.map(side=>{
+            const a=bySlug.get(side.slug);
+            const photo=photoFor(side);
+            return <div class="pair-side">
+              <a class="pair-image" href={articleHref(side.slug)} aria-label={side.place+'のエッセイを読む'}>
+                {photo?.imageUrl && <img src={photo.imageUrl} alt={photo.alt||photo.title||side.place} loading="lazy" decoding="async" />}
+                <span>{side.place}</span>
+              </a>
+              <div class="pair-body">
+                <h3>{side.place}</h3>
+                <p>{side.text}</p>
+                <a class="pair-read" href={articleHref(side.slug)}><small>ESSAY</small><strong>{a.title}</strong><span>エッセイを読む ↗</span></a>
+                {photo && (photo.author||photo.license||photo.sourcePage||photo.sourceUrl) && <div class="pair-credit">{photo.author||''}{photo.author&&photo.license?' / ':''}{photo.license||''}{(photo.sourcePage||photo.sourceUrl)&&<> / <a href={photo.sourcePage||photo.sourceUrl} rel="noopener noreferrer" target="_blank">写真出典</a></>}</div>}
+              </div>
+            </div>;
+          })}
+        </div>
+        {pair.sides[0].slug===pair.sides[1].slug&&<p class="pair-shared">この二つの町は、一つのエッセイで読み比べられます。</p>}
+      </article>
+    ))}
+    <div class="pair-end"><a href={base+'places/'}>地名から探す ↗</a><a href={base+'book/'}>エッセイ一覧へ ↗</a></div>
   </section>
 </BaseLayout>
+<style>
+.pair-intro,.pair-list{max-width:1080px;margin:auto;padding:0 26px;box-sizing:border-box;color:#29483f}
+.pair-intro{padding-top:clamp(36px,6vw,76px);padding-bottom:35px}
+.pair-intro .kicker{color:#b66f51;letter-spacing:.14em;font-weight:800;font-size:.75rem}
+.pair-intro h1{font-size:clamp(2rem,4.6vw,3.4rem);letter-spacing:-.045em;line-height:1.28;margin:12px 0 18px}
+.pair-intro p{max-width:780px;line-height:1.9;margin:9px 0}
+.pair-intro .pair-lead{font-size:1.18rem;font-weight:750}
+.pair-jump{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.pair-jump a{border:1px solid #cbdad0;border-radius:99px;padding:7px 13px;font-size:.81rem;color:#30594b;background:#f6f8f4;text-decoration:none}
+.pair-entry{border-top:1px solid #dbe4db;padding:32px 0 45px;scroll-margin-top:100px}
+.pair-heading{margin-bottom:19px}
+.pair-number{font-weight:800;color:#ba765b;letter-spacing:.08em;font-size:.86rem}
+.pair-number span{color:#59776b;margin-left:10px;letter-spacing:.03em}
+.pair-heading h2{font-size:clamp(1.3rem,2.8vw,2rem);line-height:1.45;letter-spacing:-.03em;margin:9px 0}
+.pair-heading p{line-height:1.85;color:#526b61;max-width:830px;margin:0}
+.pair-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.pair-side{min-width:0;display:flex;flex-direction:column;border:1px solid #dfe5dd;border-radius:15px;overflow:hidden;background:#fffdfa}
+.pair-image{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#dce8de;text-decoration:none}
+.pair-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.pair-image:hover img{transform:scale(1.035)}
+.pair-image span{position:absolute;bottom:0;left:0;right:0;padding:22px 17px 12px;background:linear-gradient(transparent,rgba(13,39,31,.82));color:white;font-size:1.18rem;font-weight:750}
+.pair-body{padding:18px 20px;display:flex;flex-direction:column;flex:1}
+.pair-body h3{margin:0 0 7px;font-size:1.35rem}
+.pair-body p{font-size:.93rem;line-height:1.85;color:#415a51;margin:0 0 18px}
+.pair-read{display:flex;flex-direction:column;gap:7px;border-top:1px solid #e0e8df;padding-top:13px;margin-top:auto;text-decoration:none;color:#29483f}
+.pair-read small{font-size:.66rem;letter-spacing:.12em;color:#a66b51;font-weight:800}
+.pair-read strong{font-size:1rem;line-height:1.55}
+.pair-read span{font-size:.8rem;font-weight:700;color:#2a7160}
+.pair-read:hover strong{text-decoration:underline;text-underline-offset:4px}
+.pair-credit{font-size:.65rem;color:#6b7e74;margin-top:13px;line-height:1.5;overflow-wrap:anywhere}
+.pair-credit a{color:inherit}
+.pair-shared{color:#60786b;font-size:.82rem;margin:13px 0 0}
+.pair-end{display:flex;flex-wrap:wrap;gap:20px;border-top:1px solid #dbe4db;padding:27px 0 60px;font-size:.9rem}
+.pair-end a{color:#2a7160;font-weight:700}
+@media(max-width:640px){.pair-intro,.pair-list{padding-left:17px;padding-right:17px}.pair-grid{gap:12px;grid-template-columns:1fr}.pair-entry{padding:25px 0 33px}.pair-body{padding:15px}.pair-heading p{font-size:.91rem}}
+@media(prefers-reduced-motion:reduce){.pair-image img{transition:none}}
+</style>
