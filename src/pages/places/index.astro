@@ -41,9 +41,10 @@ const coverPhotoFor=regionPhotoFor;
       <div class="place-region-group">
         <div class="place-region-group-head"><h2>{group.title}</h2><span>{group.note}</span></div>
         <div class="place-index-grid">
-          {group.items.map((place)=>(
-            <a class="place-index-card place-index-story-card region-hub-card visual-region-card" href={`/setouchi-cultural-economic-atlas/places/${place.id}/`}>
-              {coverPhotoFor(place) && <div class="visual-region-card-photo"><img src={coverPhotoFor(place).imageUrl} alt={coverPhotoFor(place).alt} loading="lazy" /></div>}
+          {group.items.map((place)=>{
+            const photo=coverPhotoFor(place);
+            return <div class="region-card-wrap"><a class="place-index-card place-index-story-card region-hub-card visual-region-card" href={`/setouchi-cultural-economic-atlas/places/${place.id}/`}>
+              {photo?.imageUrl && <div class="visual-region-card-photo"><img src={photo.imageUrl} alt={photo.alt||place.name} loading="lazy" decoding="async" /></div>}
               <div class="visual-region-card-body">
                 <div class="place-index-prefecture">{place.prefecture}</div>
                 <h2>{place.name}</h2>
@@ -51,7 +52,9 @@ const coverPhotoFor=regionPhotoFor;
                 <span class="place-index-read">この場所をのぞく ↗</span>
               </div>
             </a>
-          ))}
+            {photo && (photo.author||photo.license||photo.sourcePage||photo.sourceUrl) && <div class="region-cover-credit">{photo.author||""}{photo.author&&photo.license?" / ":""}{photo.licenseUrl&&photo.license?<a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer">{photo.license}</a>:photo.license||""}{(photo.sourcePage||photo.sourceUrl)&&<> / <a href={photo.sourcePage||photo.sourceUrl} target="_blank" rel="noopener noreferrer">写真出典</a></>}</div>}
+            </div>;
+          })}
         </div>
       </div>
     ))}
@@ -222,6 +225,10 @@ const coverPhotoFor=regionPhotoFor;
     grid-template-columns:repeat(3,minmax(0,1fr));
     gap:18px;
   }
+  .region-card-wrap{display:flex;flex-direction:column;min-width:0}
+  .region-card-wrap .visual-region-card{flex:1}
+  .region-cover-credit{font-size:.67rem;color:#62776d;line-height:1.5;margin:5px 5px 0;overflow-wrap:anywhere}
+  .region-cover-credit a{color:inherit;text-decoration:underline}
   .region-directory .visual-region-card{
     display:flex;
     flex-direction:column;

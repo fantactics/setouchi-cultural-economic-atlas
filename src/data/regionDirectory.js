@@ -1,4 +1,5 @@
 // Reader-facing geographic index. Existing research profiles are retained separately.
+import { regionCoverPhotos } from './regionCoverPhotos.js';
 import { atlasPlaces } from './additionalPlaces.js';
 import { publishedEssays } from './publishedEssayList.js';
 import { photoEvidence } from './photoEvidence.js';
@@ -684,6 +685,7 @@ export const regionalPlaces=[...allPlaces.values()].filter(p=>p.legacy||regional
 export const regionById=Object.fromEntries(regionalPlaces.map(p=>[p.id,p]));
 export const regionIdForName=(name)=>regionalPlaces.find(p=>p.name===name)?.id||regionalPlaces.find(p=>nameMatches(p,name))?.id;
 export const regionPhotoFor=(p)=>{
+  if(regionCoverPhotos[p.id])return regionCoverPhotos[p.id];
   if(p.photoId&&photoById[p.photoId])return photoById[p.photoId];
   if(p.legacy&&additionalPlacePhotos[p.id]?.[0])return additionalPlacePhotos[p.id][0];
   const article=p.photoEssay&&articleBySlug.get(p.photoEssay);
