@@ -6,6 +6,50 @@ export const diagramGroups = [
     "name": "地形・地質・地下水",
     "intro": "海岸線の変化、地中の水、目に見えない地質構造。",
     "items": [
+{
+  "id": "sanuki-landscape-section",
+  "file": "editorial/sanuki-landscape-section.svg",
+  "slug": "sanuki-plain-islands",
+  "place": "讃岐・備讃瀬戸",
+  "title": "山脈・平野・多島海の南北断面",
+  "description": "隆起・残丘・堆積平野・海面上昇の位置関係。",
+  "note": "概念図。実測断面ではない。",
+  "width": 1120,
+  "height": 600
+},
+{
+  "id": "setouchi-seto-nada",
+  "file": "editorial/setouchi-seto-nada.svg",
+  "slug": "sanuki-plain-islands",
+  "place": "讃岐・備讃瀬戸",
+  "title": "瀬戸と灘の東西方向の起伏",
+  "description": "相対的な隆起域と沈降域の配列。",
+  "note": "概念図。実測断面ではない。",
+  "width": 1120,
+  "height": 600
+},
+{
+  "id": "sanuki-valley-infill",
+  "file": "editorial/sanuki-valley-infill.svg",
+  "slug": "sanuki-fuji-erosion",
+  "place": "讃岐・備讃瀬戸",
+  "title": "侵食されても谷が成長しない仕組み",
+  "description": "流水による下刻と崩積土による埋積を比較する。",
+  "note": "概念図。実測断面ではない。",
+  "width": 1120,
+  "height": 600
+},
+{
+  "id": "sanuki-volcanic-remnants",
+  "file": "editorial/sanuki-volcanic-remnants.svg",
+  "slug": "sanuki-fuji-erosion",
+  "place": "讃岐・備讃瀬戸",
+  "title": "硬い火山岩の分布と山容の違い",
+  "description": "メサ・ビュート・火山岩頸を比較する。",
+  "note": "概念図。実測断面ではない。",
+  "width": 1120,
+  "height": 600
+},
       {
   "id": "daimyo-garden-water-types",
   "file": "editorial/daimyo-garden-water-types.svg",

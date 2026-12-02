@@ -9428,7 +9428,781 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "sanuki-plain-islands",
+  "part": "土地は、何度でも使い直される",
+  "title": "讃岐平野には、海に浮かばなかった島々がある",
+  "subtitle": "讃岐富士と備讃瀬戸、1400万年の侵食が生んだ二つの風景",
+  "cities": [
+    "丸亀",
+    "坂出",
+    "飯野山",
+    "讃岐平野",
+    "備讃瀬戸",
+    "大槌島"
+  ],
+  "primaryPlaces": [
+    {
+      "id": "iinoyama",
+      "name": "飯野山（讃岐富士）",
+      "prefecture": "香川県",
+      "group": "shikoku",
+      "lat": 34.2744,
+      "lon": 133.8459,
+      "aliases": [
+        "飯野山",
+        "讃岐富士"
+      ],
+      "subtitle": "讃岐平野に浮かぶおむすび山。",
+      "photoEssay": "sanuki-plain-islands"
+    },
+    "sakaide"
+  ],
+  "keywords": [
+    "讃岐富士",
+    "飯野山",
+    "大槌島",
+    "讃岐平野",
+    "備讃瀬戸",
+    "多島海",
+    "瀬戸内火山活動",
+    "花崗岩",
+    "安山岩",
+    "差別侵食",
+    "隆起",
+    "海面上昇",
+    "中央構造線"
+  ],
+  "heroPhoto": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iinoyama01s3200.jpg?width=1400",
+    "title": "丸亀城から望む讃岐平野と飯野山",
+    "alt": "丸亀城から望む讃岐平野と飯野山",
+    "caption": "丸亀城から望む讃岐平野と飯野山（表示枠に応じてトリミング）",
+    "kind": "photo",
+    "author": "663highland",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Iinoyama01s3200.jpg"
+  },
+  "lead": "田園に浮かぶ讃岐富士と、海に浮かぶ大槌島。似た山容を手がかりに、プレート運動、火山活動、侵食、堆積、海面上昇が生んだ瀬戸内の地形を読み解く。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "火山活動と差別侵食による残丘が、平野と沈水した低地に異なる風景として残った。",
+  "openQuestions": [
+    "個々の残丘の地下構造と形成時期"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "香川をつくった1億年の歴史",
+      "publisher": "産業技術総合研究所",
+      "url": "https://www.aist.go.jp/aist_j/press_release/pr2017/pr20170724/pr20170724.html"
+    },
+    {
+      "id": 2,
+      "title": "長谷川修一「屋島のメサはどのようにしてできたのか？」（2013年、特に1・10–11頁）",
+      "publisher": "高松市・香川大学",
+      "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/kako/kako.files/20736_L87_2-1.pdf"
+    },
+    {
+      "id": 3,
+      "title": "安山岩（大槌島の溶岩残丘）",
+      "publisher": "倉敷市立自然史博物館",
+      "url": "https://www2.city.kurashiki.okayama.jp/musnat/geology/rock/igneousrock/andesite.html"
+    },
+    {
+      "id": 4,
+      "title": "愛媛県史 地誌I・瀬戸内海の地形",
+      "publisher": "愛媛県生涯学習センター",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/31/view/4261"
+    },
+    {
+      "id": 5,
+      "title": "瀬戸内海の生い立ち",
+      "publisher": "国土交通省・観光庁",
+      "url": "https://www.mlit.go.jp/tagengo-db/R2-00817.html"
+    },
+    {
+      "id": 6,
+      "title": "海の作用による地形",
+      "publisher": "国土地理院",
+      "url": "https://www.gsi.go.jp/kikaku/tenkei_umi.html"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "連作 第2篇｜崩れることで、美しい形を保つ山がある",
+      "href": "/setouchi-cultural-economic-atlas/book/sanuki-fuji-erosion/"
+    },
+    {
+      "label": "サヌカイトの音風景",
+      "href": "/setouchi-cultural-economic-atlas/book/sanukite-stone-soundscape/"
+    },
+    {
+      "label": "讃岐のため池",
+      "href": "/setouchi-cultural-economic-atlas/book/sanuki-store-the-rain/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "不思議なおむすび山",
+      "paragraphs": [
+        {
+          "text": "讃岐平野を走っていると、実にきれいなおむすび形の山が目に入る。",
+          "refs": []
+        },
+        {
+          "text": "標高422メートルの飯野山。讃岐富士と呼ばれる山である。",
+          "refs": []
+        },
+        {
+          "text": "山々が尾根でつながり、幾重にも連なる関西の山並みに見慣れた私には、平野の中にぽつんと立つ孤立峰の姿がとても不思議に映る。",
+          "refs": []
+        },
+        {
+          "text": "しかも、讃岐平野には、このような山がいくつもある。",
+          "refs": []
+        },
+        {
+          "text": "一方、香川と岡山の間の瀬戸内海には、大槌島という無人島が浮かんでいる。こちらも見事な円錐形をしている。",
+          "refs": []
+        },
+        {
+          "text": "讃岐富士の周囲に海水を満たせば、大槌島のようになるのではないか。",
+          "refs": []
+        },
+        {
+          "text": "そもそも、これらの山はどのようにして生まれたのだろう。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "大地が押されて生まれる山",
+      "paragraphs": [
+        {
+          "text": "少し視野を広げて、瀬戸内地方全体の地形を眺めてみたい。",
+          "refs": []
+        },
+        {
+          "text": "北には中国山地、南には四国山地が連なり、その間に瀬戸内海が横たわっている。神戸の背後には六甲山地がそびえている。",
+          "refs": []
+        },
+        {
+          "text": "こうした山地の形成には、プレートの運動が深く関わっている。",
+          "refs": []
+        },
+        {
+          "text": "プレートの移動によって大地には強い力が加わる。地層が変形し、断層が動き、地盤の一部が隆起する。",
+          "refs": []
+        },
+        {
+          "text": "讃岐平野の南に連なる讃岐山脈も、中央構造線の活動に伴って隆起してきた山地である。",
+          "refs": []
+        },
+        {
+          "text": "その山脈を構成する岩石の多くは、約8000万年前に海底に堆積した砂や泥が固まったものだ。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "かつての海底が、今では香川と徳島を隔てる山脈になっている。",
+          "refs": []
+        },
+        {
+          "text": "しかし、讃岐富士のような孤立峰は、これとは異なる過程で生まれた。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "1400万年前、瀬戸内は火山地帯だった",
+      "paragraphs": [
+        {
+          "text": "今からおよそ1億年前、現在の瀬戸内地方の地下では、マグマがゆっくりと冷え固まり、広範囲に花崗岩が形成された。",
+          "refs": []
+        },
+        {
+          "text": "それから長い年月が経った約1500万年前、日本海が拡大し、日本列島は大陸から離れて現在の位置に近づいていった。",
+          "refs": []
+        },
+        {
+          "text": "その頃から約1400万年前を中心に、瀬戸内地方で活発な火山活動が起きた。",
+          "refs": []
+        },
+        {
+          "text": "当時、日本列島の下に沈み込む若く熱いフィリピン海プレートが、特徴的なマグマの生成に関わったと考えられている。",
+          "refs": []
+        },
+        {
+          "text": "マグマは花崗岩の大地を貫き、一部は地表に噴出して溶岩となった。一部は地下の通り道に残り、そこで冷え固まった。",
+          "refs": []
+        },
+        {
+          "text": "澄んだ音を響かせる香川の石、サヌカイトも、この時代の火山活動によって生まれた。",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "現在の穏やかな瀬戸内の風景からは想像しにくい光景である。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "富士山は積み上がり、讃岐富士は削られてできた",
+      "paragraphs": [
+        {
+          "text": "本家の富士山は、噴火によって放出された溶岩や火山噴出物が積み重なり、巨大な円錐形の山となった。",
+          "refs": []
+        },
+        {
+          "text": "ところが、讃岐富士はその逆である。",
+          "refs": []
+        },
+        {
+          "text": "香川大学の長谷川修一氏は、飯野山を、かつてマグマが通った火道に硬い安山岩が残った地形と説明している。",
+          "refs": []
+        },
+        {
+          "text": "その周囲を取り囲んでいた岩石が、風雨によって少しずつ削られていった。",
+          "refs": []
+        },
+        {
+          "text": "花崗岩は風化すると真砂と呼ばれる砂状の土になる。一方、硬い安山岩は侵食に抵抗し、周囲よりも高い場所に残った。",
+          "refs": []
+        },
+        {
+          "text": "こうした岩石の性質の違いによって生じる侵食を、差別侵食という。",
+          "refs": []
+        },
+        {
+          "text": "讃岐平野に点在する孤立峰の多くは、太古の火山活動と、その後1300万年以上にわたって続いた侵食の産物なのである。",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "山を削った土砂が、平野をつくる",
+      "paragraphs": [
+        {
+          "text": "約240万年前には、讃岐山脈の隆起が始まっていたと考えられている。",
+          "refs": []
+        },
+        {
+          "text": "産業技術総合研究所の地質調査によれば、かつて吉野川は、現在の讃岐山脈を越えて徳島県側から香川県側へ流れていたと考えられている。",
+          "refs": []
+        },
+        {
+          "text": "やがて山脈が高くなり、吉野川は東へと流路を変えた。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "隆起した山地は、同時に風雨による侵食を受ける。",
+          "refs": []
+        },
+        {
+          "text": "土器川や香東川などの河川は、山地から削り取られた砂や礫を北へ運び、山麓に堆積させていった。",
+          "refs": []
+        },
+        {
+          "text": "こうして扇状地や沖積低地が発達し、讃岐平野が形成された。",
+          "refs": []
+        },
+        {
+          "text": "山を削ることで生まれた土砂が、別の場所に平らな土地をつくる。",
+          "refs": []
+        },
+        {
+          "text": "そして、その平らな土地が、おむすび山の輪郭をいっそう際立たせている。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "島の多い瀬戸と、島の少ない灘",
+      "paragraphs": [
+        {
+          "text": "瀬戸内海を東西に眺めると、島々が密集する海域と、島がほとんどなく広々とした海域が交互に現れる。",
+          "refs": []
+        },
+        {
+          "text": "備讃瀬戸や芸予諸島には数多くの島があるが、播磨灘や燧灘には島が少ない。",
+          "refs": []
+        },
+        {
+          "text": "これにも地殻変動が関係している。",
+          "refs": []
+        },
+        {
+          "text": "中国山地と四国山地の間には、相対的に隆起した地域と沈降した地域が形成されてきた。",
+          "refs": []
+        },
+        {
+          "text": "後に海水が入り込むと、比較的高い場所では山々が島として残り、低い場所では広い海が生まれた。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "瀬戸内海の地盤には、東西方向にも大きな起伏があるのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "かつて瀬戸内海は陸地だった",
+      "paragraphs": [
+        {
+          "text": "では、海に浮かぶ大槌島はどうだろう。",
+          "refs": []
+        },
+        {
+          "text": "大槌島にも、約1400万年前の火山活動に由来する安山岩が残っている。",
+          "refs": []
+        },
+        {
+          "text": "飯野山とは硬い岩石の残り方が異なるが、長年の侵食によって周囲より高く残った山という点では共通している。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "そして、大槌島を島にしたのは、地球の気候変動だった。",
+          "refs": []
+        },
+        {
+          "text": "約2万年前の最終氷期の最盛期には、大量の水が氷床として陸上に蓄えられ、海面は現在よりも100メートル以上低かった。",
+          "refs": []
+        },
+        {
+          "text": "瀬戸内海の大部分は陸地であり、低地を川が流れていた。",
+          "refs": []
+        },
+        {
+          "text": "大槌島も、その頃は陸地に立つおむすび山の一つだった。",
+          "refs": []
+        },
+        {
+          "text": "やがて地球が暖かくなり、氷床が融け、海面が上昇した。",
+          "refs": []
+        },
+        {
+          "text": "海水は低地や谷を覆い、高い場所だけが海面の上に残った。",
+          "refs": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "もちろん、瀬戸内海のすべての島が火山活動に由来するわけではない。花崗岩を主体とする島も多い。",
+          "refs": []
+        },
+        {
+          "text": "それでも、陸地にあった山々の間に海水が入り込んで生まれた風景という点では、共通している。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海に浮かばなかった島々",
+      "paragraphs": [
+        {
+          "text": "初夏の讃岐平野では、水を張った田んぼの向こうに、緑のおむすび山が立っている。",
+          "refs": []
+        },
+        {
+          "text": "遠くにはプレート運動によって隆起した讃岐山脈が連なり、その手前には河川が運んだ土砂によって形成された平野が広がる。",
+          "refs": []
+        },
+        {
+          "text": "そして、平野の中には、太古の火山活動の名残が点在している。",
+          "refs": []
+        },
+        {
+          "text": "水田を青い海に置き換えて眺めてみる。",
+          "refs": []
+        },
+        {
+          "text": "すると、讃岐平野のおむすび山が、備讃瀬戸に浮かぶ島々に見えてくる。",
+          "refs": []
+        },
+        {
+          "text": "海に浮かぶ大槌島と、田園に浮かぶ讃岐富士。",
+          "refs": []
+        },
+        {
+          "text": "瀬戸内海の多島美は、海岸線の向こうだけにあるのではない。",
+          "refs": []
+        },
+        {
+          "text": "讃岐平野にも、海に浮かばなかった島々がある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+},{
+  "slug": "sanuki-fuji-erosion",
+  "part": "土地は、何度でも使い直される",
+  "title": "崩れることで、美しい形を保つ山がある",
+  "subtitle": "讃岐富士のなめらかな山容を支える侵食と堆積",
+  "cities": [
+    "飯野山",
+    "丸亀",
+    "坂出",
+    "屋島",
+    "女木島"
+  ],
+  "primaryPlaces": [
+    {
+      "id": "iinoyama",
+      "name": "飯野山（讃岐富士）",
+      "prefecture": "香川県",
+      "group": "shikoku",
+      "lat": 34.2744,
+      "lon": 133.8459,
+      "aliases": [
+        "飯野山",
+        "讃岐富士"
+      ],
+      "subtitle": "讃岐平野に浮かぶおむすび山。",
+      "photoEssay": "sanuki-plain-islands"
+    },
+    "takamatsu"
+  ],
+  "keywords": [
+    "讃岐富士",
+    "飯野山",
+    "安山岩",
+    "花崗岩",
+    "差別侵食",
+    "崩積土",
+    "火山岩頸",
+    "メサ",
+    "ビュート",
+    "寺勾配",
+    "女木島",
+    "一日一石運動",
+    "登山道"
+  ],
+  "heroPhoto": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.Iino.jpg?width=1400",
+    "title": "北北西から望む飯野山",
+    "alt": "北北西から望む飯野山",
+    "caption": "北北西から望む飯野山（表示枠に応じてトリミング）",
+    "kind": "photo",
+    "author": "Captain76",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mt.Iino.jpg"
+  },
+  "lead": "深い谷が少ない讃岐富士。その美しい輪郭を保つのは、山頂から崩れ落ちる岩塊かもしれない。地形の維持から登山者による一日一石運動までをたどる。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "長谷川修一氏のモデルでは、安山岩由来の崩積土が谷の成長を妨げる。",
+  "openQuestions": [
+    "崩積土の供給速度と侵食速度の定量比較",
+    "少雨・集水面積の寄与"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "長谷川修一「屋島のメサはどのようにしてできたのか？」（2013年、特に1・10–11頁）",
+      "publisher": "高松市・香川大学",
+      "url": "https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/kako/kako.files/20736_L87_2-1.pdf"
+    },
+    {
+      "id": 2,
+      "title": "県民に親しまれる飯野山での取組について（『林野』2022年8月号、16–17頁）",
+      "publisher": "林野庁・香川森林管理事務所",
+      "url": "https://www.rinya.maff.go.jp/j/kouhou/kouhousitu/jouhoushi/attach/pdf/0408-9.pdf"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "連作 第1篇｜讃岐平野には、海に浮かばなかった島々がある",
+      "href": "/setouchi-cultural-economic-atlas/book/sanuki-plain-islands/"
+    },
+    {
+      "label": "サヌカイトの音風景",
+      "href": "/setouchi-cultural-economic-atlas/book/sanukite-stone-soundscape/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "谷の少ない山",
+      "paragraphs": [
+        {
+          "text": "讃岐富士を眺めていると、もう一つ不思議なことに気づく。",
+          "refs": []
+        },
+        {
+          "text": "山腹に深い谷がほとんど見当たらないのである。",
+          "refs": []
+        },
+        {
+          "text": "長い年月にわたって侵食を受けた山であれば、山肌には深い谷が刻まれていてもよさそうなものだ。",
+          "refs": []
+        },
+        {
+          "text": "雨水は斜面の窪みに集まり、そこを削る。窪みが深くなれば、さらに水が集まりやすくなる。",
+          "refs": []
+        },
+        {
+          "text": "こうして谷は成長し、山は複雑な形になっていく。",
+          "refs": []
+        },
+        {
+          "text": "ところが、1300万年以上にわたる侵食の歴史を持つ讃岐富士は、今なお美しいおむすび形をしている。",
+          "refs": []
+        },
+        {
+          "text": "なぜだろう。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "寺院の屋根のような曲線",
+      "paragraphs": [
+        {
+          "text": "讃岐富士の輪郭をよく見ると、山頂付近は傾斜が急で、麓に近づくにつれて緩やかな勾配になっている。",
+          "refs": []
+        },
+        {
+          "text": "香川大学の地質学者、長谷川修一氏は、この曲線を寺院の屋根にたとえて「寺勾配」と表現している。",
+          "refs": []
+        },
+        {
+          "text": "山頂部の硬い安山岩は急な斜面をつくり、山腹の風化した花崗岩は緩やかな斜面となる。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "異なる性質を持つ岩石が組み合わさって、あの美しい裾野が生まれている。",
+          "refs": []
+        },
+        {
+          "text": "しかし、岩石の硬さの違いだけでは、谷が少ない理由を説明できない。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "谷ができると、石が埋める",
+      "paragraphs": [
+        {
+          "text": "長谷川氏が示した地形形成のモデルが面白い。",
+          "refs": []
+        },
+        {
+          "text": "大雨が降ると、花崗岩質の斜面が崩れ、谷ができ始める。",
+          "refs": []
+        },
+        {
+          "text": "一方、山頂付近の安山岩も、風化や地震などによって崩れることがある。",
+          "refs": []
+        },
+        {
+          "text": "崩れ落ちた岩塊や土砂は山腹に堆積し、できかけた谷を埋めてしまう。",
+          "refs": []
+        },
+        {
+          "text": "また、安山岩に由来する礫を含んだ土砂が、流水による侵食に弱い花崗岩の風化土を覆う。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "谷ができないのではない。",
+          "refs": []
+        },
+        {
+          "text": "谷が成長する過程で、上から新たな岩塊や土砂が供給されるのである。",
+          "refs": []
+        },
+        {
+          "text": "山を崩す作用が、山の形を守る作用にもなっている。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "山の内部にある硬い芯",
+      "paragraphs": [
+        {
+          "text": "高松の屋島も、山腹に深い谷が少なく、美しい寺勾配を持つ山である。",
+          "refs": []
+        },
+        {
+          "text": "しかし、屋島と讃岐富士では、硬い安山岩の分布が異なる。",
+          "refs": []
+        },
+        {
+          "text": "屋島では、硬い溶岩が山頂を屋根のように覆っている。その下の地層が侵食から守られ、平らな山頂が残った。",
+          "refs": []
+        },
+        {
+          "text": "こうした地形をメサという。侵食が進み、頂面がさらに小さくなったものはビュートと呼ばれる。",
+          "refs": []
+        },
+        {
+          "text": "一方、讃岐富士には、長谷川氏の解釈によれば、山の内部を縦に貫く硬い岩体がある。",
+          "refs": []
+        },
+        {
+          "text": "かつてマグマが通った火道である。",
+          "refs": []
+        },
+        {
+          "text": "鉛筆の芯を思い浮かべるとわかりやすい。",
+          "refs": []
+        },
+        {
+          "text": "鉛筆を削っても、再び芯が現れる。",
+          "refs": []
+        },
+        {
+          "text": "讃岐富士も、山頂付近が侵食されても、その下に安山岩が残っていれば、山腹へ岩塊を供給し続けることができる。",
+          "refs": []
+        },
+        {
+          "text": "この地質構造が、円錐形の山容を長期にわたって保つうえで重要な役割を果たしていると考えられている。",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "女木島に見る、二つの山容",
+      "paragraphs": [
+        {
+          "text": "高松沖の女木島では、島の南部と北部で谷の発達の仕方が異なる。",
+          "refs": []
+        },
+        {
+          "text": "南部では山頂付近に安山岩が比較的広く残り、山腹には深い谷が少ない。",
+          "refs": []
+        },
+        {
+          "text": "一方、北部では山頂付近の安山岩の分布が縮小し、谷が発達している。",
+          "refs": []
+        },
+        {
+          "text": "長谷川氏は、山頂から供給される崩積土の量が、この違いに関係していると考えている。",
+          "refs": []
+        },
+        {
+          "text": "安山岩に由来する土砂の供給が不足すると、山腹の風化した花崗岩が露出し、雨水による侵食を受けやすくなる。",
+          "refs": []
+        },
+        {
+          "text": "さらに屋島の対岸にある五剣山の周辺では、花崗岩の丘陵に深い谷が数多く刻まれている。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "同じ瀬戸内の気候のもとでも、岩石の分布によって山容は異なる。",
+          "refs": []
+        },
+        {
+          "text": "讃岐富士のなめらかな斜面は、単に雨が少ないから維持されてきたわけではなさそうだ。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "谷のない山に、人間が道をつくった",
+      "paragraphs": [
+        {
+          "text": "ところで、飯野山には、谷が少ないことによって生じる問題がある。",
+          "refs": []
+        },
+        {
+          "text": "登山道が雨水の通り道になってしまうのである。",
+          "refs": []
+        },
+        {
+          "text": "香川森林管理事務所によると、大雨が降るたびに登山道に水が流れ込み、道が削られてしまうという。",
+          "refs": []
+        },
+        {
+          "text": "自然の谷が少ない山に人間が道を造ったことで、水が集中する新たな場所が生まれたわけだ。",
+          "refs": []
+        },
+        {
+          "text": "そこで2017年、香川森林管理事務所と丸亀市、坂出市、登山者が連携して、ある取り組みを始めた。",
+          "refs": []
+        },
+        {
+          "text": "「一日一石運動」である。",
+          "refs": []
+        },
+        {
+          "text": "登山口には石や土、土嚢などが用意されている。",
+          "refs": []
+        },
+        {
+          "text": "登山者はそれを山へ運び、傷んだ登山道の補修に役立てる。",
+          "refs": []
+        },
+        {
+          "text": "雨によって削られた場所に、再び石や土を入れるのである。",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "石を運ぶ人々",
+      "paragraphs": [
+        {
+          "text": "讃岐富士は、上から崩れ落ちる岩塊によって、谷が深くなるのを妨げてきたと考えられる。",
+          "refs": []
+        },
+        {
+          "text": "その山に造られた登山道では、人々が下から石を運び、雨水によって削られた場所を補っている。",
+          "refs": []
+        },
+        {
+          "text": "自然は上から、人間は下から。",
+          "refs": []
+        },
+        {
+          "text": "讃岐富士のなめらかな山容を眺めていると、その斜面では今日も、石が移動していることに思い至る。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+});
+
+export const storyOrder = ["sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));

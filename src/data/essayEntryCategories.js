@@ -44,6 +44,8 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+ 'sanuki-plain-islands':['sea','tourism'],
+ 'sanuki-fuji-erosion':['tourism'],
   'ritsurin-garden-hydrology':['tourism','agriculture','townscape'],
   'miyajima-visitor-tax':['tourism','urban','ports'],
   'akitsu-saijo-soft-water-sake':['food','townscape','industry','ports'],

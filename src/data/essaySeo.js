@@ -16,6 +16,8 @@ const finishSentence=(value)=>{
 // These are hypotheses about reader questions, not measured search volumes.
 // The title shown to readers in the article remains article.title.
 export const essaySeoFocus={
+ 'sanuki-plain-islands':{title:'讃岐富士と瀬戸内海の島々はどうできた？火山活動と地形の歴史',description:'飯野山と大槌島の成因を、瀬戸内火山活動、差別侵食、隆起、堆積、海面上昇から読み解く。'},
+ 'sanuki-fuji-erosion':{title:'讃岐富士はなぜおむすび形？谷を埋める岩塊と寺勾配',description:'飯野山のなめらかな山容を支える安山岩と崩積土。屋島、女木島との比較と登山道を守る一日一石運動。'},
   'ritsurin-garden-hydrology':{title:'栗林公園の池の水はどこから？湧水と大名庭園の水文学',description:'讃岐の栗林公園を潤した自然湧水。香東川の旧河道、大名庭園の四つの取水方式、下流の農業用水と製紙業による地下水環境の変化をたどる。'},
   'miyajima-visitor-tax':{title:'宮島訪問税はなぜ導入された？100円の使い道と島の地理',description:'宮島訪問税の背景にある観光地の財政問題。宿泊税との違い、フェリーによる徴収、原因者課税、沖縄の先行事例と税収の使い道をたどる。'},
   'akitsu-saijo-soft-water-sake':{title:'安芸津・西条の日本酒はなぜ有名？軟水醸造法と杜氏の歴史',description:'広島の安芸津で米と海運を背景に生まれた酒造業。三浦仙三郎の軟水醸造法が西条へ伝わり、中硬水、鉄道、精米技術と結びついた歴史をたどる。'},
