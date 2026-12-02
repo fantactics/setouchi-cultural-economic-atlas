@@ -7,6 +7,17 @@ export const diagramGroups = [
     "intro": "海岸線の変化、地中の水、目に見えない地質構造。",
     "items": [
       {
+  "id": "daimyo-garden-water-types",
+  "file": "editorial/daimyo-garden-water-types.svg",
+  "slug": "ritsurin-garden-hydrology",
+  "place": "高松・栗林公園",
+  "title": "大名庭園の水文学的分類",
+  "description": "自然湧水・河川導水・上水利用・潮入を比較する。",
+  "note": "歴史的な取水方式の概念図。実測断面ではない。",
+  "width": 1120,
+  "height": 800
+},
+      {
   "id": "granite-olive-fan",
   "file": "editorial/granite-olive-fan.svg",
   "slug": "granite-soils-peach-olive",

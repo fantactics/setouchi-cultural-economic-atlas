@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'ritsurin-garden-hydrology':['tourism','agriculture','townscape'],
   'miyajima-visitor-tax':['tourism','urban','ports'],
   'akitsu-saijo-soft-water-sake':['food','townscape','industry','ports'],
   'granite-soils-peach-olive':['agriculture','food'],

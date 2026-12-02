@@ -70,6 +70,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
+  'ritsurin-garden-hydrology':['地下水','少雨','洪水'],
   'granite-soils-peach-olive':['花崗岩','真砂土','土石流'],
   'setouchi-250-submarine-caldrons':['海底地形','潮流','海峡'],
   'kashino-sunken-pension-village':['地下水','潮汐','洪水'],
