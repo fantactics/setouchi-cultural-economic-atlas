@@ -486,7 +486,7 @@ const unifiedPhotoEssayPhotos=[...supplementaryPhotos,...appendixPhotos,...foodP
     @media(max-width:640px){.markdown-essay-body :global(.kashino-water-scroll img){min-width:760px;max-width:none}.markdown-essay-body :global(.kashino-water-mobile-tip){display:block;margin-bottom:6px;font-weight:700}}
     .markdown-essay-body :global(figure.atlas-explanatory-diagram){width:100%;max-width:920px;margin:2rem auto 2.5rem;padding:0}
     .markdown-essay-body :global(.atlas-diagram-scroll){overflow-x:auto;overscroll-behavior-x:contain}
-    .markdown-essay-body :global(figure.atlas-explanatory-diagram img){display:block;width:100%;height:auto;aspect-ratio:1120 / 600;border-radius:14px}
+    .markdown-essay-body :global(figure.atlas-explanatory-diagram img){display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:14px}
     .markdown-essay-body :global(figure.atlas-explanatory-diagram figcaption){font-size:.83rem;line-height:1.9;margin:10px 2px 0;color:#697b70}
     .markdown-essay-body :global(.atlas-diagram-mobile-tip){display:none}
     @media(max-width:640px){.markdown-essay-body :global(.atlas-diagram-scroll img){min-width:760px;max-width:none}.markdown-essay-body :global(.atlas-diagram-mobile-tip){display:block;margin-bottom:6px;font-weight:700}}
@@ -505,13 +505,15 @@ const unifiedPhotoEssayPhotos=[...supplementaryPhotos,...appendixPhotos,...foodP
 
     /* A single editorial scale for original and Commons photographs inside essays.
        Hero images and gallery components retain their own design. */
-    .markdown-essay-body :global(figure.atlas-inline-photo) {
+    .markdown-essay-body :global(figure.atlas-inline-photo),
+    .markdown-essay-body :global(figure:not([class]):has(> img)) {
       width:min(100%, 560px);
       max-width:100%;
       margin:2rem auto 2.4rem;
       padding:0;
     }
-    .markdown-essay-body :global(figure.atlas-inline-photo img) {
+    .markdown-essay-body :global(figure.atlas-inline-photo img),
+    .markdown-essay-body :global(figure:not([class]) > img) {
       display:block;
       width:100%;
       height:auto;
@@ -519,7 +521,8 @@ const unifiedPhotoEssayPhotos=[...supplementaryPhotos,...appendixPhotos,...foodP
       object-fit:contain;
       border-radius:9px;
     }
-    .markdown-essay-body :global(figure.atlas-inline-photo figcaption) {
+    .markdown-essay-body :global(figure.atlas-inline-photo figcaption),
+    .markdown-essay-body :global(figure:not([class]):has(> img) > figcaption) {
       margin:.65rem 0 0;
       color:var(--muted,#687572);
       font-size:.85rem;
@@ -545,11 +548,13 @@ const unifiedPhotoEssayPhotos=[...supplementaryPhotos,...appendixPhotos,...foodP
       margin:2rem auto .75rem;
     }
     @media(max-width:640px) {
-      .markdown-essay-body :global(figure.atlas-inline-photo) {
+      .markdown-essay-body :global(figure.atlas-inline-photo),
+    .markdown-essay-body :global(figure:not([class]):has(> img)) {
         width:100%;
         margin:1.65rem auto 2rem;
       }
       .markdown-essay-body :global(figure.atlas-inline-photo img),
+      .markdown-essay-body :global(figure:not([class]) > img),
       .markdown-essay-body :global(p > img:only-child),
       .markdown-essay-body :global(p > a:only-child > img:only-child) {
         max-height:340px;

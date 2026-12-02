@@ -28,7 +28,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/
 
 一方、香川と岡山の間の瀬戸内海には、大槌島という無人島が浮かんでいる。こちらも見事な円錐形をしている。
 
-<figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ozuchijima_island_seen_from_Takamatsu_%E5%A4%A7%E6%A7%8C%E5%B3%B6_Mar_26%2C_2010.jpg?width=1400" alt="高松から望む大槌島（右側の円錐形の島）" loading="lazy" /><figcaption>高松から望む大槌島（右側の円錐形の島）。写真：sodai gomi（<a href="https://commons.wikimedia.org/wiki/File:Ozuchijima_island_seen_from_Takamatsu_%E5%A4%A7%E6%A7%8C%E5%B3%B6_Mar_26%2C_2010.jpg">出典</a>・<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）</figcaption></figure>
+<figure class="atlas-inline-photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ozuchijima_island_seen_from_Takamatsu_%E5%A4%A7%E6%A7%8C%E5%B3%B6_Mar_26%2C_2010.jpg?width=1400" alt="高松から望む大槌島（右側の円錐形の島）" loading="lazy" /><figcaption>高松から望む大槌島（右側の円錐形の島）。写真：sodai gomi（<a href="https://commons.wikimedia.org/wiki/File:Ozuchijima_island_seen_from_Takamatsu_%E5%A4%A7%E6%A7%8C%E5%B3%B6_Mar_26%2C_2010.jpg">出典</a>・<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>）</figcaption></figure>
 
 讃岐富士の周囲に海水を満たせば、大槌島のようになるのではないか。
 
