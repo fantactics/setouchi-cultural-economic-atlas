@@ -28,6 +28,7 @@ export const cultureTagRules=[
 ];
 
 export const cultureTagAnchors={
+  'rokko-natural-ice':['工業・ものづくり','市場と流通'],
  'sanuki-fuji-erosion':['水の管理','観光・余暇'],
   'ritsurin-garden-hydrology':['水の管理','農の知恵','観光・余暇'],
   'nada-fushimi-watermill-rice-polishing':['醸造・発酵','工業・ものづくり','水の管理'],

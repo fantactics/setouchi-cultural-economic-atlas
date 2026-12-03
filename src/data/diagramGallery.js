@@ -174,6 +174,17 @@ export const diagramGroups = [
     "name": "森林・農業・産業連関",
     "intro": "自然条件が仕事を育み、人の仕事が自然や土地利用を変える。",
     "items": [
+{
+  "id": "rokko-ice-system",
+  "file": "editorial/rokko-ice-system.svg",
+  "slug": "rokko-natural-ice",
+  "place": "神戸・六甲山",
+  "title": "六甲山の天然製氷システム",
+  "description": "冬の採氷、断熱貯蔵、夜間輸送、夏の販売を一つの仕組みとして見る。",
+  "note": "概念図。地形・施設の配置は実測ではない。",
+  "width": 1120,
+  "height": 600
+},
       {
         "id": "akitsu-saijo-rice-and-brewing",
         "file": "editorial/akitsu-saijo-rice-and-brewing.svg",

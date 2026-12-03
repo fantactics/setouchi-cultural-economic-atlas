@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'rokko-natural-ice':['industry','food','tourism'],
  'sanuki-plain-islands':['sea','tourism'],
  'sanuki-fuji-erosion':['tourism'],
   'ritsurin-garden-hydrology':['tourism','agriculture','townscape'],
