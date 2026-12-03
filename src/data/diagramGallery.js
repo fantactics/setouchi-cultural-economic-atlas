@@ -174,6 +174,30 @@ export const diagramGroups = [
     "name": "森林・農業・産業連関",
     "intro": "自然条件が仕事を育み、人の仕事が自然や土地利用を変える。",
     "items": [
+
+  {
+    "id": "takahachi-silk-chain",
+    "file": "editorial/takahachi-silk-chain.svg",
+    "slug": "takahachi-wind-cave-silkworms",
+    "place": "綾川町・高鉢山",
+    "title": "蚕糸業の分業と風穴の役割",
+    "description": "蚕種製造、低温貯蔵、養蚕、製糸、織物の連関。",
+    "note": "概念図。",
+    "width": 1120,
+    "height": 600
+  },
+  {
+    "id": "takahachi-three-harvests",
+    "file": "editorial/takahachi-three-harvests.svg",
+    "slug": "takahachi-wind-cave-silkworms",
+    "place": "綾川町・高鉢山",
+    "title": "風穴が養蚕の生産回数を変える",
+    "description": "低温で蚕種の孵化を遅らせ、春・夏・秋に飼育する。",
+    "note": "概念図。実際の操業暦ではない。",
+    "width": 1120,
+    "height": 600
+  }
+,
 {
   "id": "rokko-ice-system",
   "file": "editorial/rokko-ice-system.svg",

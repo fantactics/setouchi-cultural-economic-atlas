@@ -28,6 +28,7 @@ export const cultureTagRules=[
 ];
 
 export const cultureTagAnchors={
+  'takahachi-wind-cave-silkworms':['農の知恵','織物・衣服','工業・ものづくり'],
   'rokko-natural-ice':['工業・ものづくり','市場と流通'],
  'sanuki-fuji-erosion':['水の管理','観光・余暇'],
   'ritsurin-garden-hydrology':['水の管理','農の知恵','観光・余暇'],

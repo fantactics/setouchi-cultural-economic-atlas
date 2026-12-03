@@ -16,6 +16,7 @@ const finishSentence=(value)=>{
 // These are hypotheses about reader questions, not measured search volumes.
 // The title shown to readers in the article remains article.title.
 export const essaySeoFocus={
+  'takahachi-wind-cave-silkworms':{title:'高鉢山の風穴はなぜ養蚕に使われた？蚕の孵化と年3回の繭生産',description:'香川県綾川町の高鉢山で、蚕の卵を冷やして孵化を遅らせた知恵。蚕種製造・養蚕・製糸の分業と、春蚕・夏蚕・秋蚕への多回数化をたどる。'},
   'rokko-natural-ice':{title:'六甲山の天然氷はどう夏まで保存した？氷池・氷室・アイスロード',description:'六甲山で冬に採った氷を真夏の神戸で売るため、標高・季節・昼夜の気温差と断熱を利用した明治の製氷業の知恵をたどる。'},
  'sanuki-plain-islands':{title:'讃岐富士と瀬戸内海の島々はどうできた？火山活動と地形の歴史',description:'飯野山と大槌島の成因を、瀬戸内火山活動、差別侵食、隆起、堆積、海面上昇から読み解く。'},
  'sanuki-fuji-erosion':{title:'讃岐富士はなぜおむすび形？谷を埋める岩塊と寺勾配',description:'飯野山のなめらかな山容を支える安山岩と崩積土。屋島、女木島との比較と登山道を守る一日一石運動。'},

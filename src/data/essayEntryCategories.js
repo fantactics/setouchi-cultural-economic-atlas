@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'takahachi-wind-cave-silkworms':['agriculture','industry'],
   'rokko-natural-ice':['industry','food','tourism'],
  'sanuki-plain-islands':['sea','tourism'],
  'sanuki-fuji-erosion':['tourism'],

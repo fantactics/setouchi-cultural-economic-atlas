@@ -13,6 +13,7 @@
  * For ambiguous or merely incidental mentions, omit tags rather than guess.
  */
 export const naturalConditionRules = [
+  {tag:'風穴',pattern:/風穴|岩塊.{0,10}冷気/},
   {tag:'気温差',pattern:/気温差|昼夜の温度差|昼夜の気温差/},
   {tag:'結氷',pattern:/結氷|天然氷|氷が張/},
   {tag:'隆起',pattern:/山地.{0,10}隆起|隆起した山|地盤の隆起|隆起運動/},
@@ -72,6 +73,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
+  'takahachi-wind-cave-silkworms':['風穴','気温差'],
   'rokko-natural-ice':['気温差','結氷'],
  'sanuki-plain-islands':['火山','隆起','多島海'],
  'sanuki-fuji-erosion':['地質','花崗岩','火山'],
