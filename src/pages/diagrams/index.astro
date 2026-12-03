@@ -29,7 +29,7 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
     <nav class="gallery-contents" aria-label="図解のテーマ">
       {groups.map(group=><a href={'#'+group.id}>{group.name}<small>{group.items.length}</small></a>)}
     </nav>
-    <p class="gallery-method">図は文献や観察に基づく概念図です。実測の再現ではない部分や独自の推定は、図と注記に示しています。図やタイトルを選ぶと、その図を掲載したエッセイを読めます。図だけを拡大したい場合は「図を拡大」を選んでください。詳しい根拠・参考文献は各エッセイに掲載しています。</p>
+    <p class="gallery-method">図は文献や観察に基づく概念図です。実測の再現ではない部分や独自の推定は、図と注記に示しています。図やタイトルを選ぶと、図を拡大表示できます。拡大画面から元画像を開いたり、図のURLをコピーしたりできます。エッセイは各図の下にある「エッセイを読む」からお読みください。詳しい根拠・参考文献は各エッセイに掲載しています。</p>
     {groups.map(group=>(
       <section class="gallery-group" id={group.id} aria-labelledby={group.id+'-title'}>
         <header class="gallery-group-heading">
@@ -39,14 +39,14 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
           {group.items.map(item=>(
             <article class="gallery-card" id={item.id}>
               <div class="gallery-image-wrap">
-                <a class="gallery-image" href={essayHref(item)} aria-label={bySlug.get(item.slug).title+'を読む'}>
+                <a class="gallery-image" href={base+'images/'+item.file} data-diagram-open data-diagram-title={item.title} aria-label={item.title+'の図を拡大表示'}>
                   <img src={base+'images/'+item.file} alt={item.title+'。'+item.description} width={item.width} height={item.height} loading="lazy" decoding="async" />
                 </a>
-                <a class="gallery-enlarge" href={base+'images/'+item.file} target="_blank" rel="noopener" aria-label={item.title+'の図を拡大表示（新しいタブ）'}>図を拡大 ↗</a>
+                <a class="gallery-enlarge" href={base+'images/'+item.file} data-diagram-open data-diagram-title={item.title} aria-label={item.title+'の図を拡大表示'}>図を拡大 ⤢</a>
               </div>
               <div class="gallery-card-content">
                 <p class="gallery-place">{item.place}</p>
-                <h3><a href={essayHref(item)}>{item.title}</a></h3>
+                <h3><a href={base+'images/'+item.file} data-diagram-open data-diagram-title={item.title}>{item.title}</a></h3>
                 <p class="gallery-description">{item.description}</p>
                 <p class="gallery-note">{item.note}</p>
                 <a class="gallery-essay-link" href={essayHref(item)}><span class="gallery-essay-label">エッセイを読む <span aria-hidden="true">→</span></span><span class="gallery-essay-title">{bySlug.get(item.slug).title}</span></a>
@@ -57,7 +57,56 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
         <a href="#top" class="gallery-back">ページ上部へ ↑</a>
       </section>
     ))}
+    <dialog class="gallery-dialog" id="diagram-lightbox" aria-labelledby="diagram-lightbox-title">
+      <div class="gallery-dialog-header">
+        <h2 id="diagram-lightbox-title"></h2>
+        <button type="button" class="gallery-dialog-close" aria-label="拡大表示を閉じる">閉じる ×</button>
+      </div>
+      <div class="gallery-dialog-body"><img id="diagram-lightbox-image" alt="" /></div>
+      <div class="gallery-dialog-actions">
+        <a id="diagram-lightbox-original" target="_blank" rel="noopener">元画像を開く ↗</a>
+        <button type="button" id="diagram-lightbox-copy">図のURLをコピー</button>
+        <span id="diagram-lightbox-status" role="status" aria-live="polite"></span>
+      </div>
+    </dialog>
   </main>
+  <script>
+    const dialog = document.querySelector<HTMLDialogElement>('#diagram-lightbox');
+    const image = document.querySelector<HTMLImageElement>('#diagram-lightbox-image');
+    const heading = document.querySelector<HTMLElement>('#diagram-lightbox-title');
+    const original = document.querySelector<HTMLAnchorElement>('#diagram-lightbox-original');
+    const copy = document.querySelector<HTMLButtonElement>('#diagram-lightbox-copy');
+    const status = document.querySelector<HTMLElement>('#diagram-lightbox-status');
+    let previousFocus: HTMLElement | null = null;
+    if (dialog && image && heading && original && copy && status && typeof dialog.showModal === 'function') {
+      const close = dialog.querySelector<HTMLButtonElement>('.gallery-dialog-close');
+      document.querySelectorAll<HTMLAnchorElement>('[data-diagram-open]').forEach(link => {
+        link.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+          event.preventDefault();
+          previousFocus = link;
+          heading.textContent = link.dataset.diagramTitle || '';
+          image.alt = heading.textContent;
+          image.src = link.href;
+          original.href = link.href;
+          status.textContent = '';
+          dialog.showModal();
+          close?.focus();
+        });
+      });
+      close?.addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+      dialog.addEventListener('close', () => { previousFocus?.focus(); });
+      copy.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(original.href);
+          status.textContent = 'コピーしました';
+        } catch {
+          status.textContent = 'コピーできませんでした。元画像を開いてURLをコピーしてください。';
+        }
+      });
+    }
+  </script>
   <style>
     .diagram-gallery{max-width:1220px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(15px,3vw,38px) 85px;color:#294b41}
     .gallery-intro{max-width:900px;margin:0 0 26px}
@@ -77,6 +126,7 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
     .gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
     .gallery-card{min-width:0;display:flex;flex-direction:column;border:1px solid #dce5db;border-radius:14px;background:#fffdf8;overflow:hidden}
     .gallery-image-wrap{position:relative}.gallery-image{display:flex;position:relative;align-items:center;justify-content:center;aspect-ratio:1120/650;padding:8px;background:#fafaf5;color:#365d4f;text-decoration:none}
+    .gallery-image{cursor:zoom-in}
     .gallery-image img{width:100%;height:100%;object-fit:contain;display:block;min-width:0}
     .gallery-enlarge{position:absolute;right:9px;bottom:9px;background:#fffdf5;border:1px solid #d7dfd2;color:#385e50;font-size:.78rem;padding:10px 12px;border-radius:5px;line-height:1.2;text-decoration:none}
     .gallery-card-content{padding:17px 20px 18px;display:flex;flex:1;flex-direction:column}
@@ -89,6 +139,17 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
     .gallery-back{display:block;text-align:right;margin-top:13px;color:#527467;font-size:.78rem;text-decoration:none}
     .diagram-gallery a:hover{text-decoration:underline;text-underline-offset:3px}
     .diagram-gallery a:focus-visible{outline:3px solid #d9a36b;outline-offset:3px}
+    .gallery-dialog{width:min(96vw,1320px);max-width:96vw;max-height:94dvh;box-sizing:border-box;border:1px solid #dce5db;border-radius:12px;padding:clamp(10px,2vw,22px);background:#fffdf8;color:#294b41;overflow:auto}
+    .gallery-dialog::backdrop{background:rgba(17,32,27,.78)}
+    .gallery-dialog-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+    .gallery-dialog-header h2{font-size:clamp(1rem,2vw,1.4rem);line-height:1.45;margin:0}
+    .gallery-dialog-body{display:flex;align-items:center;justify-content:center;overflow:auto;background:#fafaf5}
+    .gallery-dialog-body img{display:block;width:100%;height:auto;max-height:calc(94dvh - 150px);object-fit:contain}
+    .gallery-dialog-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .gallery-dialog-actions a,.gallery-dialog button{font:inherit;font-size:.85rem;font-weight:700;white-space:nowrap;color:#286a5c;background:#edf3ed;border:1px solid #dce5db;border-radius:6px;padding:9px 12px;text-decoration:none;cursor:pointer}
+    .gallery-dialog-close{flex-shrink:0}
+    #diagram-lightbox-status{font-size:.8rem;color:#527467}
+    .gallery-dialog :is(button,a):focus-visible{outline:3px solid #d9a36b;outline-offset:2px}
     @media(max-width:700px){.gallery-grid{grid-template-columns:1fr;gap:15px}.gallery-card-content{padding:15px 16px}.gallery-contents a{font-size:.8rem;padding:7px 10px}.gallery-group{margin-top:35px}}
   </style>
 </BaseLayout>
