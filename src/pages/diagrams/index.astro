@@ -29,7 +29,7 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
     <nav class="gallery-contents" aria-label="図解のテーマ">
       {groups.map(group=><a href={'#'+group.id}>{group.name}<small>{group.items.length}</small></a>)}
     </nav>
-    <p class="gallery-method">図は文献や観察に基づく概念図です。実測の再現ではない部分や独自の推定は、図と注記に示しています。図やタイトルを選ぶと、図を拡大表示できます。拡大画面から元画像を開いたり、図のURLをコピーしたりできます。エッセイは各図の下にある「エッセイを読む」からお読みください。詳しい根拠・参考文献は各エッセイに掲載しています。</p>
+    <p class="gallery-method">図は文献や観察に基づく概念図です。実測の再現ではない部分や独自の推定は、図と注記に示しています。図やタイトルを選ぶと、図を拡大表示できます。拡大画面からSNS投稿向けのPNG画像を保存したり、元画像を開いたり、図のURLをコピーしたりできます。エッセイは各図の下にある「エッセイを読む」からお読みください。詳しい根拠・参考文献は各エッセイに掲載しています。</p>
     {groups.map(group=>(
       <section class="gallery-group" id={group.id} aria-labelledby={group.id+'-title'}>
         <header class="gallery-group-heading">
@@ -64,6 +64,7 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
       </div>
       <div class="gallery-dialog-body"><img id="diagram-lightbox-image" alt="" /></div>
       <div class="gallery-dialog-actions">
+        <button type="button" id="diagram-lightbox-png" class="gallery-png-save">PNG画像を保存 ↓</button>
         <a id="diagram-lightbox-original" target="_blank" rel="noopener">元画像を開く ↗</a>
         <button type="button" id="diagram-lightbox-copy">図のURLをコピー</button>
         <span id="diagram-lightbox-status" role="status" aria-live="polite"></span>
@@ -76,9 +77,10 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
     const heading = document.querySelector<HTMLElement>('#diagram-lightbox-title');
     const original = document.querySelector<HTMLAnchorElement>('#diagram-lightbox-original');
     const copy = document.querySelector<HTMLButtonElement>('#diagram-lightbox-copy');
+    const savePng = document.querySelector<HTMLButtonElement>('#diagram-lightbox-png');
     const status = document.querySelector<HTMLElement>('#diagram-lightbox-status');
     let previousFocus: HTMLElement | null = null;
-    if (dialog && image && heading && original && copy && status && typeof dialog.showModal === 'function') {
+    if (dialog && image && heading && original && copy && savePng && status && typeof dialog.showModal === 'function') {
       const close = dialog.querySelector<HTMLButtonElement>('.gallery-dialog-close');
       document.querySelectorAll<HTMLAnchorElement>('[data-diagram-open]').forEach(link => {
         link.addEventListener('click', event => {
@@ -97,6 +99,52 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
       close?.addEventListener('click', () => dialog.close());
       dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
       dialog.addEventListener('close', () => { previousFocus?.focus(); });
+      savePng.addEventListener('click', async () => {
+        if (savePng.disabled) return;
+        const sourceUrl = original.href;
+        savePng.disabled = true;
+        status.textContent = 'PNG画像を作成しています…';
+        try {
+          // Rasterize the original, not the potentially small on-screen preview.
+          // All gallery illustrations are same-origin, self-contained image assets.
+          const source = new Image();
+          await new Promise<void>((resolve, reject) => {
+            source.onload = () => resolve();
+            source.onerror = () => reject(new Error('Image load failed'));
+            source.src = sourceUrl;
+          });
+          if (!source.naturalWidth || !source.naturalHeight) throw new Error('Invalid image dimensions');
+          const scale = 2400 / Math.max(source.naturalWidth, source.naturalHeight);
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.max(1, Math.round(source.naturalWidth * scale));
+          canvas.height = Math.max(1, Math.round(source.naturalHeight * scale));
+          const context = canvas.getContext('2d');
+          if (!context) throw new Error('Canvas unavailable');
+          // Opaque background keeps labels legible on dark social feeds.
+          context.fillStyle = '#ffffff';
+          context.fillRect(0, 0, canvas.width, canvas.height);
+          context.drawImage(source, 0, 0, canvas.width, canvas.height);
+          const blob = await new Promise<Blob>((resolve, reject) => {
+            canvas.toBlob(value => value ? resolve(value) : reject(new Error('PNG encoding failed')), 'image/png');
+          });
+          if (!dialog.open || original.href !== sourceUrl) return;
+          const url = URL.createObjectURL(blob);
+          const filename = new URL(sourceUrl).pathname.split('/').pop()?.replace(/\.[^.]+$/, '') || 'diagram';
+          const download = document.createElement('a');
+          download.href = url;
+          download.download = 'setouchi-atlas-' + filename + '.png';
+          dialog.appendChild(download);
+          download.click();
+          download.remove();
+          // Give mobile browsers time to consume the object URL.
+          window.setTimeout(() => URL.revokeObjectURL(url), 60000);
+          status.textContent = 'PNG画像の保存を開始しました';
+        } catch {
+          if (dialog.open && original.href === sourceUrl) status.textContent = 'PNG画像を保存できませんでした。元画像を開いてご利用ください。';
+        } finally {
+          savePng.disabled = false;
+        }
+      });
       copy.addEventListener('click', async () => {
         try {
           await navigator.clipboard.writeText(original.href);
@@ -148,6 +196,8 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
     .gallery-dialog-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px}
     .gallery-dialog-actions a,.gallery-dialog button{font:inherit;font-size:.85rem;font-weight:700;white-space:nowrap;color:#286a5c;background:#edf3ed;border:1px solid #dce5db;border-radius:6px;padding:9px 12px;text-decoration:none;cursor:pointer}
     .gallery-dialog-close{flex-shrink:0}
+    .gallery-dialog .gallery-png-save{background:#286a5c;border-color:#286a5c;color:#fff}
+    .gallery-dialog .gallery-png-save:disabled{opacity:.6;cursor:wait}
     #diagram-lightbox-status{font-size:.8rem;color:#527467}
     .gallery-dialog :is(button,a):focus-visible{outline:3px solid #d9a36b;outline-offset:2px}
     @media(max-width:700px){.gallery-grid{grid-template-columns:1fr;gap:15px}.gallery-card-content{padding:15px 16px}.gallery-contents a{font-size:.8rem;padding:7px 10px}.gallery-group{margin-top:35px}}
