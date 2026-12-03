@@ -4,7 +4,7 @@ part: "産業は、紡がれる"
 title: "冷凍冷蔵庫のない時代、人はどうやって夏に氷を売ったのか"
 subtitle: "六甲山に残る、冬の寒さを夏まで届ける知恵"
 cities: ["神戸","六甲山","三国池"]
-primaryPlaces: [{"id":"rokko-mikuni-ike","name":"六甲山・三国池","prefecture":"兵庫県","group":"honshu","lat":34.768,"lon":135.222,"aliases":["六甲山","三国池","アイスロード"],"subtitle":"かつて天然氷を生産した山上の池。","photoEssay":"rokko-natural-ice"}]
+primaryPlaces: [{"id":"rokko-mikuni-ike","name":"六甲山・三国池","prefecture":"兵庫県","group":"mainland","lat":34.768,"lon":135.222,"aliases":["六甲山","三国池","アイスロード"],"subtitle":"かつて天然氷を生産した山上の池。","photoEssay":"rokko-natural-ice"}]
 keywords: ["六甲山","神戸","三国池","氷池","天然製氷","氷室","アイスロード","六甲枝垂れ","冷凍冷蔵庫","断熱","気温差","BACQUIRE","戻得"]
 heroPhoto: {"imageUrl":"https://commons.wikimedia.org/wiki/Special:FilePath/Mikuniike02s1920.jpg?width=1400","title":"六甲山の三国池","alt":"森に囲まれた六甲山の三国池","caption":"六甲山の三国池（表示枠に応じてトリミング）","kind":"photo","author":"663highland","license":"CC BY 2.5","licenseUrl":"https://creativecommons.org/licenses/by/2.5/","sourcePage":"https://commons.wikimedia.org/wiki/File:Mikuniike02s1920.jpg"}
 lead: "六甲山の池で冬に採った氷は、真夏の神戸でも売られていた。標高・季節・昼夜の気温差と断熱を組み合わせた、冷凍冷蔵庫のない時代の知恵をたどる。"

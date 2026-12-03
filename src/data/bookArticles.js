@@ -10217,7 +10217,7 @@ bookArticles.push({
       "id": "rokko-mikuni-ike",
       "name": "六甲山・三国池",
       "prefecture": "兵庫県",
-      "group": "honshu",
+      "group": "mainland",
       "lat": 34.768,
       "lon": 135.222,
       "aliases": [
