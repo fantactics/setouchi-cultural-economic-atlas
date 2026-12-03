@@ -1,7 +1,7 @@
 ---
 slug: "sanuki-fuji-erosion"
 part: "土地は、何度でも使い直される"
-title: "崩れることで、美しい形を保つ山がある"
+title: "讃岐富士は、崩れることで美しい形を保つ"
 subtitle: "讃岐富士のなめらかな山容を支える侵食と堆積"
 cities: ["飯野山","丸亀","坂出","屋島","女木島"]
 primaryPlaces: [{"id":"iinoyama","name":"飯野山（讃岐富士）","prefecture":"香川県","group":"shikoku","lat":34.2744,"lon":133.8459,"aliases":["飯野山","讃岐富士"],"subtitle":"讃岐平野に浮かぶおむすび山。","photoEssay":"sanuki-plain-islands"},"takamatsu"]

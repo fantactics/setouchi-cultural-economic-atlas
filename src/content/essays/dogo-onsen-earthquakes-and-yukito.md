@@ -1,8 +1,8 @@
 ---
 slug: "dogo-onsen-earthquakes-and-yukito"
 part: "町は、何度でもつくり直される"
-title: "地震で湯が止まった町は、湯の復活を祭りにした"
-subtitle: "道後温泉――地下の断層と南海地震が育んだ湯祈祷の風習"
+title: "南海地震で湯が止まる道後温泉と、湯祈祷の風習"
+subtitle: "地下の断層と、湯の復活を祝う祭り"
 cities: ["松山","道後温泉"]
 primaryPlaces: ["matsuyama",{"id":"dogo","name":"道後温泉","prefecture":"愛媛県","group":"shikoku","lat":33.852,"lon":132.786,"aliases":["道後"],"subtitle":"断層から湧く湯と、温泉の復活を祝う祭り。","photoEssay":"dogo-onsen-earthquakes-and-yukito"}]
 keywords: ["道後温泉","非火山性温泉","断層","花崗岩","地殻変動","南海地震","湯神社","湯祈祷","祭礼","禊","温泉まつり"]

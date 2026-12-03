@@ -1,8 +1,8 @@
 ---
 slug: "citrus-pomace-cascade"
 part: "捨てずに循環させる取り組み"
-title: "みかんを搾ったあと、枝を切ったあと"
-subtitle: "ジュースにならなかった皮や枝は、どこへ行くのだろう"
+title: "みかんの搾りかすと剪定枝は、何に生まれ変わるのか"
+subtitle: "みかんを搾ったあと、枝を切ったあと――飼料・敷料・炭への道"
 cities: ["愛媛","松山","宇和海","佐田岬"]
 keywords: ["みかん","柑橘","搾汁粕","剪定枝","サイレージ","敷料","堆肥","バイオ炭","MaCSIE","循環"]
 heroPhotoId: "photo-karihama-citrus-terraces"

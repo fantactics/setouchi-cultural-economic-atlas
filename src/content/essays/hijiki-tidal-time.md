@@ -1,8 +1,8 @@
 ---
 slug: "hijiki-tidal-time"
 part: "食は、土地を語る"
-title: "潮が引いたら刈り、潮が満ちたら運ぶ"
-subtitle: "沖家室島――潮の満ち引きを使い分けるひじき漁"
+title: "引き潮で刈り、満ち潮で運ぶ、沖家室島のひじき漁"
+subtitle: "刈り取りと運搬に異なる潮位を利用する知恵"
 cities: ["周防大島","沖家室島"]
 keywords: ["ひじき","潮間帯","磯","干満","採集","海藻","沖家室島","藻場","ガストロノミー"]
 heroPhotoId: "photo-hijiki-species"

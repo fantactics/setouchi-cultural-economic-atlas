@@ -1,8 +1,8 @@
 ---
 slug: "sanukite-stone-soundscape"
 part: "海と島"
-title: "火山が残した石は、なぜ音楽を奏でるのか"
-subtitle: "讃岐のサヌカイト――石器、石琴、そして夜明けの音風景"
+title: "讃岐のサヌカイト――音楽を奏でる火山岩"
+subtitle: "石器、石琴、そして夜明けの音風景"
 cities: ["坂出","丸亀","宇多津","五色台","高松"]
 primaryPlaces: ["sakaide","takamatsu",{"id":"marugame","name":"丸亀・宇多津","prefecture":"香川県","group":"shikoku","lat":34.3017,"lon":133.8225,"aliases":["丸亀","宇多津","青ノ山"],"subtitle":"青ノ山で録音された、石の響きと夏の夜明け。","photoEssay":"sanukite-stone-soundscape"}]
 keywords: ["サヌカイト","讃岐岩","カンカン石","火山","地質","石器","金山","青ノ山","五色台","石琴","磬","土取利行","前田仁","ツトム・ヤマシタ","サウンドスケープ","音風景","防災行政無線"]

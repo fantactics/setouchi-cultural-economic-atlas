@@ -1,8 +1,8 @@
 ---
 slug: "miyajima-visitor-tax"
 part: "町は、何度でもつくり直される"
-title: "海に囲まれた島だからこそ、徴収できる税がある"
-subtitle: "宮島訪問税と、観光地の社会インフラを守る仕組み"
+title: "宮島訪問税――海を天然の徴税境界にする仕組み"
+subtitle: "観光地の社会インフラを守るための費用分担"
 cities: ["宮島","廿日市"]
 primaryPlaces: [{"id":"miyajima","name":"宮島","prefecture":"広島県","group":"islands","lat":34.296,"lon":132.319,"aliases":["厳島","廿日市市宮島町"],"subtitle":"海に囲まれた世界遺産の島。","photoEssay":"miyajima-visitor-tax"}]
 keywords: ["宮島訪問税","入域税","宿泊税","入湯税","原因者課税","地方財政","コモンズ","地域経営","観光","フェリー","社会インフラ","自然環境保全"]
