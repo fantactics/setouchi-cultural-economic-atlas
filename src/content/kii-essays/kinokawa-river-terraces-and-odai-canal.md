@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 slug: "kinokawa-river-terraces-and-odai-canal"
 title: "目の前に大河が流れているのに、水不足に悩んだ土地"
 teaser: "紀の川の河岸段丘を農地に変えた人々の知恵"
