@@ -1,9 +1,9 @@
 ---
 import { essayHasDedicatedMap, essayMapFor } from '../data/essayMapLocations.js';
 
-const { article } = Astro.props;
+const { article, mapOverride = null } = Astro.props;
 const hasMap = article && !essayHasDedicatedMap(article.slug);
-const map = hasMap ? essayMapFor(article) : null;
+const map = mapOverride || (hasMap ? essayMapFor(article) : null);
 const embedUrl = map ? `https://maps.google.com/maps?q=${encodeURIComponent(map.query)}&z=${map.zoom}&t=k&output=embed` : null;
 const googleUrl = map ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(map.query)}` : null;
 const headingId = article ? `essay-google-map-${article.slug}` : 'essay-google-map';

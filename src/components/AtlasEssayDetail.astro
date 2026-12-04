@@ -1,6 +1,7 @@
 ---
+import EssayGoogleMap from './EssayGoogleMap.astro';
 /** Site-agnostic essay body: data belongs to the invoking region. */
-const { article, listingHref, listingLabel = 'エッセイ一覧へ', showCredits = true, showSources = true, MarkdownContent = null, natureHref = null, cultureHref = null, essayMeta = {} } = Astro.props;
+const { article, listingHref, listingLabel = 'エッセイ一覧へ', showCredits = true, showSources = true, MarkdownContent = null, natureHref = null, cultureHref = null, essayMeta = {}, stageMap = null } = Astro.props;
 ---
 <article class="atlas-shared-essay">
   <header>
@@ -20,6 +21,7 @@ const { article, listingHref, listingLabel = 'エッセイ一覧へ', showCredit
     </div>}
   </header>
   <div class="atlas-essay-body">
+    {stageMap && <EssayGoogleMap article={article} mapOverride={stageMap} />}
     {MarkdownContent
       ? <div class="atlas-essay-markdown"><MarkdownContent /></div>
       : (article.sections || []).map((section)=>(

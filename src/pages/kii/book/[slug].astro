@@ -1,4 +1,5 @@
 ---
+import { kiiEssayMaps } from '../../../data/kiiEssayMaps.js';
 import { articleMetadata } from '../../../data/articleMetadata.js';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import AtlasEssayDetail from '../../../components/AtlasEssayDetail.astro';
@@ -10,9 +11,11 @@ export function getStaticPaths() {
 }
 const { article } = Astro.props;
 const site = atlasSites.kii;
+const stageMap = kiiEssayMaps[article.slug];
+if (!stageMap) throw Error('Missing KII essay stage map: ' + article.slug);
 const essayMeta=articleMetadata({article,regions:[article.region],naturalTags:article.tags,cultureTags:article.cultureTags,sources:article.sources});
 const MarkdownContent = kiiMarkdownBySlug[article.slug]?.Content;
 ---
 <BaseLayout siteKey="kii" title={article.title} description={article.teaser || site.description} image={article.imageUrl || null} imageAlt={article.alt || article.title} essayMeta={essayMeta}>
-  <AtlasEssayDetail article={article} listingHref={site.basePath + '#essays'} listingLabel="紀伊半島のエッセイ" MarkdownContent={MarkdownContent} showCredits={false} showSources={true} essayMeta={essayMeta} natureHref={site.basePath + 'nature/'} cultureHref={site.basePath + 'culture/'} />
+  <AtlasEssayDetail article={article} listingHref={site.basePath + '#essays'} listingLabel="紀伊半島のエッセイ" MarkdownContent={MarkdownContent} stageMap={stageMap} showCredits={false} showSources={true} essayMeta={essayMeta} natureHref={site.basePath + 'nature/'} cultureHref={site.basePath + 'culture/'} />
 </BaseLayout>

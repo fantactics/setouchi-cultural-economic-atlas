@@ -64,6 +64,18 @@ async function walk(directory) {
 }
 await walk(output);
 
+// Every published essay must contain its collapsed Google Maps stage map.
+for (const entry of await readdir(join(output,'book'), {withFileTypes:true})) {
+  if (!entry.isDirectory()) continue;
+  const html = await readFile(join(output,'book',entry.name,'index.html'),'utf8');
+  if (!html.includes('class="atlas-shared-essay"')) continue;
+  if (!/<details\b[^>]*class="essay-google-map"[^>]*>/.test(html) ||
+      !html.includes('essay-google-map-'+entry.name) ||
+      !html.includes('https://maps.google.com/maps?q=') ||
+      !html.includes('Googleマップで開く')) throw Error('Missing KII essay stage map: '+entry.name);
+}
+
+
 // Diagram gallery and individual essay links must work on the KII origin itself.
 const diagramHtml = await readFile(join(output,'diagrams','index.html'),'utf8');
 for (const match of diagramHtml.matchAll(/<img[^>]+src="(\/images\/editorial\/[^"]+\.svg)"/g)) {
