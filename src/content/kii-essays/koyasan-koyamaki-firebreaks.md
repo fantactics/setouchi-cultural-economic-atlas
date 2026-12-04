@@ -10,12 +10,14 @@ cultureTags: ["防災","宗教都市","寺院"]
 imageUrl: "https://upload.wikimedia.org/wikipedia/commons/9/97/Sciadopitys_verticillata_-_Royal_Botanical_Garden%2C_Madrid.JPG"
 alt: "枝先に放射状に葉が広がるコウヤマキ（マドリード王立植物園）"
 photoCredit: "写真：Wikimedia Commons／Daderot（パブリックドメイン、マドリード王立植物園）"
-sources: [{"label":"金剛峯寺｜年表","url":"https://www.koyasan.or.jp/shingonshu/history.html"},{"label":"高野町の郷土学習資料｜「高野」の名を持つ植物（12–13頁）","url":"https://www.town.koya.wakayama.jp/img_data/2022/08/87f2a1168e1d51714b9f4e9c57f24e4c.pdf#page=4"},{"label":"亀岡弘昭（2013）「コウヤマキ・高野槙・ホンマキ・金松」『霊宝館だより』第105号、16頁","url":"https://reihokan.or.jp/files/libs/1523/202504041529233429.pdf#page=16"},{"label":"国立歴史民俗博物館｜くらしの植物苑だより No.44「日本にしかない針葉樹 コウヤマキ」","url":"https://archive.rekihaku.ac.jp/exhibitions/plant/column/2001/c0044.html"},{"label":"西郊民俗談話会｜防火樹に関する論考（南方熊楠全集1973年版222–225頁を参照）","url":"https://seikouminzoku.net/sub7-13.html"},{"label":"中村貞一（1956）「防火植栽の理論的並びに実験的研究 IX 樹葉の抗火力比較試験（落葉樹）」日本林学会誌38巻4号136–137頁","url":"https://doi.org/10.11519/jjfs1953.38.4_136"},{"label":"大阪府｜樹木の防火効果","url":"https://www.pref.osaka.lg.jp/o140020/daitoshimachi/green-design/jumokubouka.html"},{"label":"井上美知子｜「金剛峯寺遺跡の樹種鑑定について」発掘調査報告書59頁","url":"https://wabunse.or.jp/report/excavation_report/files/hakkutsu_072.pdf#page=63"},{"label":"林野庁｜高野山コウヤマキ希少個体群保護林","url":"https://www.rinya.maff.go.jp/kinki/keikaku/shinrin_keikaku/protected_cloister/protected/attach/koyasan.html"},{"label":"写真｜Daderot、マドリード王立植物園のコウヤマキ（パブリックドメイン）","url":"https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_-_Royal_Botanical_Garden,_Madrid.JPG"}]
+sources: [{"label":"金剛峯寺｜年表","url":"https://www.koyasan.or.jp/shingonshu/history.html"},{"label":"高野町の郷土学習資料｜「高野」の名を持つ植物（12–13頁）","url":"https://www.town.koya.wakayama.jp/img_data/2022/08/87f2a1168e1d51714b9f4e9c57f24e4c.pdf#page=4"},{"label":"亀岡弘昭（2013）「コウヤマキ・高野槙・ホンマキ・金松」『霊宝館だより』第105号、16頁","url":"https://reihokan.or.jp/files/libs/1523/202504041529233429.pdf#page=16"},{"label":"国立歴史民俗博物館｜くらしの植物苑だより No.44「日本にしかない針葉樹 コウヤマキ」","url":"https://archive.rekihaku.ac.jp/exhibitions/plant/column/2001/c0044.html"},{"label":"西郊民俗談話会｜防火樹に関する論考（南方熊楠全集1973年版222–225頁を参照）","url":"https://seikouminzoku.net/sub7-13.html"},{"label":"中村貞一（1956）「防火植栽の理論的並びに実験的研究 IX 樹葉の抗火力比較試験（落葉樹）」日本林学会誌38巻4号136–137頁","url":"https://doi.org/10.11519/jjfs1953.38.4_136"},{"label":"大阪府｜樹木の防火効果","url":"https://www.pref.osaka.lg.jp/o140020/daitoshimachi/green-design/jumokubouka.html"},{"label":"井上美知子｜「金剛峯寺遺跡の樹種鑑定について」発掘調査報告書59頁","url":"https://wabunse.or.jp/report/excavation_report/files/hakkutsu_072.pdf#page=63"},{"label":"林野庁｜高野山コウヤマキ希少個体群保護林","url":"https://www.rinya.maff.go.jp/kinki/keikaku/shinrin_keikaku/protected_cloister/protected/attach/koyasan.html"},{"label":"写真｜Daderot、マドリード王立植物園のコウヤマキ（パブリックドメイン）","url":"https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_-_Royal_Botanical_Garden,_Madrid.JPG"},{"label":"西門院公式サイト｜境内・前庭の高野槇","url":"https://saimonin.com/facilities/"},{"label":"平凡社『日本歴史地名大系』西門院（1813年の高野山細見絵図）","url":"https://kotobank.jp/word/%E8%A5%BF%E9%96%80%E9%99%A2-3083565"},{"label":"東京木材問屋協同組合｜コウヤマキ","url":"https://www.mokuzai-tonya.jp/01study/kokusan/kouyamaki.html"},{"label":"前川文夫『日本固有の植物』（1978年、国立国会図書館書誌。本文未確認）","url":"https://ndlsearch.ndl.go.jp/books/R100000002-I000001378224"}]
 ---
 
 ## 木造の寺院を守るために、木を植える
 
-高野山の寺院の境内には、枝先から細長い葉を放射状に広げるコウヤマキが育っている。冬でも濃い緑色を保つこの木は、奥之院の墓前や仏前に供えられる枝葉でもおなじみだ。
+高野山の小田原通りに面した西門院。竜宮門をくぐった前庭には、寺院の案内によれば樹齢約200年のコウヤマキがそびえている。枝先から細長い葉を放射状に広げ、冬でも緑を保つ。奥之院の墓前や仏前に供えられる枝葉でもおなじみの木だ。[11]
+
+1813年の高野山細見絵図では、現在の西門院の敷地北部に成慶院・円光院・最乗院・仁王院・威乗院などが描かれていたという。現在の敷地と江戸時代の寺院の境界は同じではない。前庭の大木がどの寺院の敷地に植えられ、どんな役割を担っていたのかは、まだ分かっていない。[12]
 
 ところが、高野町の郷土学習資料には、もう一つの用途が記されている。火災から寺院を守るために、境内に植えられてきたというのである。[2]
 
@@ -29,7 +31,7 @@ sources: [{"label":"金剛峯寺｜年表","url":"https://www.koyasan.or.jp/shin
 
 2013年の『霊宝館だより』には、植物学者の前川文夫が著書『日本固有の植物』に記した二つの火災が紹介されている。明治と大正の高野山で、寺院の境界にコウヤマキがあったために類焼を免れたという。国立歴史民俗博物館の資料にも、コウヤマキの群生が延焼を防いだという記述がある。[3][4]
 
-現時点では寺院名や当時の植栽配置までは特定できない。しかし、寺院の敷地境界という場所に、この木のもう一つの役割があったことがうかがえる。
+東京木材問屋協同組合の資料にも、僧坊間にコウヤマキが多く植えられていたと記されている。ただし、類焼を免れた二件の寺院名や当時の植栽配置までは特定できていない。[13]
 
 ## 南方熊楠が注目した、冬にも葉のある木
 
