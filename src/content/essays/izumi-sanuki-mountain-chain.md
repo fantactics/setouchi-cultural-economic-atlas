@@ -19,7 +19,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/izumi-sanuki-mountain
 
 地図を広げ、紀伊水道の両側を眺めてみる。和歌山県と徳島県には、鏡に映したような地形の対応がある。紀伊半島では北に和泉山脈があり、その南を紀の川が西へ流れる。四国では北に讃岐山脈があり、その南を吉野川が東へ流れる。そして両方とも紀伊水道に注ぎ、河口には和歌山市と徳島市がある。 [1](#source-1) [2](#source-2)
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/kii-shikoku-mirror.svg" alt="紀伊水道を挟んだ四国と紀伊半島の地形の対応" width="1120" height="660" loading="lazy" decoding="async" /><figcaption>山脈・二つの吉野川・平野の対応を比較する。 厳密な線対称ではなく、地形の対応を示した概念図。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><a href="/setouchi-cultural-economic-atlas/diagrams/?diagram=kii-shikoku-mirror#kii-shikoku-mirror" aria-label="図を拡大してPNG保存・共有する"><img src="/setouchi-cultural-economic-atlas/images/editorial/kii-shikoku-mirror.svg" alt="紀伊水道を挟んだ四国と紀伊半島の地形の対応" width="1120" height="660" loading="lazy" decoding="async" /></a><figcaption>山脈・二つの吉野川・平野の対応を比較する。 厳密な線対称ではなく、地形の対応を示した概念図。 <a href="/setouchi-cultural-economic-atlas/diagrams/?diagram=kii-shikoku-mirror#kii-shikoku-mirror">図を拡大・PNG保存・共有 ↗</a></figcaption></figure>
 
 紀の川は奈良県に入ると吉野川と呼ばれる。二つの吉野川が、向かい合うように同じ海へ流れ込んでいるのだ。厳密な線対称ではないが、この対応は偶然なのだろうか。 [1](#source-1) [2](#source-2)
 
@@ -33,7 +33,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/izumi-sanuki-mountain
 
 この帯は四国西部まで続き、東西約300kmに及ぶ。和泉層群は白亜紀後期に堆積した砂岩や泥岩などの地層だ。海によって離れて見える山々は、共通の地質構造を持っていたのである。 [3](#source-3)
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/izumi-mountain-chain.svg" alt="海を越えて続く和泉層群" width="1120" height="660" loading="lazy" decoding="async" /><figcaption>讃岐山脈、諭鶴羽山地、友ヶ島、和泉山脈の地質的なつながり。 海底の連続した尾根を示す実測図ではない。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><a href="/setouchi-cultural-economic-atlas/diagrams/?diagram=izumi-mountain-chain#izumi-mountain-chain" aria-label="図を拡大してPNG保存・共有する"><img src="/setouchi-cultural-economic-atlas/images/editorial/izumi-mountain-chain.svg" alt="海を越えて続く和泉層群" width="1120" height="660" loading="lazy" decoding="async" /></a><figcaption>讃岐山脈、諭鶴羽山地、友ヶ島、和泉山脈の地質的なつながり。 海底の連続した尾根を示す実測図ではない。 <a href="/setouchi-cultural-economic-atlas/diagrams/?diagram=izumi-mountain-chain#izumi-mountain-chain">図を拡大・PNG保存・共有 ↗</a></figcaption></figure>
 
 ## 海の下に、山脈はあるのか
 

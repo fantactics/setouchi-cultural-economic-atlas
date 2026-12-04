@@ -96,6 +96,13 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
           close?.focus();
         });
       });
+      // Open a specific gallery diagram when arriving from an essay.
+      const requestedId = new URLSearchParams(window.location.search).get('diagram');
+      if (requestedId) {
+        const requestedCard = document.getElementById(requestedId);
+        const requestedLink = requestedCard?.querySelector<HTMLAnchorElement>('a[data-diagram-open]');
+        if (requestedLink) requestedLink.click();
+      }
       close?.addEventListener('click', () => dialog.close());
       dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
       dialog.addEventListener('close', () => { previousFocus?.focus(); });
