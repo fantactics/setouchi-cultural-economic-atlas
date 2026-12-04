@@ -7,6 +7,29 @@ export const diagramGroups = [
     "intro": "海岸線の変化、地中の水、目に見えない地質構造。",
     "items": [
 {
+  "id": "kii-shikoku-mirror",
+  "file": "editorial/kii-shikoku-mirror.svg",
+  "slug": "izumi-sanuki-mountain-chain",
+  "place": "紀伊水道・淡路島",
+  "title": "紀伊水道を挟んだ四国と紀伊半島の地形の対応",
+  "description": "山脈・二つの吉野川・平野の対応を比較する。",
+  "note": "厳密な線対称ではなく、地形の対応を示した概念図。",
+  "width": 1120,
+  "height": 660
+},
+{
+  "id": "izumi-mountain-chain",
+  "file": "editorial/izumi-mountain-chain.svg",
+  "slug": "izumi-sanuki-mountain-chain",
+  "place": "紀伊水道・淡路島",
+  "title": "海を越えて続く和泉層群",
+  "description": "讃岐山脈、諭鶴羽山地、友ヶ島、和泉山脈の地質的なつながり。",
+  "note": "海底の連続した尾根を示す実測図ではない。",
+  "width": 1120,
+  "height": 660
+},
+
+{
   "id": "sanuki-landscape-section",
   "file": "editorial/sanuki-landscape-section.svg",
   "slug": "sanuki-plain-islands",

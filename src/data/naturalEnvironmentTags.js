@@ -73,6 +73,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
+  'izumi-sanuki-mountain-chain':['地質','断層','海峡','海底地形'],
   'takahachi-wind-cave-silkworms':['風穴','気温差'],
   'rokko-natural-ice':['気温差','結氷'],
  'sanuki-plain-islands':['火山','隆起','多島海'],

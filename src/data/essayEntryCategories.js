@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'izumi-sanuki-mountain-chain':['sea','townscape'],
   'takahachi-wind-cave-silkworms':['agriculture','industry'],
   'rokko-natural-ice':['industry','food','tourism'],
  'sanuki-plain-islands':['sea','tourism'],

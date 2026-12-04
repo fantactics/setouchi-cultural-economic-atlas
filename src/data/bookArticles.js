@@ -10789,7 +10789,247 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "izumi-sanuki-mountain-chain",
+  "part": "土地は、何度でも使い直される",
+  "title": "和泉山脈は、海に入っても終わらない",
+  "subtitle": "讃岐山脈・諭鶴羽山地・友ヶ島をつなぐ地質と、二つの海峡",
+  "cities": [
+    "加太",
+    "友ヶ島",
+    "淡路島",
+    "鳴門",
+    "徳島",
+    "和歌山"
+  ],
+  "keywords": [
+    "和泉山脈",
+    "讃岐山脈",
+    "諭鶴羽山地",
+    "友ヶ島",
+    "鳴門海峡",
+    "紀淡海峡",
+    "紀伊水道",
+    "紀の川",
+    "吉野川",
+    "中央構造線",
+    "和泉層群",
+    "砂岩",
+    "泥岩",
+    "差別侵食",
+    "海釜",
+    "渦潮",
+    "撫養石"
+  ],
+  "heroPhotoId": "photo-kada-tomogashima-aerial",
+  "lead": "紀伊水道を挟んで向かい合う二つの山脈と二つの吉野川。海の中に山脈の続きを探すと、淡路島南部の諭鶴羽山地、友ヶ島、そして鳴門海峡の岩礁へとつながっていく。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "讃岐山脈・諭鶴羽山地・和泉山脈は中央構造線北側に連なる山地で、和泉層群を主体とする。友ヶ島や鳴門海峡の岩礁も同じ地質帯に属するが、連続する海底尾根の存在を意味しない。差別侵食と潮流は海峡地形に影響し、同じ砂岩が建築材として利用された。",
+  "openQuestions": [
+    "紀淡海峡における岩盤の連続性と海底起伏の詳細",
+    "鳴門の撫養石の採石・流通と和泉砂岩の地域間利用"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "紀の川水系",
+      "publisher": "国土交通省近畿地方整備局",
+      "url": "https://www.kkr.mlit.go.jp/river/kasen/kinokawa.html"
+    },
+    {
+      "id": 2,
+      "title": "日本の川・吉野川",
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0801_yoshino/0801_yoshino_00.html"
+    },
+    {
+      "id": 3,
+      "title": "和泉層群",
+      "publisher": "徳島県立博物館",
+      "url": "https://museum.bunmori.tokushima.jp/bb/chigaku/fossils/Izumi.html"
+    },
+    {
+      "id": 4,
+      "title": "兵庫県南部地震に伴う淡路島北部地域の地形変化",
+      "publisher": "国土地理院",
+      "url": "https://www.gsi.go.jp/REPORT/JIHO/vol83-6.html"
+    },
+    {
+      "id": 5,
+      "title": "和泉層群（多奈川・加太・友ヶ島・諭鶴羽・鳴門）",
+      "publisher": "大鹿村中央構造線博物館",
+      "url": "https://mtl-muse.com/mtl/aboutmtl/izumi-group/"
+    },
+    {
+      "id": 6,
+      "title": "国指定名勝 鳴門",
+      "publisher": "鳴門市",
+      "url": "https://www.city.naruto.lg.jp/promotion_new/docs/2026041000036/"
+    },
+    {
+      "id": 7,
+      "title": "西山賢一ほか（2017）地形・地質から見た鳴門海峡の成立（書誌・要旨）",
+      "publisher": "徳島大学",
+      "url": "https://web.db.tokushima-u.ac.jp/Assistance/browse?eid=325571"
+    },
+    {
+      "id": 8,
+      "title": "鳴門のうず潮",
+      "publisher": "鳴門市",
+      "url": "https://www.city.naruto.lg.jp/docs/2024042503686/"
+    },
+    {
+      "id": 9,
+      "title": "和歌山城 岡口門",
+      "publisher": "和歌山県建築士会",
+      "url": "https://www.wakayama-aba.jp/public/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%9F%8E%E3%80%80%E5%B2%A1%E5%8F%A3%E9%96%80"
+    },
+    {
+      "id": 10,
+      "title": "図1-1 中央構造線断層帯の概略位置図",
+      "publisher": "地震調査研究推進本部",
+      "url": "https://www.jishin.go.jp/main/chousa/11feb_chuokozo/f01-1h.htm"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "渦潮が生まれる海峡と生まれない海峡",
+      "href": "/setouchi-cultural-economic-atlas/book/setouchi-250-submarine-caldrons/"
+    },
+    {
+      "label": "友ヶ島の潮が、しらすを運ぶ",
+      "href": "/setouchi-cultural-economic-atlas/book/kitan-strait-tai-to-shirasu/"
+    },
+    {
+      "label": "加太で真鯛を釣る漁師の指先",
+      "href": "/setouchi-cultural-economic-atlas/book/kada-sea-bream-one-line/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "紀伊水道に鏡を置いてみる",
+      "paragraphs": [
+        {
+          "text": "地図を広げ、紀伊水道の両側を眺めてみる。和歌山県と徳島県には、鏡に映したような地形の対応がある。紀伊半島では北に和泉山脈があり、その南を紀の川が西へ流れる。四国では北に讃岐山脈があり、その南を吉野川が東へ流れる。そして両方とも紀伊水道に注ぎ、河口には和歌山市と徳島市がある。",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "紀の川は奈良県に入ると吉野川と呼ばれる。二つの吉野川が、向かい合うように同じ海へ流れ込んでいるのだ。厳密な線対称ではないが、この対応は偶然なのだろうか。",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "二つの川のさらに南には、四国山地と紀伊山地が広がる。これほど山と川の配置が似ているのなら、海で途切れて見える讃岐山脈と和泉山脈の間にも、何かが続いているのではないだろうか。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "淡路島の南に、もう一つの山地がある",
+      "paragraphs": [
+        {
+          "text": "淡路島の南部を訪れると、標高608mの諭鶴羽山を中心とする山地がある。国土地理院はこの諭鶴羽山地を、和泉山脈から讃岐山脈へ連なる中央構造線北側の山地の一部と位置づけている。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "加太の港から西を望むと、友ヶ島が海に浮かんでいる。大鹿村中央構造線博物館によれば、この島々も和泉山脈と同じ和泉層群からなる。西へたどれば、紀淡海峡を経て淡路島南部へ、さらに鳴門海峡を経て讃岐山脈へと、同じ地層の帯を追うことができる。",
+          "refs": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "この帯は四国西部まで続き、東西約300kmに及ぶ。和泉層群は白亜紀後期に堆積した砂岩や泥岩などの地層だ。海によって離れて見える山々は、共通の地質構造を持っていたのである。",
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海の下に、山脈はあるのか",
+      "paragraphs": [
+        {
+          "text": "ただし、同じ地層が連続することと、同じ高さの山の尾根が海底まで連続することは違う。山地を形づくる岩盤は、断層運動や侵食を受け、海峡には深い凹地もできている。鳴門海峡には、堅い砂岩層が両岸の岬から伸び、海峡を横断する約1,400mの岩盤が暗礁を形成している。",
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "和泉層群には堅い砂岩と、それより侵食されやすい泥岩が交互に重なる場所がある。鳴門では侵食されにくい砂岩が岬や浅い岩礁として残り、侵食されやすい部分は削られていった。こうした岩石の性質の違いが、海峡の幅や海底の起伏にも関わっている。",
+          "refs": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "海峡の両側には水深160mや210mを超える海釜が発達する。潮の流れが海底を削ってきた跡である。海底に山並みがそのまま保存されているのではなく、山地を構成する地層が、海の作用を受けて新たな地形に変わっているのだ。",
+          "refs": [
+            6,
+            7
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "山地の切れ目に、激しい潮が流れる",
+      "paragraphs": [
+        {
+          "text": "鳴門海峡には、太平洋側の紀伊水道と瀬戸内海の播磨灘を結ぶ狭い水の通り道がある。両側の潮位に差が生じると、その狭い場所に水が集中する。速い流れと周囲の遅い流れの境界では渦が生まれる。海峡の地形は、潮汐とともに渦潮を生む条件の一つになっている。",
+          "refs": [
+            6,
+            8
+          ]
+        },
+        {
+          "text": "同じように、加太から友ヶ島を望むと、島と島の間にいくつもの水路が見える。海峡の潮を読み、真鯛を一本ずつ釣る漁師の仕事については、別のエッセイで紹介した。岩盤がつくる海の通り道を、人は船の航路や漁場として利用してきた。",
+          "refs": []
+        },
+        {
+          "text": "海峡をつくる岩石の性質、潮の満ち引き、人の営み。陸地の地質を調べることは、海の文化を理解することにもつながっていく。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海を渡った山の石",
+      "paragraphs": [
+        {
+          "text": "和泉層群は、海峡の姿をつくるだけではなかった。和歌山城の石垣を歩くと、緑色の結晶片岩とは異なる砂岩の石積みが見られる。浅野氏の時代に増設・改修された石垣には、友ヶ島などから切り出された和泉砂岩が使われた。",
+          "refs": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "四国側でも、鳴門の和泉砂岩は撫養石（むやいし）と呼ばれ、建築材に利用されてきた。同じ地層が、海の両側でそれぞれの町の建材となっている。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "加太で眺める島影、鳴門の岬、和歌山城の石垣。一見すると別々の風景だが、その背後に和泉層群という一つの地質の帯がある。和泉山脈は、海に入っても終わらない。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+});
+
+export const storyOrder = ["izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));

@@ -1,6 +1,7 @@
 // Article map positions: explicit locations take precedence over a city-name fallback.
 // This metadata is about today's geography, not a reconstruction of historical coastlines.
 const essayMapOverrides = {
+  'izumi-sanuki-mountain-chain': {query:'淡路島南部',name:'讃岐山脈から和泉山脈へ',zoom:8,description:'鳴門海峡、淡路島南部の諭鶴羽山地、紀淡海峡と友ヶ島、和泉山脈の位置関係を見比べてください。'},
   'naoshima-water-across-sea': {
     query: '直島 玉野市 岡山県',
     name: '玉野市と直島――海を渡る水',
