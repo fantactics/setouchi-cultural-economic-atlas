@@ -117,6 +117,17 @@ export const kiiDiagramGroups = [
         "note": "出荷先別数量の中間値から概算。",
         "width": 600,
         "height": 180
+      },
+      {
+        "id": "kii-koyamaki-firebreak-mechanism",
+        "file": "editorial/kii-koyamaki-firebreak-mechanism.svg",
+        "slug": "koyasan-koyamaki-firebreaks",
+        "place": "高野山",
+        "title": "防火植栽の機能",
+        "description": "常緑樹による放射熱の遮蔽を説明する。",
+        "note": "概念図。実際の寺院配置・防火効果を示す実測図ではない。",
+        "width": 680,
+        "height": 370
       }
     ]
   }

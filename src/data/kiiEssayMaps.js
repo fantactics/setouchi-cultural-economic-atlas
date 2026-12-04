@@ -82,7 +82,7 @@ export const kiiEssayMaps = {
     "query": "和歌山県伊都郡高野町 高野山",
     "name": "高野山の寺院と樹林",
     "zoom": 14,
-    "description": "寺院と周囲の森林の配置を見渡してください。過去の防火植栽の位置を復元した地図ではありません。"
+    "description": "寺院と周囲の森林の配置を見渡してください。各確認地点の地図リンクは本文の分布調査に掲載しています。過去の防火植栽の位置を復元した地図ではありません。"
   },
   "kinokawa-river-terraces-and-odai-canal": {
     "query": "34.28,135.43",
