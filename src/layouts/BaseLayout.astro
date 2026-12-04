@@ -105,8 +105,8 @@ const defaultStructuredData = schemaType === 'WebSite'
   ? {
       '@context':'https://schema.org',
       '@type':'WebSite',
-      name:siteTitle,
-      alternateName:atlasSite.name,
+      name:atlasSite.name,
+      alternateName:atlasSite.id === 'kii' ? ['紀伊アトラス','kii-atlas.pia2.org'] : ['瀬戸内アトラス','setouchi-atlas.pia2.org'],
       url:siteRoot,
       description,
       inLanguage:'ja'
@@ -122,7 +122,7 @@ const defaultStructuredData = schemaType === 'WebSite'
       inLanguage:'ja',
       isPartOf:{
         '@type':'WebSite',
-        name:siteTitle,
+        name:atlasSite.name,
         url:siteRoot
       }
     };
@@ -140,7 +140,7 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
     <link rel="sitemap" href={sitemapUrl} />
 
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:site_name" content={siteTitle} />
+    <meta property="og:site_name" content={atlasSite.name} />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />

@@ -26,6 +26,15 @@ for(const key of process.argv.slice(2).length?process.argv.slice(2):Object.keys(
   assert.ok(robots.includes('Sitemap: '+origin+'/sitemap.xml'), key+' wrong robots sitemap');
   const home=read(root,'index.html');
   assert.equal(new URL(canonical(home)).href,origin+'/');
+  // Google site names are distinct from the homepage title and tagline.
+  const homeJson = home.match(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/)?.[1];
+  assert.ok(homeJson, key+' missing homepage WebSite structured data');
+  const website = JSON.parse(homeJson);
+  assert.equal(website['@type'],'WebSite');
+  assert.equal(website.name,name,key+' wrong Google site name');
+  assert.equal(website.url,origin+'/');
+  assert.ok(Array.isArray(website.alternateName) && website.alternateName.includes(new URL(origin).hostname),key+' missing site-name fallback');
+  assert.equal(meta(home,'og:site_name','property'),name);
   const index=read(root,'sitemap.xml');
   const pageUrls=index.includes('<sitemapindex')?locs(index).flatMap(url=>{
     assert.ok(url.startsWith(origin+'/'));
@@ -51,6 +60,8 @@ for(const key of process.argv.slice(2).length?process.argv.slice(2):Object.keys(
     assert.equal(schema['@id'],url+'#article');
     assert.equal(schema.mainEntityOfPage['@id'],url);
     assert.equal(schema.publisher.name,name);
+    assert.equal(schema.isPartOf.name,name);
+    assert.equal(meta(html,'og:site_name','property'),name);
     assert.equal(schema.publisher['@id'],origin+'/#publisher');
     assert.equal(schema.inLanguage,'ja');
     assert.ok(schema.headline && schema.description);
