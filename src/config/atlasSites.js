@@ -37,7 +37,8 @@ export const atlasSites = {
       { label: '一覧', path: 'book/' },
       { label: '地名から', path: 'regions/' },
       { label: '自然条件から', path: 'nature/' },
-      { label: '文化・営みから', path: 'culture/' }
+      { label: '文化・営みから', path: 'culture/' },
+      { label: '図解', path: 'diagrams/' }
     ],
     footer: [
       { label: 'トップ', path: '' },
@@ -45,6 +46,7 @@ export const atlasSites = {
       { label: '地名から', path: 'regions/' },
       { label: '自然条件から', path: 'nature/' },
       { label: '文化・営みから', path: 'culture/' },
+      { label: '図解で読み解く紀伊半島', path: 'diagrams/' },
       { label: 'このサイトについて', path: 'about/' }
     ]
   }

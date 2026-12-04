@@ -1,0 +1,7 @@
+---
+import AtlasDiagramGallery from '../../../components/AtlasDiagramGallery.astro';
+import { atlasSites } from '../../../config/atlasSites.js';
+import { kiiDiagramGroups } from '../../../data/kiiDiagramGallery.js';
+import { kiiArticles } from '../../../data/kiiCmsArticles.js';
+---
+<AtlasDiagramGallery siteKey="kii" diagramGroups={kiiDiagramGroups} articles={kiiArticles} pageTitle="図解で読み解く紀伊半島" pageDescription="KII ATLASのオリジナル図解ギャラリー。地形、温泉、河川、水利、森林、信仰の風景を読み解く。" lead="川と用水路、地下の温泉、森と人の営み。エッセイの中で読み解いてきた自然と文化のつながりを、KII ATLAS独自の図解で紹介します。" coverImage={atlasSites.kii.basePath+'images/editorial/kinokawa-odai-canal-gradient.svg'} coverAlt="小田井用水の縦断方向の概念図" />

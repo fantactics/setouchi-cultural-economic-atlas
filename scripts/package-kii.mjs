@@ -64,6 +64,22 @@ async function walk(directory) {
 }
 await walk(output);
 
+// Diagram gallery and individual essay links must work on the KII origin itself.
+const diagramHtml = await readFile(join(output,'diagrams','index.html'),'utf8');
+for (const match of diagramHtml.matchAll(/<img[^>]+src="(\/images\/editorial\/[^"]+\.svg)"/g)) {
+  await access(join(output,match[1].slice(1)));
+}
+for (const item of [{"id":"kinokawa-odai-canal-gradient","file":"editorial/kinokawa-odai-canal-gradient.svg","slug":"kinokawa-river-terraces-and-odai-canal"},{"id":"kinokawa-aqueduct-and-inverted-siphon","file":"editorial/kinokawa-aqueduct-and-inverted-siphon.svg","slug":"kinokawa-river-terraces-and-odai-canal"},{"id":"kii-nankai-hot-spring-origin","file":"editorial/kii-nankai-hot-spring-origin.svg","slug":"nankai-trough-hot-springs"},{"id":"kii-earthquake-hot-spring-discharge","file":"editorial/kii-earthquake-hot-spring-discharge.svg","slug":"nankai-trough-hot-springs"},{"id":"kii-koyamaki-heartwood-durability","file":"editorial/kii-koyamaki-heartwood-durability.svg","slug":"koyamaki-wood-and-survival"},{"id":"kii-koyamaki-biomass-allocation","file":"editorial/kii-koyamaki-biomass-allocation.svg","slug":"koyamaki-wood-and-survival"},{"id":"kii-koyamaki-timber-and-branch-forest","file":"editorial/kii-koyamaki-timber-and-branch-forest.svg","slug":"koyasan-sacred-branches-supply-chain"},{"id":"kii-koyamaki-branch-supply","file":"editorial/kii-koyamaki-branch-supply.svg","slug":"koyasan-sacred-branches-supply-chain"},{"id":"kii-koyamaki-shipment-share","file":"editorial/kii-koyamaki-shipment-share.svg","slug":"koyasan-sacred-branches-supply-chain"}]) {
+  const essayFile = join(output,'book',item.slug,'index.html');
+  let essayHtml;
+  try { essayHtml=await readFile(essayFile,'utf8'); } catch(error) { if(error.code==='ENOENT') continue; throw error; }
+  await access(join(output,'images',item.file));
+  if(!diagramHtml.includes('id="'+item.id+'"') || !essayHtml.includes('/diagrams/?diagram='+item.id+'#'+item.id) || !essayHtml.includes('/images/'+item.file)){
+    throw new Error('Missing KII diagram gallery entry or essay link: '+item.id);
+  }
+}
+
+
 // KII has a dedicated Cloudflare Pages origin. Search engines may crawl it.
 const verificationFile = 'google9c35f2435ae15949.html';
 const verificationLine = 'google-site-verification: ' + verificationFile;
