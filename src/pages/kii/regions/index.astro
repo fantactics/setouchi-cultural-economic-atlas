@@ -17,6 +17,7 @@ const destinations=[
   {name:'七里御浜',description:'熊野川から続く石の浜',slugs:['shichirimihama-pebbles-from-river-to-pilgrimage']},
   {name:'串本',description:'橋杭岩と夜明けの海',slugs:['hashiguiiwa-rocks-sunrise-and-legends']},
   {name:'雑賀崎',description:'緑色の岩と庭園の石',slugs:['saikazaki-blue-green-stone-garden']},
+  {name:'紀の川流域',description:'河岸段丘と用水路、果樹園の風景',slugs:['kinokawa-river-terraces-and-odai-canal']},
   {name:'高野山',description:'山上の信仰と周辺の森林',slugs:['koyamaki-wood-and-survival','koyasan-sacred-branches-supply-chain','koyasan-mountain-top-basin-city']}
 ].map(d=>({...d,stories:d.slugs.map(slug=>kiiArticles.find(a=>a.slug===slug)).filter(Boolean)})).filter(d=>d.stories.length);
 const essayLocations={
@@ -29,6 +30,7 @@ const essayLocations={
   'shichirimihama-pebbles-from-river-to-pilgrimage':{lat:33.8474,lon:136.0411,prefecture:'三重県御浜町・七里御浜'},
   'hashiguiiwa-rocks-sunrise-and-legends':{lat:33.4818,lon:135.794,prefecture:'和歌山県串本町・橋杭岩'},
   'saikazaki-blue-green-stone-garden':{lat:34.1883,lon:135.1457,prefecture:'和歌山県和歌山市・雑賀崎'},
+  'kinokawa-river-terraces-and-odai-canal':{lat:34.30,lon:135.55,prefecture:'和歌山県橋本市・高野口周辺'},
   'koyamaki-wood-and-survival':{lat:34.2142,lon:135.5847,prefecture:'和歌山県高野町・高野山'}
 };
 const mapPins=destinations.map((d)=>{
@@ -53,7 +55,8 @@ const destinationGroups=[
   {title:'紀北と有田',note:'山と海辺を行き来する',slugs:[
     'saikazaki-blue-green-stone-garden',
     'arida-mikan-climbs-the-hillside',
-    'koyamaki-wood-and-survival'
+    'koyamaki-wood-and-survival',
+    'kinokawa-river-terraces-and-odai-canal'
   ]},
   {title:'南紀の海',note:'白砂から岩の海岸へ',slugs:[
     'shirarahama-white-sand-across-the-sea',
