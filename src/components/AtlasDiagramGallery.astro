@@ -48,7 +48,7 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
                 <p class="gallery-place">{item.place}</p>
                 <h3><a href={base+'images/'+item.file} data-diagram-open data-diagram-title={item.title}>{item.title}</a></h3>
                 <p class="gallery-description">{item.description}</p>
-                <p class="gallery-note">{item.note}</p>
+                <p class="gallery-note">{siteKey === "setouchi" && <strong>SETOUCHI ATLAS 独自作成。 </strong>}{item.note}{siteKey === "setouchi" && item.sourceRefs?.length > 0 && <span class="gallery-source-refs"> {item.sourceRelation || "関連資料"}：{item.sourceRefs.map(id=><a href={essayHref(item)+"#source-"+id}>[{id}] </a>)}</span>}</p>
                 <a class="gallery-essay-link" href={essayHref(item)}><span class="gallery-essay-label">エッセイを読む <span aria-hidden="true">→</span></span><span class="gallery-essay-title">{bySlug.get(item.slug).title}</span></a>
               </div>
             </article>

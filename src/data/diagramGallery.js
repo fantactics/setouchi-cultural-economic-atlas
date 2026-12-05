@@ -15,7 +15,9 @@ export const diagramGroups = [
   "description": "山脈・二つの吉野川・平野の対応を比較する。",
   "note": "厳密な線対称ではなく、地形の対応を示した概念図。",
   "width": 1120,
-  "height": 660
+  "height": 748,
+        "sourceRefs": [1,2,10],
+        "sourceRelation": "関連資料"
 },
 {
   "id": "izumi-mountain-chain",
@@ -26,7 +28,9 @@ export const diagramGroups = [
   "description": "讃岐山脈、諭鶴羽山地、友ヶ島、和泉山脈の地質的なつながり。",
   "note": "海底の連続した尾根を示す実測図ではない。",
   "width": 1120,
-  "height": 660
+  "height": 748,
+        "sourceRefs": [3,4,5],
+        "sourceRelation": "関連資料"
 },
 
 {
@@ -38,7 +42,9 @@ export const diagramGroups = [
   "description": "隆起・残丘・堆積平野・海面上昇の位置関係。",
   "note": "概念図。実測断面ではない。",
   "width": 1120,
-  "height": 600
+  "height": 688,
+        "sourceRefs": [1,2],
+        "sourceRelation": "関連資料"
 },
 {
   "id": "setouchi-seto-nada",
@@ -49,7 +55,9 @@ export const diagramGroups = [
   "description": "相対的な隆起域と沈降域の配列。",
   "note": "概念図。実測断面ではない。",
   "width": 1120,
-  "height": 600
+  "height": 688,
+        "sourceRefs": [4],
+        "sourceRelation": "関連資料"
 },
 {
   "id": "sanuki-valley-infill",
@@ -60,7 +68,9 @@ export const diagramGroups = [
   "description": "流水による下刻と崩積土による埋積を比較する。",
   "note": "概念図。実測断面ではない。",
   "width": 1120,
-  "height": 600
+  "height": 688,
+        "sourceRefs": [1],
+        "sourceRelation": "出典"
 },
 {
   "id": "sanuki-volcanic-remnants",
@@ -71,7 +81,9 @@ export const diagramGroups = [
   "description": "メサ・ビュート・火山岩頸を比較する。",
   "note": "概念図。実測断面ではない。",
   "width": 1120,
-  "height": 600
+  "height": 688,
+        "sourceRefs": [1],
+        "sourceRelation": "出典"
 },
       {
   "id": "daimyo-garden-water-types",
@@ -82,7 +94,9 @@ export const diagramGroups = [
   "description": "自然湧水・河川導水・上水利用・潮入を比較する。",
   "note": "歴史的な取水方式の概念図。実測断面ではない。",
   "width": 1120,
-  "height": 800
+  "height": 888,
+        "sourceRefs": [6,7,8,9,10,11,12,13],
+        "sourceRelation": "関連資料"
 },
       {
   "id": "granite-olive-fan",
@@ -93,7 +107,9 @@ export const diagramGroups = [
   "description": "真砂土の斜面から運ばれた砂礫が栽培適地を形成し、豪雨時には再び土砂が流れ込む。",
   "note": "形成過程の概念図。実測断面・災害経路の復元ではない。",
   "width": 1120,
-  "height": 600
+  "height": 688,
+        "sourceRefs": [3,6,9,11],
+        "sourceRelation": "出典"
 },
       {
         "id": "hiketa-tombolo-lagoon",
@@ -104,7 +120,9 @@ export const diagramGroups = [
         "description": "砂州が島と陸をつなぎ、湾の一部を潟湖に変える。",
         "note": "形成過程の推定。年代・古い海岸線は未確定。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [8,13,14],
+        "sourceRelation": "出典"
       },
       {
         "id": "hiketa-landscape",
@@ -115,7 +133,9 @@ export const diagramGroups = [
         "description": "城山・安戸池・町並みを一つの景観として眺める。",
         "note": "方位・川筋・土砂移動の経路を復元した図ではない。",
         "width": 1200,
-        "height": 720
+        "height": 808,
+        "sourceRefs": [8,13,14],
+        "sourceRelation": "関連資料"
       },
       {
         "id": "kashino-water",
@@ -126,7 +146,9 @@ export const diagramGroups = [
         "description": "排水停止後の低地に、どこから水が入ってくるのか。",
         "note": "後背地・海側からの流入は独自の推定。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [7,8,9,10],
+        "sourceRelation": "出典"
       },
       {
         "id": "dogo-earthquake",
@@ -137,7 +159,9 @@ export const diagramGroups = [
         "description": "岩盤の体積変化と地下水圧の低下を通じて、湯の停止を理解する。",
         "note": "観測記録と水圧変化の説明モデル。地質断面は概略。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [3,5,6],
+        "sourceRelation": "出典"
       },
       {
         "id": "busshozan-groundwater",
@@ -148,7 +172,9 @@ export const diagramGroups = [
         "description": "埋もれた陥没構造と、岩石の空隙・割れ目の違い。",
         "note": "地質断面は概略。温泉固有の熱源・水の起源は未特定。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2,3,4,5],
+        "sourceRelation": "出典"
       }
     ]
   },
@@ -166,7 +192,9 @@ export const diagramGroups = [
         "description": "速い潮と遅い潮の境界、潮流と海底地形の相互作用。",
         "note": "海釜だけで渦の有無は決まらない。",
         "width": 1120,
-        "height": 600
+        "height": 710,
+        "sourceRefs": [1,3,5],
+        "sourceRelation": "関連資料"
       },
       {
         "id": "kurushima",
@@ -177,7 +205,9 @@ export const diagramGroups = [
         "description": "北流時・南流時の順中逆西を比較する。",
         "note": "航法の説明図。航海用ではない。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [3,4],
+        "sourceRelation": "関連資料"
       },
       {
         "id": "akiami",
@@ -188,7 +218,9 @@ export const diagramGroups = [
         "description": "上げ潮と下げ潮で幼生の水深が異なることから、移動の仕組みを考える。",
         "note": "鉛直分布は観測、岸向き移動・流出抑制は解釈。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [4,6],
+        "sourceRelation": "出典"
       }
     ]
   },
@@ -207,7 +239,9 @@ export const diagramGroups = [
     "description": "蚕種製造、低温貯蔵、養蚕、製糸、織物の連関。",
     "note": "概念図。",
     "width": 1120,
-    "height": 600
+    "height": 688,
+        "sourceRefs": [2,4,5,6],
+        "sourceRelation": "関連資料"
   },
   {
     "id": "takahachi-three-harvests",
@@ -218,7 +252,9 @@ export const diagramGroups = [
     "description": "低温で蚕種の孵化を遅らせ、春・夏・秋に飼育する。",
     "note": "概念図。実際の操業暦ではない。",
     "width": 1120,
-    "height": 600
+    "height": 688,
+        "sourceRefs": [2,7],
+        "sourceRelation": "関連資料"
   }
 ,
 {
@@ -230,7 +266,9 @@ export const diagramGroups = [
   "description": "冬の採氷、断熱貯蔵、夜間輸送、夏の販売を一つの仕組みとして見る。",
   "note": "概念図。地形・施設の配置は実測ではない。",
   "width": 1120,
-  "height": 600
+  "height": 688,
+        "sourceRefs": [1,2],
+        "sourceRelation": "関連資料"
 },
       {
         "id": "akitsu-saijo-rice-and-brewing",
@@ -241,7 +279,9 @@ export const diagramGroups = [
         "description": "西条盆地から安芸津へ米が運ばれ、安芸津から西条へ杜氏と醸造技術が伝わった。",
         "note": "時代の異なる移動を示す概念図。経路・量は復元していない。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2,4],
+        "sourceRelation": "出典"
       },
       {
         "id": "pine-forest",
@@ -252,7 +292,9 @@ export const diagramGroups = [
         "description": "薪・松葉の利用と森林管理が、次のマツ林を育てる。",
         "note": "森林管理・更新の概念図。個別林分の復元ではない。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2],
+        "sourceRelation": "出典"
       },
       {
         "id": "salt-fuel",
@@ -263,7 +305,9 @@ export const diagramGroups = [
         "description": "県史の比率を用いて、塩田と燃料供給林の面積を比較する。",
         "note": "特定塩田の測量図ではない。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1],
+        "sourceRelation": "出典"
       },
       {
         "id": "rice-polishing",
@@ -274,7 +318,9 @@ export const diagramGroups = [
         "description": "六甲山の河川と琵琶湖疏水、水車精米を支えた条件の違い。",
         "note": "水路・水車の位置は概念図。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2,3,4,5,6,7,8],
+        "sourceRelation": "出典"
       },
       {
         "id": "kojima-textile",
@@ -285,7 +331,9 @@ export const diagramGroups = [
         "description": "残留塩分に比較的強い綿花から、原料を替えて続く縫製産業へ。",
         "note": "地盤・施設は概略。単一企業の系譜ではない。",
         "width": 1120,
-        "height": 600
+        "height": 710,
+        "sourceRefs": [1,2,5,6,10,12,15],
+        "sourceRelation": "出典"
       },
       {
         "id": "shodoshima-oil",
@@ -296,7 +344,9 @@ export const diagramGroups = [
         "description": "手延べ工程に必要な油の供給と需要、製油業の展開。",
         "note": "生産量・取引比率は示していない。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2,5,6,8,9,10,11],
+        "sourceRelation": "出典"
       },
       {
         "id": "oyster-shell",
@@ -307,7 +357,9 @@ export const diagramGroups = [
         "description": "海中堆積、陸上加工、肥料・飼料・海底利用への道筋。",
         "note": "数量は2025年4月の国会答弁。現在の在庫ではない。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2,3,4],
+        "sourceRelation": "出典"
       }
     ]
   },
@@ -325,7 +377,9 @@ export const diagramGroups = [
         "description": "来訪経路が多い観光都市と、フェリーで入島する宮島を比較する。",
         "note": "課税・徴収の概念図。実際の航路・地形は再現していない。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2,3],
+        "sourceRelation": "出典"
       },
       {
         "id": "naoshima-water",
@@ -336,7 +390,9 @@ export const diagramGroups = [
         "description": "岡山県側から送られる水と、島内のダムを水源とする水。",
         "note": "送水管の実際の位置・長さは示していない。",
         "width": 980,
-        "height": 560
+        "height": 670,
+        "sourceRefs": [1,2,3],
+        "sourceRelation": "関連資料"
       },
       {
         "id": "hinase-wastewater",
@@ -347,7 +403,9 @@ export const diagramGroups = [
         "description": "集合処理と個別処理、集住する漁村と分散する別荘地。",
         "note": "住宅配置は概略。方式選定の経緯は未確認。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [1,2,4,5,6],
+        "sourceRelation": "出典"
       },
       {
         "id": "onomichi-temple",
@@ -358,7 +416,9 @@ export const diagramGroups = [
         "description": "常称寺の大門・国道・山陽本線・本堂の位置関係。",
         "note": "距離・高低差・家屋配置は実測ではない。",
         "width": 1120,
-        "height": 500
+        "height": 588,
+        "sourceRefs": [4,5],
+        "sourceRelation": "出典"
       },
       {
         "id": "mihara-castle",
@@ -369,7 +429,9 @@ export const diagramGroups = [
         "description": "北の山と南の海に挟まれた土地に、城郭と交通施設が重なる。",
         "note": "城郭域・海岸線・線路の位置は概略。",
         "width": 1120,
-        "height": 600
+        "height": 688,
+        "sourceRefs": [2,3,4,5,6,8,9],
+        "sourceRelation": "出典"
       }
     ]
   }
