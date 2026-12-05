@@ -18,7 +18,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 ## 讃岐富士には、なぜ谷が少ないのか
 
-讃岐富士を眺めていると、もう一つ不思議なことに気づく。
+讃岐富士を眺めていると、そのなめらかな山肌に目が留まる。
 
 山腹に深い谷がほとんど見当たらないのである。
 
