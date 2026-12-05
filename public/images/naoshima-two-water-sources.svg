@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="670" viewBox="0 0 980 670" role="img" aria-labelledby="title desc">
 <title id="title">直島を支える二つの水のルート</title>
 <desc id="desc">一つは岡山県の高梁川から倉敷市の浄水場、玉野市、海底送水管を経て直島に届く水。もう一つは直島ダムから直島浄水場を経て、主に工場で使われる島内の水。</desc>
 <defs>
@@ -59,4 +59,6 @@
 </g>
 <text x="47" y="529" fill="#586f6b" font-family="sans-serif" font-size="15">資料：直島町水道ビジョン（2019年）・玉野市「水道水ができるまで」</text>
 <text x="940" y="87" text-anchor="end" font-family="sans-serif" font-size="17" font-weight="700" fill="#48675d">SETOUCHI ATLAS</text>
+
+<g id="atlas-diagram-credit"><rect x="0" y="560" width="980" height="110" fill="#f7f6ef"/><path d="M28 568H952" stroke="#c7cfc4"/><text x="28" y="590" style="font-family:sans-serif;font-size:18px;font-weight:700;fill:#344f45">SETOUCHI ATLAS 独自の模式図</text><text x="28" y="612" style="font-family:sans-serif;font-size:16px;font-weight:400;fill:#52665a">関連資料：直島町「直島町水道ビジョン」（2019年）、玉野市「水道水ができるまで」、国交省「県境を越えた友</text><text x="28" y="634" style="font-family:sans-serif;font-size:16px;font-weight:400;fill:#52665a">情の水」（本文資料1〜3）</text><text x="28" y="656" style="font-family:sans-serif;font-size:16px;font-weight:400;fill:#52665a">注：実際の配管位置・長さを示すものではない。</text></g>
 </svg>

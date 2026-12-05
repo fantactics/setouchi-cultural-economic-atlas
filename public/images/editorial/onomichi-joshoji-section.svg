@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 588" role="img" aria-labelledby="title desc">
   <title id="title">常称寺・大門から本堂への位置関係を示す断面模式図</title>
   <desc id="desc">海側の民家の間に大門が残り、北へ進むと国道2号、JR山陽本線、石段を経て山側の高い敷地に本堂が建つ。実際の距離、高低差、建築寸法を示す図ではない。</desc>
   <defs>
@@ -66,4 +66,6 @@
   <rect x="43" y="443" width="1035" height="40" rx="8" fill="#fffdf7" opacity=".95"/>
   <text x="561" y="468" text-anchor="middle" fill="#687b6f" font-size="13" font-family="sans-serif">位置関係を理解するための模式図。距離・高低差・道幅・家屋配置は実測によらない。</text>
 <text x="1080" y="76" text-anchor="end" font-family="sans-serif" font-size="17" font-weight="700" fill="#48675d">SETOUCHI ATLAS</text>
+
+<g id="atlas-diagram-credit"><rect x="0" y="500" width="1120" height="88" fill="#f7f6ef"/><path d="M28 508H1092" stroke="#c7cfc4"/><text x="28" y="530" style="font-family:sans-serif;font-size:18px;font-weight:700;fill:#344f45">SETOUCHI ATLAS 独自の模式断面図</text><text x="28" y="552" style="font-family:sans-serif;font-size:16px;font-weight:400;fill:#52665a">出典：文化庁「常称寺の文化財解説」、尾道観光協会「常称寺（時宗）」（本文資料4・5）</text><text x="28" y="574" style="font-family:sans-serif;font-size:16px;font-weight:400;fill:#52665a">注：距離・高低差・道幅・家屋配置は実測ではない。</text></g>
 </svg>
