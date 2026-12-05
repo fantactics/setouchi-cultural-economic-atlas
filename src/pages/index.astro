@@ -12,6 +12,11 @@ import '../styles/reader-navigation.css';
 import '../styles/home-landscape-refresh.css';
 
 const allEssays=publishedEssays;
+// Editorially selected entrances, four natural conditions and four cultural practices.
+const homeQuickTags=[
+  ...['潮流','多島海','少雨','花崗岩'].map(label=>({label,href:'/setouchi-cultural-economic-atlas/book/nature/#nature-'+encodeURIComponent(label)})),
+  ...['食文化','塩づくり','船と航海','信仰・寺社'].map(label=>({label,href:'/setouchi-cultural-economic-atlas/book/culture/#culture-'+encodeURIComponent(label)}))
+];
 const photoById=Object.fromEntries([...photoEvidence,...Object.values(additionalPlacePhotos).flat()].map((p)=>[p.id,p]));
 const essayPhoto=(article)=>{
   const curated=essayIndexPhotoOverrides[article.slug];
@@ -247,7 +252,7 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
     </nav>
 
     <section class="visual-home-search" aria-label="エッセイをキーワードで探す">
-      <SiteSearch essaysOnly={true} />
+      <SiteSearch essaysOnly={true} quickTags={homeQuickTags} />
     </section>
     <details class="visual-home-photo-credits">
       <summary>トップページの写真出典</summary>

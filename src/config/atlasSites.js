@@ -10,11 +10,11 @@ export const atlasSites = {
     theme: 'sea',
     navigation: [
       { label: 'トップ', path: '' },
-      { label: '一覧', path: 'book/' },
       { label: '地名から', path: 'places/' },
       { label: '自然条件から', path: 'book/nature/' },
       { label: '文化・風習から', path: 'book/culture/' },
-      { label: '図解', path: 'diagrams/' }
+      { label: '図解', path: 'diagrams/' },
+      { label: '一覧', path: 'book/' }
     ],
     footer: [
       { label: 'このサイトについて', path: 'about/' },
