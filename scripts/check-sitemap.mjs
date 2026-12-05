@@ -44,7 +44,7 @@ for(const match of gallery.matchAll(/<img[^>]+src="([^"]+\.svg)"/g)){
   if(relative.startsWith('images/'))assert.ok(existsSync(path.join(dist,relative)),'Missing gallery image '+relative);
 }
 for(const match of gallery.matchAll(/href="\/setouchi-cultural-economic-atlas\/book\/([^/"]+)\/"/g))assert.ok(existsSync(path.join(dist,'book',match[1],'index.html')),'Missing gallery essay '+match[1]);
-for(const oldPath of ['methodology','editorial-methodology','research-workflow']){
+for(const oldPath of ['methodology','editorial-methodology','research-workflow','evolution']){
   assert.ok(!urls.some((url)=>url.includes('/'+oldPath+'/')), 'Internal or retired page must not be indexed: '+oldPath);
 }
 assert.ok(robots.includes(`Sitemap: ${base}sitemap.xml`), 'robots.txt and sitemap entry point differ');

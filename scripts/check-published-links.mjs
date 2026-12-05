@@ -34,6 +34,10 @@ for(const route of ['collections/port-towns','book/ports-that-needed-waiting']){
   const retired=assertPage(route);
   assert.ok(retired.includes('noindex,follow') && retired.includes('https://setouchi-atlas.pia2.org/book/'), 'Retired port page must forward to essay index: '+route);
 }
+const retiredEvolution=assertPage('evolution');
+assert.ok(retiredEvolution.includes('noindex,follow') && retiredEvolution.includes('https://setouchi-atlas.pia2.org/places/'), 'Retired evolution page must forward to place index');
+assert.ok(!retiredEvolution.includes('causal-select-a'), 'Retired evolution comparison still rendered');
+assertPage('places');
 const publicEssayIndex=assertPage('book');
 assert.ok(!/<a\b[^>]*\bhref="[^"]*\/collections\/port-towns\//.test(publicEssayIndex) && !publicEssayIndex.includes('特集 · PORT TOWNS'), 'Retired port feature still promoted');
 assert.ok(publicEssayIndex.includes('/collections/salt-afterlife/'), 'Salt feature must remain discoverable');
