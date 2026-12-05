@@ -36,7 +36,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fields-fuel-supp
   <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>『愛媛県史』の近世の松林面積の記述（資料<a href="#source-1">[1]</a>）と本文の燃料転換史を基にしたSETOUCHI ATLAS独自の模式図。面積は10haの塩田を仮定した換算であり、特定の塩田の実測や供給経路を示さない。</figcaption>
 </figure>
 
-## 塩をつくるにはよい気候だったが
+## 瀬戸内の製塩とアカマツ林
 
 雨が少なく、日照時間が長い瀬戸内の気候は、海水を蒸発させるには好都合だった。
 
@@ -54,7 +54,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fields-fuel-supp
 
 瀬戸内の製塩業は、海岸線から山間部へ、さらに海を越えて、燃料の供給圏を広げていった。
 
-## 山の中に残る灯台
+## 千種川の高瀬舟が運んだ赤穂の製塩燃料
 
 兵庫県赤穂市の北部、有年（うね）。海から離れた山の中腹に、灯台が残っている。
 
@@ -66,7 +66,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fields-fuel-supp
 
 一つの川が、製塩のための土地と燃料の両方を供給していたのである。
 
-## 白壁の町を支えた八つの村
+## 竹原の製塩業を支えた八つの村
 
 広島県竹原には、製塩業によって富を蓄えた商家の町並みが残っている。
 
@@ -82,7 +82,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fields-fuel-supp
 
 塩浜には村が必要であり、村には塩浜が必要だった。
 
-## 石炭を焚くことに反対した人々
+## 薪から石炭への燃料転換に反対した人々
 
 19世紀初頭、竹原の塩田に新しい燃料が登場する。石炭である。
 
@@ -98,7 +98,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fields-fuel-supp
 
 塩田の経営者にとって合理的な技術革新は、山間部の村にとっては生活の基盤を失う出来事だった。
 
-## 燃料を生産する土地が移った
+## 宇部・北九州から石炭を運んだ五平太船
 
 石炭を使うようになったからといって、塩田が他の土地に依存しなくなったわけではない。
 

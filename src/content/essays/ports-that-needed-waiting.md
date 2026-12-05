@@ -26,7 +26,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/ports-that-needed-waiti
 
 ここに残ったのは、船を待たせた海と、海に合わせて働いた人々の足場だ。
 
-## 御手洗では、待つ時間が町をつくった
+## 御手洗の潮待ち・風待ちと港町の形成
 
 <figure class="atlas-inline-photo">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Osaki-shimojima%20Mitarai%20Panoramic%20View%202013-08.JPG?width=1200" alt="大崎下島の御手洗地区を見渡すパノラマ" loading="lazy" decoding="async" />
@@ -38,7 +38,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/ports-that-needed-waiti
 
 船乗りが港で食事をし、泊まり、芝居を見る。船を待たせる風と潮が変わらなくても、立ち寄る客の数が減れば、こうした町の仕事は成り立たなくなる。
 
-## 船が速くなると、港町の仕事が変わった
+## 汽船の普及と潮待ち港の変化
 
 やがて蒸気船が普及し、船は風だけに頼らず進めるようになった。近代的な航路や港湾施設が整備され、鉄道も物流を担うようになる。
 
@@ -48,7 +48,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/ports-that-needed-waiti
 
 船を待つ人々の娯楽の場所が、島で育った果実を扱う場所になる。建物は残り、そこで営まれる仕事が変わった。
 
-## 多度津は、船から鉄道へ人を送り出した
+## 多度津の港と鉄道の開通
 
 多度津は少し事情が違う。もともと潮待ちだけでなく、金刀比羅宮へ向かう参詣客を迎えた港だった。
 

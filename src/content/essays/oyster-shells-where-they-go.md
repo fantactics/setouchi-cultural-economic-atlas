@@ -11,7 +11,7 @@ researchLinks: [{"label":"広島の壁材｜牡蠣殻と折り鶴が出会う場
 sources: [{"id":1,"title":"かき殻の利活用について（2026年2月27日）","publisher":"広島県","url":"https://www.pref.hiroshima.lg.jp/soshiki/88/kakigara.html"},{"id":2,"title":"参議院農林水産委員会（2025年4月24日、かき殻の利用量）","publisher":"国立国会図書館・国会会議録","url":"https://kokkai.ndl.go.jp/simple/txt/121715007X00720250424/89"},{"id":3,"title":"カキ殻を利用した総合的な底質改良技術ガイドラインの改訂（2022年）","publisher":"岡山県","url":"https://www.pref.okayama.jp/page/820701.html"},{"id":4,"title":"令和7年度かき殻有効活用対策推進事業費補助金","publisher":"広島県","url":"https://www.pref.hiroshima.lg.jp/soshiki/88/kakigara-yukokatuyo.html"},{"id":5,"title":"広島湾のかき養殖の自然条件","publisher":"広島市農林水産振興センター","url":"https://www.haff.city.hiroshima.jp/info/suisansc/oyster/production/"},{"id":6,"title":"L’Agglo donne une deuxième vie aux coquillages（2026年11月9日）","publisher":"CapAtlantique La Baule–Guérande Agglo","url":"https://www.cap-atlantique.fr/actualites/lagglo-donne-une-deuxieme-vie-aux-coquillages-entre-novembre-2026-et-le-printemps-2027/"},{"id":7,"title":"En Vendée, un parking perméable à base de coquilles d'huîtres（2026年11月4日）","publisher":"Département de la Vendée","url":"https://www.vendee.fr/actualite/un-parking-permeable-a-base-de-coquilles-dhuitres?no_cache=1"},{"id":8,"title":"Chesapeake Oyster Week and Shell Recycling Alliance（2026年）","publisher":"Maryland Department of Agriculture","url":"https://mda.maryland.gov/news/press-releases/time-chow-down-and-celebrate-chesapeake-oyster-week-march-20-31"},{"id":9,"title":"Oyster Shell Recycling Program","publisher":"Coalition to Restore Coastal Louisiana","url":"https://www.crcl.org/osrp-restaurants/"},{"id":10,"title":"Les huîtres : comment les choisir et les conserver ?（2025年12月17日）","publisher":"フランス経済省 DGCCRF","url":"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-huitres-comment-les-choisir-et-les-conserver"},{"id":11,"title":"令和8年度かき殻有効活用対策推進事業費補助金","publisher":"広島県（2026年7月28日）","url":"https://www.pref.hiroshima.lg.jp/soshiki/88/r8kakigara-yukokatuyo.html"}]
 migration: {"status":"generated-copy","publicUrl":"/book/oyster-shells-where-they-go/"}
 ---
-## 食べる前に、殻の山ができる
+## 広島の牡蠣養殖から出る大量の殻
 
 広島湾の冬。筏から揚がった牡蠣が作業場に運ばれ、手際よくむき身にされる。食卓へ向かうのは柔らかな身の方。厚い殻はそこで外され、産地に積み上がっていく。食べ終えた人が殻を捨てたのではない。**食べる前に、殻だけが大量に集まる**のだ。 [1](#source-1)
 
@@ -19,13 +19,13 @@ migration: {"status":"generated-copy","publicUrl":"/book/oyster-shells-where-the
 
 広島の実際の集積現場は、[マツダの取材記事に掲載された写真](https://www.mazda.com/en/mazda-mirai-base/articles/20241031-oyster-shells/)でも見ることができる。海辺を埋める白い殻の広がりは、牡蠣の出荷量だけでは見えてこない、産地のもう一つの風景だ。
 
-## 一度海から揚げた殻を、また海に沈める
+## 牡蠣殻の海中保管と付着物の除去
 
 驚くのは、むいた殻の行き先だ。牡蠣殻には貝柱や付着生物などの有機物が残っており、すぐに砕いて資材にできるわけではない。広島では、殻を海中の堆積場へ運び、**三か月以上保管して付着物を落とす**。それから再び陸に揚げ、砕き、乾燥させて出荷する。 [1](#source-1)
 
 殻をむくために陸へ運んだのに、処理のために再び海へ戻す。三か月以上の堆積を経てから、ようやく粉砕の工程に移る。ただし、これは管理された堆積工程であり、殻を自由に海へ投棄してよいということではない。 [1](#source-1)
 
-## 石灰の材料なのに、なぜ余るのだろう
+## 石灰原料になる牡蠣殻が余る理由
 
 殻の主成分は炭酸カルシウム。砕けば畑の土を整える石灰質資材になり、鶏が卵の殻をつくるためのカルシウム源にもなる。広島の牡蠣殻は、海を離れて農地や鶏舎へ運ばれてきた。 [1](#source-1)
 
@@ -40,7 +40,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/oyster-shells-where-the
   <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。牡蠣殻の処理工程と利用先、2025年4月の国会答弁に基づく利用・一時保管の概数を整理した。用途別の配分量や現在の在庫量は示していない。海中での管理された保管と、海底資材としての利用は異なる。資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-3">[3]</a> <a href="#source-4">[4]</a>。</figcaption>
 </figure>
 
-## 殻を、もう一度海底の仕事に使う
+## 牡蠣殻を活用した海底環境の改善
 
 新しい出口を探すと、再び海へ戻る道が見えてくる。岡山県では、牡蠣殻を海底に敷き、底質を整え、底生生物のすみかを増やす技術の検証を進めてきた。広島県でも海底の環境改善や漁場造成への利用を検討し、施工の条件や効果の確かめ方をガイドラインにまとめている。 [1](#source-1) [3](#source-3)
 
@@ -48,7 +48,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/oyster-shells-where-the
 
 広島県は2026年度、大量に利用できる新用途の開発や、既存製品の利用拡大を補助する制度も設けた。殻を砕く方法が確立していても、それを毎年大量に引き取る用途がなければ、集積場には殻が残る。 [11](#source-11)
 
-## 殻が集まる場所は、国によって違う
+## 牡蠣殻の回収と再利用、日本とフランスの違い
 
 ここでフランスの牡蠣を見てみたい。殻付きで買い、食べる直前に開ける食文化では、殻は漁港に一度に集まらず、家庭やレストランに散らばる。大西洋岸のラ・ボール周辺では、自治体連合が公共回収施設に貝殻用の容器を置き、回収した殻を堆肥などの材料へ回している。牡蠣だけでなく他の貝も含めて集める仕組みだ。 [6](#source-6) [10](#source-10)
 

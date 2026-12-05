@@ -16,7 +16,7 @@ researchLinks: [{"label":"灘と伏見の水車精米","href":"/setouchi-cultura
 migration: {"status":"native-editorial","publicUrl":"/book/rokko-natural-ice/"}
 ---
 
-## 氷をつくるために掘られた池
+## 六甲山の天然氷をつくった製氷池
 
 六甲山上には、大小30余りの池がある。
 
@@ -32,7 +32,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/rokko-natural-ice/"}
 
 冷凍冷蔵庫のない時代に、人々はどのようにしてそれを可能にしたのだろうか。
 
-## 氷は、どれくらいの大きさに切ればよいのか
+## 天然氷の切り出しと保存に適した大きさ
 
 水を凍らせるだけなら、寒い場所に池をつくればよい。しかし、商品として氷をつくるには、さらにいくつもの知恵が必要になる。
 
@@ -46,7 +46,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/rokko-natural-ice/"}
 
 扱いやすさと保存性。その両方を考慮して、氷の切り出し方が工夫されていたのだろう。
 
-## 冬の寒さを、夏まで取っておく
+## 氷室で冬の寒さを夏まで保存する
 
 氷をつくる時期は冬だが、最も氷が欲しくなるのは夏である。
 
@@ -82,7 +82,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/rokko-natural-ice/"}
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/rokko-ice-system.svg" alt="六甲山で冬に採氷し、氷室に貯蔵して夜間に神戸へ運び夏に売る仕組み" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>六甲山の天然製氷システム。標高・季節・昼夜の気温差と断熱を利用する。地形・施設配置は概念図。</figcaption></figure>
 
-## もう一度、自然から冷たさを取り出す
+## 六甲枝垂れで再び利用される天然氷
 
 機械製氷が普及すると、六甲山の天然製氷業は衰退した。
 

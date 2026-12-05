@@ -15,7 +15,7 @@ sources: [{"id":1,"title":"植生遷移――アカマツ型二次林","publishe
 migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forests/"}
 ---
 
-## 島の山に生えるアカマツ
+## 瀬戸内の島に生えるアカマツ
 
 瀬戸内の島々には、岩肌の間から枝を伸ばすマツがよく似合う。赤褐色の幹を持つアカマツは、乾燥したやせ地にも育つ樹木である。
 
@@ -27,7 +27,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
 
 その理由の一つを、かつて海辺に広がっていた塩田に求めることができる。
 
-## 幹だけでなく、枝にも葉にも値段がついた
+## 製塩燃料となったマツの幹・枝・葉
 
 瀬戸内の入浜式塩田では、潮の満ち引きと太陽の熱を利用して海水の塩分を濃縮した。しかし、それだけでは塩はできない。最後には濃い塩水を釜で煮詰める必要があった。
 
@@ -62,7 +62,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
   <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>資料<a href="#source-1">[1]</a>・<a href="#source-2">[2]</a>に基づくSETOUCHI ATLAS独自の模式図。母樹の保存、山掃除、天然下種更新、枝葉の燃料利用の関係を整理した。各塩木山の実際の作業順序や樹種構成を復元したものではない。</figcaption>
 </figure>
 
-## 塩をつくるために守られた山
+## 弓削島の製塩と塩木山の管理
 
 愛媛県の弓削島は、中世に京都・東寺の荘園として塩を生産していた島である。
 
@@ -76,7 +76,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
 
 木を燃やす産業だからこそ、木を育てなければならなかったのである。
 
-## 塩の町に残ったマツの梁
+## 松永の製塩の町に残ったマツの梁
 
 広島県福山市の松永も、かつて大きな塩田が広がっていた町である。
 
@@ -90,7 +90,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
 
 塩田の燃料を供給してきた山が、次の時代には家を建てるための木材を供給したのかもしれない。
 
-## マツを使わなくなった山
+## 燃料転換とマツを使わなくなった山
 
 森林から枝葉や落葉を繰り返し持ち出すことは、土壌の養分を減らすことでもある。利用が森林の再生能力を超えれば、木は少なくなり、表土も流出していく。
 
