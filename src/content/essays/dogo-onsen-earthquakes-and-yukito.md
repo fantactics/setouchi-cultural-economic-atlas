@@ -16,7 +16,7 @@ researchLinks: []
 migration: {"status":"native-editorial","publicUrl":"/book/dogo-onsen-earthquakes-and-yukito/"}
 ---
 
-## 神社に運ばれる朝一番の湯
+## 道後温泉の湯祈祷と朝一番の湯
 
 毎年三月十九日、道後温泉本館の北側にある「玉の石」の前に、羽織袴姿の旅館やホテルの関係者が集まる。それぞれの施設に届けられた朝一番の温泉を青竹の容器に汲み、神前に供える。
 
@@ -26,7 +26,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/dogo-onsen-earthquake
 
 その由来をたどると、道後から温泉が消えてしまった歴史に行き着く。
 
-## 火山がないのに、なぜ湯が湧くのか
+## 火山がない道後温泉に、なぜ湯が湧くのか
 
 道後温泉の近くには活動中の火山がない。非火山性温泉である。
 
@@ -56,7 +56,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/dogo-onsen-earthquake
   <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>SETOUCHI ATLAS独自の模式図。昭和南海地震に伴う源泉水位の低下と回復の観測、岩盤の体積ひずみによる水圧変化の説明モデルを整理した。実際の地質断面や当時の源泉設備を復元したものではない。資料：<a href="#source-3">[3]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a>。</figcaption>
 </figure>
 
-## 湯を求めて、冬の海に入った人々
+## 南海地震で湯が止まった道後温泉
 
 湯神社の伝承によれば、宝永地震で温泉が止まったとき、人々は神社に湯の復活を祈った。翌年に温泉が湧き始めると、その日を記念して湯祈祷が行われるようになった。 [1](#source-1)
 

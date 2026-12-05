@@ -16,7 +16,7 @@ researchLinks: [{"label":"道後温泉｜地震で湯が止まった町は、湯
 migration: {"status":"native-editorial","publicUrl":"/book/busshozan-onsen-buried-volcano/"}
 ---
 
-## 温泉らしくない温泉
+## 温泉らしくない仏生山温泉の建築
 
 高松市の郊外、仏生山。高松松平家の菩提寺である法然寺へと続く街道には、古い町家が残っている。
 
@@ -30,7 +30,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/busshozan-onsen-burie
 
 道後温泉のように、古くから湯が湧いていた土地ではない。温泉が生まれたきっかけは、1990年代の地質調査にあった。
 
-## 平野の地下に、巨大なクレーターがあった
+## 高松クレーターと1400万年前の火山活動
 
 1990年代初頭、重力探査によって高松平野の地下に巨大な陥没構造が発見された。
 
@@ -42,7 +42,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/busshozan-onsen-burie
 
 讃岐平野に点在するおむすび形の山々の多くにも、この頃の火山活動の痕跡が残っている。
 
-## 十七億トンの水は、汲み上げられなかった
+## 高松クレーターの地下水と香川の渇水
 
 高松クレーターが注目を集めた背景には、香川特有の事情があった。
 
@@ -79,7 +79,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/busshozan-onsen-burie
 
 2005年に開業した仏生山温泉は、2007年にはグッドデザイン賞を受賞している。 [4](#source-4) [6](#source-6) [8](#source-8)
 
-## 町全体を、一軒の旅館にする
+## 仏生山まちぐるみ旅館 ― 町全体を、一軒の旅館に
 
 岡昇平は2012年、新たな取り組みを始めた。
 

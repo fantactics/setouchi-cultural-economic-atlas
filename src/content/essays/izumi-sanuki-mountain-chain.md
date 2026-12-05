@@ -25,7 +25,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/izumi-sanuki-mountain
 
 二つの川のさらに南には、四国山地と紀伊山地が広がる。これほど山と川の配置が似ているのなら、海で途切れて見える讃岐山脈と和泉山脈の間にも、何かが続いているのではないだろうか。
 
-## 淡路島の南に、もう一つの山地がある
+## 和泉山脈・諭鶴羽山地・讃岐山脈をつなぐ和泉層群
 
 淡路島の南部を訪れると、標高608mの諭鶴羽山を中心とする山地がある。国土地理院はこの諭鶴羽山地を、和泉山脈から讃岐山脈へ連なる中央構造線北側の山地の一部と位置づけている。 [4](#source-4)
 
@@ -35,7 +35,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/izumi-sanuki-mountain
 
 <figure class="atlas-explanatory-diagram"><a href="/setouchi-cultural-economic-atlas/diagrams/?diagram=izumi-mountain-chain#izumi-mountain-chain" aria-label="図を拡大してPNG保存・共有する"><img src="/setouchi-cultural-economic-atlas/images/editorial/izumi-mountain-chain.svg" alt="海を越えて続く和泉層群" width="1120" height="660" loading="lazy" decoding="async" /></a><figcaption>讃岐山脈、諭鶴羽山地、友ヶ島、和泉山脈の地質的なつながり。 海底の連続した尾根を示す実測図ではない。 <a href="/setouchi-cultural-economic-atlas/diagrams/?diagram=izumi-mountain-chain#izumi-mountain-chain">図を拡大・PNG保存・共有 ↗</a></figcaption></figure>
 
-## 海の下に、山脈はあるのか
+## 鳴門海峡の海底地形と岩盤
 
 ただし、同じ地層が連続することと、同じ高さの山の尾根が海底まで連続することは違う。山地を形づくる岩盤は、断層運動や侵食を受け、海峡には深い凹地もできている。鳴門海峡には、堅い砂岩層が両岸の岬から伸び、海峡を横断する約1,400mの岩盤が暗礁を形成している。 [6](#source-6) [7](#source-7)
 
@@ -51,7 +51,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/izumi-sanuki-mountain
 
 海峡をつくる岩石の性質、潮の満ち引き、人の営み。陸地の地質を調べることは、海の文化を理解することにもつながっていく。
 
-## 海を渡った山の石
+## 和泉砂岩と和歌山城の石垣・撫養石
 
 和泉層群は、海峡の姿をつくるだけではなかった。和歌山城の石垣を歩くと、緑色の結晶片岩とは異なる砂岩の石積みが見られる。浅野氏の時代に増設・改修された石垣には、友ヶ島などから切り出された和泉砂岩が使われた。 [5](#source-5) [9](#source-9)
 
