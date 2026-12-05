@@ -8,9 +8,11 @@
   </div>
   <p class="essay-lightbox-caption" data-image-caption></p>
   <div class="essay-lightbox-actions">
+    <button type="button" data-image-save-png>PNG画像を保存 ↓</button>
     <button type="button" data-image-zoom aria-pressed="false">さらに拡大</button>
     <a data-image-original target="_blank" rel="noopener noreferrer">画像を別タブで開く ↗</a>
   </div>
+  <p class="essay-lightbox-status" data-image-save-status role="status" aria-live="polite"></p>
 </dialog>
 <script is:inline>
   (() => {
@@ -23,7 +25,10 @@
     const close=dialog.querySelector('[data-image-close]');
     const zoom=dialog.querySelector('[data-image-zoom]');
     const original=dialog.querySelector('[data-image-original]');
+    const save=dialog.querySelector('[data-image-save-png]');
+    const status=dialog.querySelector('[data-image-save-status]');
     let previous=null;
+    let generation=0;
     const resetZoom=()=>{
       view.classList.remove('is-zoomed');
       preview.style.width='';
@@ -36,6 +41,8 @@
       const url=img.currentSrc || img.src;
       if(!url || dialog.open)return;
       previous=img;
+      generation++;
+      status.textContent='';
       resetZoom();
       preview.alt=img.alt || '記事の画像';
       preview.src=url;
@@ -66,9 +73,57 @@
       zoom.textContent='画面に合わせる';
       zoom.setAttribute('aria-pressed','true');
     });
+    save.addEventListener('click',async()=>{
+      if(save.disabled || !original.href)return;
+      const url=original.href;
+      const requestGeneration=generation;
+      const isCurrent=()=>dialog.open && generation===requestGeneration;
+      save.disabled=true;
+      status.textContent='PNG画像を作成しています…';
+      try{
+        // Load the full image, not the cropped or magnified preview.
+        // Same-origin SVGs include the entire original credit footer.
+        const source=new Image();
+        if(new URL(url).origin!==location.origin)source.crossOrigin='anonymous';
+        await new Promise((resolve,reject)=>{
+          source.onload=resolve;
+          source.onerror=()=>reject(new Error('Image unavailable or CORS restricted'));
+          source.src=url;
+        });
+        if(!source.naturalWidth || !source.naturalHeight)throw new Error('Invalid image size');
+        const vector=/\.svg$/i.test(new URL(url).pathname);
+        const longest=Math.max(source.naturalWidth,source.naturalHeight);
+        const scale=vector?2400/longest:Math.min(1,2400/longest);
+        const canvas=document.createElement('canvas');
+        canvas.width=Math.max(1,Math.round(source.naturalWidth*scale));
+        canvas.height=Math.max(1,Math.round(source.naturalHeight*scale));
+        const ctx=canvas.getContext('2d');
+        if(!ctx)throw new Error('Canvas unavailable');
+        ctx.fillStyle='#fff';
+        ctx.fillRect(0,0,canvas.width,canvas.height);
+        ctx.drawImage(source,0,0,canvas.width,canvas.height);
+        const blob=await new Promise((resolve,reject)=>canvas.toBlob(value=>value?resolve(value):reject(new Error('PNG encoding failed')),'image/png'));
+        if(!isCurrent())return;
+        const objectUrl=URL.createObjectURL(blob);
+        const filename=new URL(url).pathname.split('/').pop()?.replace(/\.[^.]+$/,'') || 'image';
+        const download=document.createElement('a');
+        download.href=objectUrl;
+        download.download='setouchi-atlas-'+filename+'.png';
+        dialog.appendChild(download);
+        download.click();
+        download.remove();
+        window.setTimeout(()=>URL.revokeObjectURL(objectUrl),60000);
+        status.textContent='PNG画像の保存を開始しました。';
+      }catch(error){
+        if(isCurrent())status.textContent='PNG変換ができませんでした。外部画像の場合は配信元の制限があります。「画像を別タブで開く」から元画像をご利用ください。';
+      }finally{
+        save.disabled=false;
+      }
+    });
     close.addEventListener('click',()=>dialog.close());
     dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
     dialog.addEventListener('close',()=>{
+      generation++;
       resetZoom();
       preview.removeAttribute('src');
       previous?.focus({preventScroll:true});
@@ -91,4 +146,8 @@
   .essay-image-lightbox button,.essay-image-lightbox a{display:inline-flex;align-items:center;justify-content:center;font:700 .85rem/1.4 system-ui,sans-serif;min-height:38px;box-sizing:border-box;padding:8px 12px;border:1px solid #d2ded2;border-radius:6px;background:#edf3ed;color:#286a5c;text-decoration:none;cursor:pointer}
   .essay-image-lightbox button:focus-visible,.essay-image-lightbox a:focus-visible{outline:2px solid #6aa48c;outline-offset:2px}
   .essay-lightbox-bar button{flex-shrink:0}
+  .essay-image-lightbox [data-image-save-png]{background:#286a5c;border-color:#286a5c;color:#fff}
+  .essay-image-lightbox [data-image-save-png]:disabled{opacity:.6;cursor:wait}
+  .essay-lightbox-status{font-size:.8rem;line-height:1.6;color:#527467;margin:8px 0 0}
+  .essay-lightbox-status:empty{display:none}
 </style>

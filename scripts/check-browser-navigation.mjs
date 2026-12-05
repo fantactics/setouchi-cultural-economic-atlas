@@ -88,6 +88,12 @@ try {
       const image=await page.$(selector);
       if(!image){errors.push({pathname,width,selector,reason:'image missing'});continue;}
       await image.evaluate(el=>el.scrollIntoView({block:'center'}));
+      await page.waitForFunction(sel=>{
+        const el=document.querySelector(sel);
+        if(!el)return false;
+        const r=el.getBoundingClientRect();
+        return r.width>0 && r.height>0 && el.complete && el.naturalWidth>0;
+      },{timeout:20000},selector);
       await image.click();
       const opened=await page.waitForFunction(()=>document.querySelector('#essay-image-lightbox')?.open===true,{timeout:5000}).then(()=>true).catch(()=>false);
       if(!opened){errors.push({pathname,width,selector,reason:'image did not open'});continue;}
@@ -99,6 +105,33 @@ try {
       if(!valid)errors.push({pathname,width,selector,reason:'lightbox source missing'});
       await page.click('[data-image-zoom]');
       if(!await page.$eval('[data-image-view]',el=>el.classList.contains('is-zoomed')))errors.push({pathname,width,selector,reason:'extra zoom failed'});
+      if(selector.includes('atlas-explanatory-diagram')){
+        // Capture the actual PNG blob handed to the browser download action.
+        // Validate its signature, size, aspect ratio and requested filename.
+        await page.evaluate(()=>{
+          window.__atlasPngResult=null;
+          const create=URL.createObjectURL.bind(URL);
+          const blobs=new Map();
+          URL.createObjectURL=blob=>{const url=create(blob);blobs.set(url,blob);return url;};
+          const click=HTMLAnchorElement.prototype.click;
+          HTMLAnchorElement.prototype.click=function(){
+            if(!this.download?.endsWith('.png')||!blobs.has(this.href))return click.call(this);
+            const filename=this.download;
+            const blob=blobs.get(this.href);
+            blob.arrayBuffer().then(buffer=>{
+              const bytes=new Uint8Array(buffer);
+              const data=new DataView(buffer);
+              window.__atlasPngResult={filename,type:blob.type,signature:[...bytes.slice(0,8)].join(','),width:data.getUint32(16),height:data.getUint32(20),size:blob.size};
+            });
+          };
+        });
+        await page.click('[data-image-save-png]');
+        const saved=await page.waitForFunction(()=>window.__atlasPngResult!==null,{timeout:20000}).then(()=>true).catch(()=>false);
+        const png=await page.evaluate(()=>window.__atlasPngResult);
+        const pngOk=saved && png?.type==='image/png' && png.signature==='137,80,78,71,13,10,26,10' && png.filename==='setouchi-atlas-rokko-ice-system.png' && png.width===2400 && Math.abs(png.height/png.width-688/1120)<.015 && png.size>1000;
+        if(!pngOk)errors.push({pathname,width,selector,reason:'PNG save failed or diagram aspect ratio changed',png});
+        console.log('ESSAY DIAGRAM PNG',width,pngOk?'PASS':'FAIL',JSON.stringify(png));
+      }
       await page.click('[data-image-close]');
       if(await page.$eval('#essay-image-lightbox',el=>el.open))errors.push({pathname,width,selector,reason:'lightbox did not close'});
       console.log('ESSAY IMAGE ZOOM',width,selector,valid?'PASS':'FAIL');
