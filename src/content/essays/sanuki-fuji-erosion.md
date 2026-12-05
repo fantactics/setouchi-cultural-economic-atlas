@@ -16,7 +16,7 @@ researchLinks: [{"label":"連作 第1篇｜讃岐平野には、海に浮かば�
 migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"}
 ---
 
-## 谷の少ない山
+## 讃岐富士には、なぜ谷が少ないのか
 
 讃岐富士を眺めていると、もう一つ不思議なことに気づく。
 
@@ -32,7 +32,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 なぜだろう。
 
-## 寺院の屋根のような曲線
+## 寺院の屋根のような曲線「寺勾配」
 
 讃岐富士の輪郭をよく見ると、山頂付近は傾斜が急で、麓に近づくにつれて緩やかな勾配になっている。
 
@@ -64,7 +64,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-valley-infill.svg" alt="谷の下刻と岩塊・土砂による埋積の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の地形形成モデルを参考にした谷の横断模式図。実測断面ではない。</figcaption></figure>
 
-## 山の内部にある硬い芯
+## 屋島のメサと讃岐富士の火道
 
 高松の屋島も、山腹に深い谷が少なく、美しい寺勾配を持つ山である。
 
@@ -88,7 +88,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-volcanic-remnants.svg" alt="メサ・ビュート・火山岩頸の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の分類と解釈による模式図。実際の地質断面ではない。</figcaption></figure>
 
-## 女木島に見る、二つの山容
+## 女木島に見る、安山岩の分布と山容の違い
 
 高松沖の女木島では、島の南部と北部で谷の発達の仕方が異なる。
 
@@ -106,7 +106,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 讃岐富士のなめらかな斜面は、単に雨が少ないから維持されてきたわけではなさそうだ。
 
-## 谷のない山に、人間が道をつくった
+## 飯野山の登山道の侵食と一日一石運動
 
 ところで、飯野山には、谷が少ないことによって生じる問題がある。
 

@@ -16,7 +16,7 @@ researchLinks: [{"label":"灘と伏見の水車精米","href":"/setouchi-cultura
 migration: {"status":"native-editorial","publicUrl":"/book/akitsu-saijo-soft-water-sake/"}
 ---
 
-## 酒都の風景
+## 酒都・西条の風景
 
 広島県西条の酒蔵通りを歩くと、白壁の蔵や赤煉瓦の煙突の傍らに、仕込み水を汲むことのできる井戸がある。
 
@@ -26,7 +26,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/akitsu-saijo-soft-wat
 
 安芸津である。西条も安芸津も、現在は東広島市に属している。二つの町は直線距離で約14キロ離れている。 [1](#source-1)
 
-## 米が集まる港町
+## 年貢米が集まる安芸津の港
 
 安芸津の中心部である三津には、江戸時代、広島藩の御蔵所が置かれていた。 [1](#source-1)
 
@@ -45,7 +45,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/akitsu-saijo-soft-wat
 
 ところが、酒造りに欠かせないもう一つの原料、水に難しさがあった。
 
-## 灘のようには造れない
+## 灘の宮水と広島の軟水
 
 当時、酒造りの先進地として知られていたのは灘だった。
 
@@ -57,7 +57,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/akitsu-saijo-soft-wat
 
 米と物流に恵まれていた安芸津だが、水質の面では不利な条件を抱えていたのである。
 
-## 水に合わせて、技術を変える
+## 三浦仙三郎が確立した軟水醸造法
 
 1876年に安芸津で酒造業を始めた三浦仙三郎も、酒の腐敗に悩まされた一人だった。 [2](#source-2) [11](#source-11)
 
@@ -71,7 +71,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/akitsu-saijo-soft-wat
 
 1898年、仙三郎は20年以上にわたる研究の成果を『改醸法実践録』として刊行した。自らが苦心して編み出した技術を、他の酒造家にも惜しみなく伝えたのである。 [2](#source-2) [3](#source-3)
 
-## 山を越える杜氏たち
+## 安芸津から西条へ、杜氏が伝えた醸造技術
 
 安芸津で培われた技術は、杜氏たちとともに内陸の西条へ伝わった。 [1](#source-1) [4](#source-4)
 
@@ -96,7 +96,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/akitsu-saijo-soft-wat
 
 安芸津で生まれた技術は、別の土地の水と気候に出会うことで、さらに発展していった。
 
-## 船から鉄道へ
+## 山陽鉄道の開通と西条の精米技術
 
 1894年、山陽鉄道が開通し、西条駅が誕生した。 [1](#source-1)
 

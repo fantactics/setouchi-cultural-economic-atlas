@@ -16,7 +16,7 @@ researchLinks: [{"label":"連作 第2篇｜崩れることで、美しい形を�
 migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/"}
 ---
 
-## 不思議なおむすび山
+## 讃岐富士と大槌島、不思議なおむすび山
 
 讃岐平野を走っていると、実にきれいなおむすび形の山が目に入る。
 
@@ -34,7 +34,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/
 
 そもそも、これらの山はどのようにして生まれたのだろう。
 
-## 大地が押されて生まれる山
+## プレート運動と讃岐山脈の隆起
 
 少し視野を広げて、瀬戸内地方全体の地形を眺めてみたい。
 
@@ -84,7 +84,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/
 
 讃岐平野に点在する孤立峰の多くは、太古の火山活動と、その後1300万年以上にわたって続いた侵食の産物なのである。 [2](#source-2)
 
-## 山を削った土砂が、平野をつくる
+## 河川の侵食と讃岐平野の形成
 
 約240万年前には、讃岐山脈の隆起が始まっていたと考えられている。
 
@@ -120,7 +120,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/setouchi-seto-nada.svg" alt="播磨灘、備讃瀬戸、燧灘、芸予諸島、広島湾・伊予灘" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>相対的な隆起域と沈降域の配列。実際の水深や隆起量ではない。</figcaption></figure>
 
-## かつて瀬戸内海は陸地だった
+## 氷期には瀬戸内海は陸地だった
 
 では、海に浮かぶ大槌島はどうだろう。
 

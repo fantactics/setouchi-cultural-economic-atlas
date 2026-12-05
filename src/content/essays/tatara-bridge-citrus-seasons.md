@@ -28,7 +28,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/tatara-bridge-citrus-
   <figcaption>生口島の山裾に広がる柑橘畑。樹木と斜面の関係が、島の農業景観を形づくる。果実の品種は未確認。撮影：ATLAS編集者。</figcaption>
 </figure>
 
-## レモンの木が伐られた時代
+## レモン輸入自由化と瀬戸田の栽培危機
 
 瀬戸田はレモンの栽培に適している。
 
@@ -40,7 +40,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/tatara-bridge-citrus-
 
 栽培に適した土地なのに、レモン畑は減っていった。
 
-## 島の外から、レモンを求める声が届いた
+## 国産レモンを求めた消費者と生協の産直
 
 転機は1970年代に訪れた。
 
@@ -66,7 +66,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/tatara-bridge-citrus-
 
 消費者は、収穫されたレモンを買うだけではなかった。数年先に実をつける木を植えるところから、産地に関わっていた。
 
-## レモンを、島の名前と結びつける
+## 瀬戸田レモンの地域ブランディング
 
 レモンの産地として復活した瀬戸田は、今度はレモンで島そのものを売り出そうとした。
 
@@ -78,7 +78,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/tatara-bridge-citrus-
 
 島の外の企業も加わった。JR西日本とJA三原は、2016年に瀬戸田レモンを使ったチューハイを共同開発し、2020年には地域振興協定を締結した。農産物の販路を広げるだけでなく、瀬戸田の魅力を発信することも協定の目的だった。 [15](#source-15)
 
-## レモン色になった商店街
+## レモン色になったしおまち商店街
 
 2021年3月、瀬戸田のしおまち商店街では、郵便ポストを黄色く塗るワークショップが開かれた。
 

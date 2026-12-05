@@ -15,7 +15,7 @@ researchLinks: [{"label":"連作｜海を制する者は、海の神を祀った
 migration: {"status":"native-editorial","publicUrl":"/book/omishima-mountains-and-sea-faith/"}
 ---
 
-## 島に祀られた山の神
+## 大山祇神社に祀られた山の神
 
 瀬戸内海のほぼ中央に浮かぶ大三島。その西側の宮浦に、大山祇神社がある。
 
@@ -27,7 +27,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/omishima-mountains-an
 
 なぜ、瀬戸内海の島に祀られた山の神が、海を渡る人々を守る神でもあったのだろうか。
 
-## 海から見る山
+## 海から山を見る航海術「山立て」
 
 陸上を旅するとき、私たちは道をたどる。分かれ道には目印があり、通り過ぎた建物や集落から、自分の位置を知ることができる。
 
@@ -47,7 +47,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/omishima-mountains-an
 
 山は航海の目印になることから、航海守護の信仰の対象にもなり得ると、神話の研究者たちは指摘している。 [2](#source-2)
 
-## 百済から渡ってきた神
+## 百済から渡ってきた神の伝承
 
 大山祇神社には、もう一つ興味深い伝承がある。
 

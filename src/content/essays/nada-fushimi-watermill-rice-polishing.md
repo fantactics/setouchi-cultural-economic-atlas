@@ -16,7 +16,7 @@ researchLinks: []
 migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermill-rice-polishing/"}
 ---
 
-## 酒どころを流れる二つの川
+## 灘と伏見、酒どころを流れる二つの川
 
 神戸の住吉川を歩くと、川底の勾配の大きさに気づく。六甲山地から大阪湾へ向かって、水が勢いよく流れ下っている。
 
@@ -26,7 +26,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermil
 
 酒造りにおける水の重要性はよく知られている。けれども、かつての酒造りでは、水は原料であると同時に、重要な動力源でもあった。
 
-## 断層が生んだ急流
+## 六甲山地の断層が生んだ急流
 
 六甲山地の現在の山容は、およそ100万年前以降に活発になった地殻変動によって形成された。
 
@@ -36,7 +36,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermil
 
 江戸時代、人々はこの急流を動力として利用した。川沿いに水車小屋が建ち並び、菜種油の搾油や小麦の製粉、そして酒米の精米が行われるようになった。 [3](#source-3) [5](#source-5)
 
-## 人の足に代わって、水が米を磨く
+## 灘の酒造業を育てた水車精米
 
 酒造りでは、玄米の表層に多く含まれる脂質やタンパク質などを取り除くため、一般に食用米よりも深く米を磨く。
 
@@ -54,7 +54,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermil
 
 六甲山と大阪湾の間の狭い土地に、精米、醸造、輸送という一連の産業が展開していたのである。 [6](#source-6)
 
-## 伏見には、もう一つの水が必要だった
+## 伏見の水車精米と琵琶湖の水
 
 <figure class="atlas-inline-photo">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gekkeikan_Sake_Brewing01st3200.jpg?width=1400" alt="京都市伏見区の月桂冠の酒蔵" width="1400" height="932" loading="lazy" decoding="async" />
