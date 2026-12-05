@@ -40,7 +40,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-s
 
 蚕種製造業、養蚕業、製糸業、そして織物業。絹産業は、生物の成長過程に沿って分業された産業だった。
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/takahachi-silk-chain.svg" alt="蚕種製造から風穴での低温貯蔵、養蚕、製糸、織物への流れ" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>蚕糸業の分業と風穴の役割。風穴は蚕種の供給時期を調整するための施設である。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/takahachi-silk-chain.svg" alt="蚕種製造から風穴での低温貯蔵、養蚕、製糸、織物への流れ" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>蚕糸業の分業と風穴の役割。風穴は蚕種の供給時期を調整するための施設である。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の概念図。</strong> 関連資料：<a href="#source-2">[2]</a> <a href="#source-4">[4]</a> <a href="#source-5">[5]</a> <a href="#source-6">[6]</a>。</span></figcaption></figure>
 
 ## 蚕の休眠と養蚕の季節
 
@@ -74,7 +74,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-s
 
 生物が成長する速度を変えるのではなく、成長を始める時期を変えて、生産回数を増やしたのである。
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/takahachi-three-harvests.svg" alt="春蚕のみの生産と風穴を用いた春蚕・夏蚕・秋蚕の模式比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>低温貯蔵を利用した養蚕の多回数化。概念図であり、高鉢山の実際の操業暦ではない。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/takahachi-three-harvests.svg" alt="春蚕のみの生産と風穴を用いた春蚕・夏蚕・秋蚕の模式比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>低温貯蔵を利用した養蚕の多回数化。概念図であり、高鉢山の実際の操業暦ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の概念図。</strong> 関連資料：<a href="#source-2">[2]</a> <a href="#source-7">[7]</a>。</span></figcaption></figure>
 
 ## 山が持つ、もう一つの季節
 

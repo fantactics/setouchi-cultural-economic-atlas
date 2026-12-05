@@ -62,7 +62,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 山を崩す作用が、山の形を守る作用にもなっている。
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-valley-infill.svg" alt="谷の下刻と岩塊・土砂による埋積の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の地形形成モデルを参考にした谷の横断模式図。実測断面ではない。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-valley-infill.svg" alt="谷の下刻と岩塊・土砂による埋積の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の地形形成モデルを参考にした谷の横断模式図。実測断面ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の模式図。</strong> 出典：<a href="#source-1">[1]</a>。</span></figcaption></figure>
 
 ## 屋島のメサと讃岐富士の火道
 
@@ -86,7 +86,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 この地質構造が、円錐形の山容を長期にわたって保つうえで重要な役割を果たしていると考えられている。 [1](#source-1)
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-volcanic-remnants.svg" alt="メサ・ビュート・火山岩頸の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の分類と解釈による模式図。実際の地質断面ではない。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-volcanic-remnants.svg" alt="メサ・ビュート・火山岩頸の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の分類と解釈による模式図。実際の地質断面ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の模式図。</strong> 出典：<a href="#source-1">[1]</a>。</span></figcaption></figure>
 
 ## 女木島に見る、安山岩の分布と山容の違い
 

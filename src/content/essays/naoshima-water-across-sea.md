@@ -50,7 +50,7 @@ sources: [{"id":1,"title":"直島町水道ビジョン（2019年）","publisher"
 
 <figure>
   <img src="/setouchi-cultural-economic-atlas/images/naoshima-two-water-sources.svg" alt="高梁川から倉敷市の浄水場、玉野市、海底送水管、直島へ至る水と、直島ダムから工場へ向かう水を比較した模式図" loading="lazy" style="width:100%;height:auto;border-radius:12px" />
-  <figcaption>直島の二つの水源。実際の配管の位置や長さではなく、水が届く仕組みを示した模式図。</figcaption>
+  <figcaption>直島の二つの水源。実際の配管の位置や長さではなく、水が届く仕組みを示した模式図。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の模式図。</strong> 関連資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a> <a href="#source-3">[3]</a>。</span></figcaption>
 </figure>
 
 ## 高梁川から直島へ、海を渡る水道

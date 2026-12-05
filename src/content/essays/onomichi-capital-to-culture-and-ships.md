@@ -57,7 +57,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/onomichi-capital-to-cul
   <div class="onomichi-section-scroll">
     <img src="/setouchi-cultural-economic-atlas/images/editorial/onomichi-joshoji-section.svg" alt="海側の大門から国道2号、山陽本線、石段を経て山側の本堂に至る位置関係の模式図。距離と高さは実測ではない" width="1120" height="500" loading="lazy" decoding="async" />
   </div>
-  <figcaption><span class="onomichi-section-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>大門から本堂までの模式図。実際の距離・高低差・道幅・家屋の配置は示していない。図：SETOUCHI ATLAS。資料：<a href="https://kunishitei.bunka.go.jp/heritage/detail/102/00004234" target="_blank" rel="noopener noreferrer">文化庁</a>、<a href="https://www.ononavi.jp/spots/detail.html?detail_id=16" target="_blank" rel="noopener noreferrer">尾道観光協会</a>。</figcaption>
+  <figcaption><span class="onomichi-section-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>大門から本堂までの模式図。実際の距離・高低差・道幅・家屋の配置は示していない。図：SETOUCHI ATLAS。資料：<a href="https://kunishitei.bunka.go.jp/heritage/detail/102/00004234" target="_blank" rel="noopener noreferrer">文化庁</a>、<a href="https://www.ononavi.jp/spots/detail.html?detail_id=16" target="_blank" rel="noopener noreferrer">尾道観光協会</a>。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の模式断面図。</strong> 出典：<a href="#source-4">[4]</a> <a href="#source-5">[5]</a>。</span></figcaption>
 </figure>
 
 鉄道のために移転を迫られた人々の一部は、山手に新たな住まいを求めた。もともと寺社の土地だった場所を借りて家を建てる人もいた。商人たちは「茶園」と呼ばれる別邸を設け、その後もさまざまな時代の住宅が加わっていった。坂道の家々が、すべて鉄道の立ち退きで生まれたわけではない。けれど、鉄道と道路の整備が、山手を住まいの場所へ変える大きなきっかけとなった。[6](#source-6) [7](#source-7)

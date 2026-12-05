@@ -36,7 +36,7 @@ editorialPhotoPlacements: []
 
 <figure class="hiketa-terrain-figure">
   <img src="/setouchi-cultural-economic-atlas/images/hiketa-sand-formation-diagram.svg" alt="左から安戸池、城山、引田の町を並べ、砂の堆積による地形変化を説明する模式図" loading="lazy" style="width:100%;height:auto;border-radius:12px" />
-  <figcaption>SETOUCHI ATLAS独自の推定に基づくイメージ図。位置関係を理解するための概念図で、縮尺・方位・過去の海岸線、河川流路や土砂移動の方向を正確に復元したものではありません。城山の陸繋化の時期も確定していません。</figcaption>
+  <figcaption>SETOUCHI ATLAS独自の推定に基づくイメージ図。位置関係を理解するための概念図で、縮尺・方位・過去の海岸線、河川流路や土砂移動の方向を正確に復元したものではありません。城山の陸繋化の時期も確定していません。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の推定イメージ図。</strong> 関連資料：<a href="#source-8">[8]</a> <a href="#source-13">[13]</a> <a href="#source-14">[14]</a>。</span></figcaption>
 </figure>
 
 <figure class="atlas-explanatory-diagram">

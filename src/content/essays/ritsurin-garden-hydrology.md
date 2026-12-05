@@ -86,7 +86,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/ritsurin-garden-hydro
 
 <figure class="atlas-explanatory-diagram">
 <img src="/setouchi-cultural-economic-atlas/images/editorial/daimyo-garden-water-types.svg" alt="大名庭園の四つの取水方式。自然湧水、河川導水、上水利用、潮入の模式図。" width="1120" height="800" loading="lazy" decoding="async" />
-<figcaption>SETOUCHI ATLASによる水源・取水方式の分類。歴史的な主要方式を示す概念図で、複数水源の併用や後世の変更もある。各庭園の実測断面ではない。</figcaption>
+<figcaption>SETOUCHI ATLASによる水源・取水方式の分類。歴史的な主要方式を示す概念図で、複数水源の併用や後世の変更もある。各庭園の実測断面ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の比較概念図。</strong> 関連資料：<a href="#source-6">[6]</a> <a href="#source-7">[7]</a> <a href="#source-8">[8]</a> <a href="#source-9">[9]</a> <a href="#source-10">[10]</a> <a href="#source-11">[11]</a> <a href="#source-12">[12]</a> <a href="#source-13">[13]</a>。</span></figcaption>
 </figure>
 
 動力ポンプのない時代、広い水面を維持できる土地は、どこにでもあったわけではない。

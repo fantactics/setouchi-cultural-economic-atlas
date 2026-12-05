@@ -102,7 +102,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/
 
 そして、その平らな土地が、おむすび山の輪郭をいっそう際立たせている。
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-landscape-section.svg" alt="中国山地、備讃瀬戸、讃岐平野、讃岐山脈の概念断面" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>南北方向の概念断面。位置・縮尺・地下構造は簡略化している。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-landscape-section.svg" alt="中国山地、備讃瀬戸、讃岐平野、讃岐山脈の概念断面" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>南北方向の概念断面。位置・縮尺・地下構造は簡略化している。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の概念断面図。</strong> 関連資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a>。</span></figcaption></figure>
 
 ## 島の多い瀬戸と、島の少ない灘
 
@@ -118,7 +118,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/
 
 瀬戸内海の地盤には、東西方向にも大きな起伏があるのである。
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/setouchi-seto-nada.svg" alt="播磨灘、備讃瀬戸、燧灘、芸予諸島、広島湾・伊予灘" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>相対的な隆起域と沈降域の配列。実際の水深や隆起量ではない。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/setouchi-seto-nada.svg" alt="播磨灘、備讃瀬戸、燧灘、芸予諸島、広島湾・伊予灘" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>相対的な隆起域と沈降域の配列。実際の水深や隆起量ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の概念図。</strong> 関連資料：<a href="#source-4">[4]</a>。</span></figcaption></figure>
 
 ## 氷期には瀬戸内海は陸地だった
 

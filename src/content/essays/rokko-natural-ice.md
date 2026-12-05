@@ -80,7 +80,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/rokko-natural-ice/"}
 
 明治30年頃の最盛期には、六甲山で年間約5,000トンもの天然氷が生産され、遠く下関にまで販路が広がったという。夏の神戸では行商人が氷を削り、コップ一杯ずつ売り歩いていた。 [1](#source-1)
 
-<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/rokko-ice-system.svg" alt="六甲山で冬に採氷し、氷室に貯蔵して夜間に神戸へ運び夏に売る仕組み" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>六甲山の天然製氷システム。標高・季節・昼夜の気温差と断熱を利用する。地形・施設配置は概念図。</figcaption></figure>
+<figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/rokko-ice-system.svg" alt="六甲山で冬に採氷し、氷室に貯蔵して夜間に神戸へ運び夏に売る仕組み" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>六甲山の天然製氷システム。標高・季節・昼夜の気温差と断熱を利用する。地形・施設配置は概念図。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の模式図。</strong> 関連資料：<a href="#source-1">[1]</a> <a href="#source-2">[2]</a>。</span></figcaption></figure>
 
 ## 六甲枝垂れで再び利用される天然氷
 

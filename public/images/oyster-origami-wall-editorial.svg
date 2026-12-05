@@ -212,4 +212,4 @@
 </g>
 <!-- Small quiet dividing edge evokes waves arriving at a plaster wall. -->
 <path d="M0 831Q325 814 657 826T1600 828" fill="none" stroke="#a2b1ae" stroke-width="2" opacity=".32"/>
-</svg>
+<g id="atlas-diagram-credit"><rect x="30" y="810" width="1540" height="64" rx="8" fill="#f7f6ef" opacity=".94"/><text x="52" y="836" style="font-family:sans-serif;font-size:20px;font-weight:700;fill:#344f45">SETOUCHI ATLAS 独自のイメージ図</text><text x="52" y="860" style="font-family:sans-serif;font-size:17px;fill:#52665a">関連資料：丸栄株式会社「貝適空間Hiroshima折り鶴」（本文資料3）。実際の施工壁の写真ではない。</text></g></svg>
