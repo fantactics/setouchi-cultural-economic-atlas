@@ -13,7 +13,7 @@ openQuestions: ["睦月島の沖売りと潮待ち船の関係を港ごとの航
 sources: [{"id":1,"title":"睦月・野忽那の行商","publisher":"愛媛県生涯学習センター「えひめの記憶」（愛媛県史 地誌Ⅱ 中予）","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/36/view/5100"},{"id":2,"title":"睦月島の歴史と行商①――行商の開始と発展","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/1/view/166"},{"id":3,"title":"瀬戸内海の海上生活","publisher":"香川県立瀬戸内海歴史民俗資料館","url":"https://www.pref.kagawa.lg.jp/kmuseum/setorekishi/exhib/setonaikainokaijyouseikatu.html"},{"id":4,"title":"椀船・瓦船","publisher":"愛媛県生涯学習センター「えひめの記憶」（愛媛県史 社会経済3 商工）","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/45/view/5889"},{"id":5,"title":"桜井の椀舟と月賦販売","publisher":"愛媛県生涯学習センター「えひめの記憶」（愛媛県史 地誌Ⅱ 東予西部）","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/33/view/4712"},{"id":6,"title":"桜井漆器・椀船業から製造・問屋業、月賦販売へ","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/5/view/933"},{"id":7,"title":"しまの魅力 睦月島（地形・長屋門と生活）","publisher":"愛媛県","url":"https://www.pref.ehime.jp/site/chuyo/4784.html"},{"id":8,"title":"忽那島の行商（民俗・行商人数）","publisher":"愛媛県生涯学習センター えひめの記憶","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6510"},{"id":9,"title":"睦月島の自然・歴史と柑橘栽培","publisher":"瀬戸内・まつやま里島めぐり連絡協議会","url":"https://www.ritoumeguri.com/experience/34911.php"}]
 migration: {"status":"generated-copy","publicUrl":"/book/setouchi-itinerant-trade-boats/"}
 ---
-## 山が二つ、畑は少ない
+## 睦月島の地形と限られた耕地
 
 睦月島は松山沖の忽那諸島にある。島の西には幟立山、東には高松山があり、港の近くのわずかな平地に家々が寄り集まる。山の中腹を回る農道から見渡すと、海を隔てて島々が重なり、小さな土地のまわりに広い海が開いている。 [7](#source-7)
 
@@ -21,7 +21,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/setouchi-itinerant-trad
 
 小さな畑だけでは暮らしを支えられなくても、島の沖を船が通る。睦月の人々は、そこで待っている船を客にした。 [1](#source-1) [2](#source-2)
 
-## 潮を待つ船が、最初のお客だった
+## 潮待ち船への沖売りの始まり
 
 帆船は風と潮の都合で、海の途中にとどまることがあった。睦月の人々は、そんな沖泊まりの船へ伝馬船で近づき、野菜や薪炭、島で織った反物を売った。これが「沖売り」である。船に乗る人が島まで買い物に来るのを待たず、売る側から海へ出ていった。 [1](#source-1) [2](#source-2)
 
@@ -37,7 +37,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/setouchi-itinerant-trad
 
 商いが大きくなると、反物は睦月で織る分だけでは足りなくなった。尾道や福山から備後絣を仕入れ、さらに遠くへ売りに行く。小さな島の人々は、島の品物を売るだけの行商人から、海を使って各地の品物を運ぶ商人へと変わっていった。 [1](#source-1) [2](#source-2)
 
-## 海を越えた商いが、島に長屋門を残した
+## 沖売りの商いが残した睦月島の長屋門
 
 睦月の縞売りは大正末期から昭和初期に盛んになった。愛媛県の民俗資料には、機帆船30隻、行商人500人に及んだという記録もある。売り手が船で島を離れている間、家には家族が暮らし、商いで得た富が少しずつ島の建物になっていった。 [8](#source-8)
 

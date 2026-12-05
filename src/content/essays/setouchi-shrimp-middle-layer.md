@@ -13,7 +13,7 @@ openQuestions: ["児島湾の四つ手網に入るアミの種別の構成比を
 sources: [{"id":1,"title":"岡山のローカルレクリエーション『四手網』は老若男女が楽しめる海のアクティビティ","publisher":"TSURINEWS","url":"https://tsurinews.jp/325171/"},{"id":2,"title":"岡山のママカリとヒラ","publisher":"瀬戸内海環境保全協会『瀬戸内海』／岡山県漁業協同組合連合会・藤井義弘","url":"https://www.seto.or.jp/upload/publish/sogoshi/88/s88_20.pdf"},{"id":3,"title":"ままかり（ママカリ）","publisher":"岡山県公式観光サイト「岡山観光WEB」","url":"https://www.okayama-kanko.jp/spot/detail_11977.html"},{"id":4,"title":"2013～2015年の岡山県海域におけるアキアミ幼生の出現状況","publisher":"岡山県水産研究所（2017年）","url":"https://www.pref.okayama.jp/uploaded/attachment/228619.pdf"},{"id":5,"title":"児島湾におけるアキアミの成長・成熟と世代交代","publisher":"岡山県水産研究所（2014年）","url":"https://www.pref.okayama.jp/uploaded/attachment/193480.pdf"},{"id":6,"title":"瀬戸内海中央部のアキアミの鉛直分布・潮汐移動の研究","publisher":"趙守根・大森信（1996年）／CiNii","url":"https://cir.nii.ac.jp/crid/1050564288604081664"},{"id":7,"title":"Stomach Contents of Sergestid Shrimp Acetes japonicus from the Estuary of Tanjung Dawai","publisher":"Arshadほか／Journal of Fisheries and Aquatic Science (2011)","url":"https://scialert.net/fulltext/?doi=jfas.2011.771.779"},{"id":8,"title":"あみとだいこんの煮付け（岡山県）","publisher":"農林水産省「うちの郷土料理」","url":"https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_12_okayama.html"}]
 migration: {"status":"generated-copy","publicUrl":"/book/setouchi-shrimp-middle-layer/"}
 ---
-## 四角い網が、海から持ち上がる
+## 児島湾の四つ手網漁
 
 青い海に、大きな弧を描く竿が張り出している。竿から吊り下げられているのは、海面を広くすくう四角い網。岸から海へ突き出した木造の小屋が、この網を上げ下げする場所だ。岡山・児島湾に残る「四つ手網」の風景である。
 
@@ -50,7 +50,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/setouchi-shrimp-middle-
 
 それでは、外の海で生まれた小さなアキアミは、どうやって児島湾へたどり着くのだろう。手がかりは、毎日岸へ寄せ、また沖へ戻る潮の流れにある。
 
-## 上げ潮に乗り、下げ潮をやり過ごす
+## アキアミの移動と上げ潮・下げ潮
 
 湾や河口では、上げ潮は沖から岸へ、下げ潮は岸から沖へ向かう。小さなアキアミがただ潮に流されるだけなら、行ったり来たりするばかりだ。
 
@@ -67,7 +67,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/setouchi-shrimp-middle-
   <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>本文の資料<a href="#source-4">[4]</a>・<a href="#source-6">[6]</a>を基にしたSETOUCHI ATLAS独自の推定模式図。浅層・深層の分布差は瀬戸内海中央部の観測に基づく。潮汐を利用した岸向き移動・流出抑制は解釈であり、児島湾への経路や移動距離・流速は未確認。</figcaption>
 </figure>
 
-## 海には、人間より先にアミを食べる客がいる
+## アキアミが支える瀬戸内海の食物連鎖
 
 アキアミ自身も何かを食べて生きている。植物プランクトンばかりではなく、小さな動物プランクトンや有機物の破片なども取り込む、雑食性のエビだ。 [7](#source-7)
 
