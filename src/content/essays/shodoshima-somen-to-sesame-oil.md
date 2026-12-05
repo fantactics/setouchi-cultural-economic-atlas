@@ -13,7 +13,7 @@ openQuestions: ["島内の小麦栽培と水田裏作の割合を近世村別に
 sources: [{"id":1,"title":"香川県の郷土料理と農業――少雨・ため池・水田裏作の小麦","publisher":"農林水産省","url":"https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/kagawa.html"},{"id":2,"title":"冬が最盛期！小豆島の素麺づくりを見に行ってきました","publisher":"香川県観光協会","url":"https://www.my-kagawa.jp/blog/blog-20220316e/blog-20220316e"},{"id":3,"title":"湯船の水と中山の千枚田","publisher":"小豆島町","url":"https://www.town.shodoshima.lg.jp/kanko/miru/nature/yufunenomizu.html"},{"id":4,"title":"湯船の水――水不足の島の湧水","publisher":"環境省 名水百選","url":"https://water-pub.env.go.jp/water-pub/mizu-site/meisui/data/index.asp?info=76"},{"id":5,"title":"小豆島の手延べ素麺と三輪からの製法伝来","publisher":"香川県観光協会","url":"https://www.my-kagawa.jp/shodoshima/feature/shodoshima/beauty4"},{"id":6,"title":"そうめんができるまで――小麦粉・塩・ごま油・天日干し","publisher":"小豆島手延素麺協同組合","url":"https://shimanohikari.or.jp/process.html"},{"id":7,"title":"冬の天日干しと少雨・寒風","publisher":"KSB瀬戸内海放送","url":"https://news.ksb.co.jp/article/16278122"},{"id":8,"title":"小豆島の素麺とかどや製油の歴史","publisher":"本州四国連絡高速道路 瀬戸マーレ","url":"https://www.jb-honshi.co.jp/kanko/seto_mare/jimototuu/jimototuu4_02/index.html"},{"id":9,"title":"かどや製油 会社沿革――1858年創業、1961年土庄港新工場","publisher":"かどや製油株式会社","url":"https://www.kadoya.com/company/history/"},{"id":10,"title":"かどや製油 会社概要――原料ごまの海外調達","publisher":"かどや製油株式会社","url":"https://www.kadoya.com/company/"},{"id":11,"title":"小豆島町文化財保存活用地域計画 第6章――殿川水系の製粉水車遺構と水天宮","publisher":"小豆島町","url":"https://www.town.shodoshima.lg.jp/material/files/group/26/06_kanren.pdf"}]
 migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-somen-to-sesame-oil/"}
 ---
-## 白い素麺に、油が隠れている
+## 白い素麺に、ごま油が隠れている
 
 素麺を食べるとき、ごま油のことを考える人は、どれくらいいるだろう。
 
@@ -25,7 +25,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-somen-to-ses
 
 油は、食べる直前にかけるのではない。**麺をつくる途中で、すでに働いている**のだ。
 
-## 寒い冬が、麺づくりの季節だった
+## 小豆島の気候と冬の手延べ素麺づくり
 
 そもそも、なぜ小豆島で素麺なのだろう。
 
@@ -49,7 +49,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-somen-to-ses
 
 さて、麺をたくさんつくるとなると、当然、その油もたくさん必要になる。
 
-## 素麺の材料が、もう一つの仕事になった
+## 手延べ素麺から生まれたごま油産業
 
 かつて島ではごまを育て、素麺づくりに使う油を搾る人々がいた。素麺の仕事が、油をつくる仕事を必要としたのである。 [5](#source-5) [8](#source-8)
 
@@ -57,7 +57,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-somen-to-ses
 
 白い麺の表面に塗る油が、やがて港に工場を持つ産業につながっていく。
 
-## 油の行き先が、海の向こうへ伸びる
+## かどや製油の土庄港への展開
 
 素麺のためにつくっていた油も、やがて料理用として広く売られるようになる。
 

@@ -29,7 +29,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/tai-meshi-two-seas/"}
   <figcaption>宇和島式の鯛めし。松山市の「丸水」で撮影された一膳。写真：<a href="https://commons.wikimedia.org/wiki/File:Uwajima_Taimeshi.jpg">Fred Cherrygarden</a>（CC BY-SA 4.0）。</figcaption>
 </figure>
 
-## 一尾を炊く釜と、船の上のご飯
+## 松山・北条の炊き込み鯛めしと宇和島鯛めし
 
 この二つの料理には、それぞれ由来が伝わっている。
 
@@ -39,7 +39,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/tai-meshi-two-seas/"}
 
 釜を囲む祝いの食卓と、魚を扱う船の上。対照的で覚えやすい由来だが、いずれも伝承であり、調理法の分布をそれだけで説明することはできない。地図を広げると、もう少し複雑な姿が見えてくる。
 
-## 炊き込む鯛めしは、海を渡る
+## 炊き込み鯛めしの広がる瀬戸内海
 
 鯛を米と一緒に炊く食べ方は、愛媛だけのものではない。
 
@@ -51,7 +51,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/tai-meshi-two-seas/"}
 
 鯛を丸ごと使う土地も、先に焼く土地も、野菜を加える土地もある。坂出や備後には、炊き込み型を船乗りや漁師の食事に結びつける由来さえ残る。**炊き込みは祝い飯、生魚は漁師飯**という分け方では、各地の鯛めしを説明しきれない。
 
-## 刺身のご飯は、海峡の向こうにも
+## 刺身を使う鯛めしと海峡を越えた食文化
 
 では、宇和島のように生魚をたれに合わせる食べ方は、どこへ広がるのだろう。
 

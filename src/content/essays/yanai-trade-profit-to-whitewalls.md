@@ -12,7 +12,7 @@ openQuestions: ["小田家の店舗・倉・製油場・裏の船着場・埋立
 sources: [{"id":1,"title":"古市・金屋伝統的建造物群保存地区（白壁の町並み）","publisher":"柳井市","url":"https://www.city-yanai.jp/site/kanko/denkenchiku.html"},{"id":2,"title":"柳井市古市金屋（商家町）","publisher":"文化庁 文化遺産オンライン","url":"https://online.bunka.go.jp/heritages/detail/48511"},{"id":3,"title":"岩国藩のお納戸・柳井","publisher":"農林水産省 中国四国農政局","url":"https://www.maff.go.jp/chushi/kj/suou/1/column3.html"},{"id":4,"title":"小田家住宅調査の参考情報（裏側は旧海岸・現在の銀天街）","publisher":"山口県文化財データベース","url":"https://bunkazai.pref.yamaguchi.lg.jp/sp/bunkazai/summary.asp?mid=80040"},{"id":5,"title":"国森家住宅（防火の土戸）","publisher":"柳井市","url":"https://www.city-yanai.jp/site/bunkazai/kunimorike.html"},{"id":6,"title":"柳井津の商人たち（5）時流をつかんで――菜種調達と川岸埋立","publisher":"柳井市 広報やない（2026年7月9日）","url":"https://www.city-yanai.jp/site/koho-yanai/koho260709txt03.html"},{"id":7,"title":"柳井津の商人たち（6）逆境にめげず――商いの統制と業態転換","publisher":"柳井市 広報やない（2026年8月13日）","url":"https://www.city-yanai.jp/site/koho-yanai/koho260813txt03.html"},{"id":8,"title":"岩国領における町人勤功――柳井津町小田家の場合","publisher":"山口県文書館研究紀要（小山良昌）","url":"https://archives.pref.yamaguchi.lg.jp/user_data/upload/File/kiyou/003/kiyou03-05.pdf"},{"id":9,"title":"柳井縞――農村の綿替と木綿生産","publisher":"農林水産省 中国四国農政局","url":"https://www.maff.go.jp/chushi/kj/suou/3/column6.html"},{"id":10,"title":"小田家の生活用具・商家資料・町家（文化財要録）","publisher":"山口県文化財データベース","url":"https://bunkazai.pref.yamaguchi.lg.jp/sp/bunkazai/summary.asp?mid=80040"}]
 migration: {"status":"generated-copy","publicUrl":"/book/yanai-trade-profit-to-whitewalls/"}
 ---
-## 白壁の奥に、江戸時代の工場がある
+## 柳井の白壁の町並みと小田家の商家
 
 柳井の古市・金屋を歩くと、白い漆喰壁の商家が東西およそ二百メートル続く。古い商店街が、そのまま残ったようにも見える。ところが「むろや」と呼ばれた小田家の屋敷は、間口約十四メートルに対して奥行百十九メートル。表通りの短さとは不釣り合いなほど、奥へ長い。 [1](#source-1) [10](#source-10)
 
@@ -20,7 +20,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/yanai-trade-profit-to-w
 
 白壁の町並みは、買い物客を迎える小売店の通りというだけではなかった。では、いったい何を仕入れ、何をつくり、どこへ売っていたのだろう。
 
-## 雑貨店は、五十艘の船を動かす商人になった
+## 小田家の海運と広域交易
 
 意外にも、小田家の商いは小さな雑貨店から始まったという。柳井市の郷土史コラムによれば、善四郎は金屋で菅笠などを扱い、やがて店を買い取り、船を持って遠方との商売に乗り出した。 [6](#source-6)
 
@@ -28,7 +28,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/yanai-trade-profit-to-w
 
 多数の船で商うには、店先の販売だけでなく、荷を集め、仕分け、勘定をする場所が必要になる。小田家の敷地には蔵や作業場が残る。ただし、現在残る建物のすべてを、五十艘の船を扱った時代に建てられたものと考えることはできない。 [8](#source-8) [10](#source-10)
 
-## 木綿を織ったのは、柳井の店の中ではない
+## 柳井木綿と農村の分業「綿替」
 
 その商いの一つが木綿だった。柳井は「柳井木綿」「柳井縞」の名で知られるが、町の商人がみな自分の屋敷で布を織っていたわけではない。周防の農村には機織りをする人々がいて、柳井の商人がその生産と販売をつないだ。 [3](#source-3) [9](#source-9)
 
@@ -46,7 +46,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/yanai-trade-profit-to-w
 
 柳井の作業場では、周防の農家や九州・山陰から届いた菜種を蒸して搾った。油を積み出した船は大坂方面へ向かう。小田家の敷地の奥には、仕入れと加工と出荷が集まっていた。
 
-## 油を増産するため、川岸まで埋め立てた
+## 搾油業の拡大と柳井川の埋立て
 
 売れる油をもっとつくるには、菜種を蒸す場所も、搾る道具も必要になる。柳井市の郷土史コラムによれば、小田家は搾油の機械を増やし、屋敷を奥へと広げ、ついには**柳井川の岸辺を埋め立てて作業場を建て増した**。 [6](#source-6)
 
@@ -56,7 +56,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/yanai-trade-profit-to-w
 
 古市・金屋のすべての商家が搾油をしたわけではない。ただ小田家を見れば、通りに面した店、奥の蔵と作業場、荷を運んだ水際が、一つの敷地に収まっていたことが分かる。
 
-## 商売が変わっても、長い屋敷は残った
+## 油の流通統制と小田家の業態転換
 
 事業は、伸び続けたわけではない。柳井市の別の郷土史コラムによると、幕府による油の流通統制が厳しくなったとき、小田家の棚卸帳には菜種を「辛子」と書いて取引を隠そうとした記録があるという。油問屋は取り締まりを受け、綿や反物の商いにも制約が及んだ。 [7](#source-7)
 

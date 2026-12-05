@@ -16,7 +16,7 @@ researchLinks: [{"label":"六甲山の天然製氷と夏の販売","href":"/seto
 migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-silkworms/"}
 ---
 
-## 真夏に冷たい風を吐く山
+## 真夏に冷たい風を吐く高鉢山の風穴
 
 讃岐平野には、美しい円錐形の山がいくつもある。綾川町の高鉢山もその一つで、標高512m、綾上富士とも呼ばれている。
 
@@ -28,7 +28,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-s
 
 [高鉢山の風穴の現地写真（香川県観光協会）](https://www.my-kagawa.jp/point/5)
 
-## 蚕を育てるという産業
+## 養蚕業と繭・生糸の生産
 
 かつて日本の主要な輸出品は生糸だった。その生産を支えていたのが、全国の農村で営まれていた養蚕業である。
 
@@ -42,7 +42,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-s
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/takahachi-silk-chain.svg" alt="蚕種製造から風穴での低温貯蔵、養蚕、製糸、織物への流れ" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>蚕糸業の分業と風穴の役割。風穴は蚕種の供給時期を調整するための施設である。</figcaption></figure>
 
-## 春にしか始まらない生産
+## 蚕の休眠と養蚕の季節
 
 稲作に二毛作や三毛作があるように、養蚕にも一年に複数回の生産がある。しかし、かつての養蚕は春の一回が中心だった。 [7](#source-7)
 
@@ -60,7 +60,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-s
 
 平野部が夏を迎えても、山の中には冷涼な環境が残っていた。人々はそこへ蚕の卵を運んだ。
 
-## 卵だけを山に運び、繭を年3回収穫する
+## 風穴の蚕種貯蔵と年3回の養蚕
 
 蚕の卵を低温で管理すると、休眠や発育の経過を調整して、孵化する時期を遅らせることができる。春に育てる分は春に、夏の分は夏に、秋の分は秋に、適切な時期に取り出して孵化させる。
 
