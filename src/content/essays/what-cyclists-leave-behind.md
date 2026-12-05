@@ -13,7 +13,7 @@ openQuestions: ["橋の建設当時に想定されていた自転車観光の位
 sources: [{"id":1,"title":"しまなみ海道 橋ナビ（各橋の海面からの高さ）","publisher":"本州四国連絡高速道路株式会社","url":"https://www.jb-honshi.co.jp/shimanamicycling/bridge/"},{"id":3,"title":"来島海峡大橋の橋梁諸元","publisher":"本州四国連絡高速道路株式会社","url":"https://www.jb-honshi.co.jp/shimanami/about/shimanami/p07.html"},{"id":5,"title":"しまなみ海道サイクリングロード","publisher":"国土交通省","url":"https://www.mlit.go.jp/road/bicycleuse/good-cycle-japan/national_cycle_route/shimanami.html"},{"id":6,"title":"しまなみ海道自転車道の無料化による効果","publisher":"愛媛県","url":"https://www.pref.ehime.jp/uploaded/attachment/115988.pdf"},{"id":7,"title":"ONOMICHI U2について","publisher":"ONOMICHI U2","url":"https://onomichi-u2.com/about/"},{"id":8,"title":"ONOMICHI U2","publisher":"今治地方観光協会","url":"https://www.oideya.gr.jp/feature-c/u2/"},{"id":9,"title":"Azumi Setoda","publisher":"Azumi","url":"https://azumi.co/ja/setoda/"},{"id":10,"title":"サイクリスト専用タクシー","publisher":"WAKKA","url":"https://wakka.site/cycling_support/taxi/"},{"id":11,"title":"令和2年国勢調査（旧市町村別）","publisher":"今治市","url":"https://www.city.imabari.ehime.jp/simingamannaka/tokei/kokuseichosa/"},{"id":12,"title":"大三島の移住・起業者の分析","publisher":"いよぎん地域経済研究センター","url":"https://www.iyoirc.jp/wp-content/uploads/2022/03/22-148.pdf"},{"id":13,"title":"しまなみサイクルオアシスとは","publisher":"NPO法人シクロツーリズムしまなみ","url":"https://www.cycle-oasis.com/about/index.html"},{"id":14,"title":"令和8年度しまなみ広域サイクルツーリズム圏域形成促進事業","publisher":"愛媛県","url":"https://www.pref.ehime.jp/site/nyusatsu/145135.html"},{"id":15,"title":"しまなみ海道のサイクリングの魅力","publisher":"愛媛県公式観光サイト","url":"https://www.iyokannet.jp/feature/shimanami/cycling"},{"id":16,"title":"瀬戸田町古民家等活用事業","publisher":"尾道市","url":"https://www.city.onomichi.hiroshima.jp/soshiki/2/22945.html"}]
 migration: {"status":"generated-copy","publicUrl":"/book/what-cyclists-leave-behind/"}
 ---
-## 自転車が坂を登るのは、船のためだった
+## しまなみ海道の自転車道は、なぜ坂が長いのか
 
 しまなみ海道を自転車で走っていると、不思議な坂道に出会う。目の前に橋が見えているのに、道は山側へ回り込み、なかなか橋にたどり着かない。
 
@@ -21,7 +21,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/what-cyclists-leave-beh
 
 あの曲がりくねった坂道は、瀬戸内海が海上交通の要衝であることの表れなのだ。
 
-## 海運のための高さが、観光資源になった
+## 来島海峡大橋の高さが生んだ絶景
 
 坂道を登りきると、眼下に瀬戸内海の多島美が広がる。島々の間を行き交う船を見下ろしながら、潮風を浴びて海峡を渡る。
 
@@ -36,7 +36,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/what-cyclists-leave-beh
   <figcaption>しまなみ海道の橋上に設けられた自転車道。撮影：ATLAS編集者。</figcaption>
 </figure>
 
-## 自転車が生み出した新しい産業
+## シクロツーリズムが生んだ新しい産業
 
 1999年にしまなみ海道が全線開通し、2014年には自転車通行料金の無料化が始まった。2019年にはナショナルサイクルルートに指定された。レンタサイクルの貸出台数は2013年度の約8.2万台から2019年度には約14.9万台に増えた。 [5](#source-5) [6](#source-6)
 
@@ -46,7 +46,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/what-cyclists-leave-beh
 
 新しい観光需要が、新しい事業を生み、古い建物にも新たな用途を与えている。
 
-## 人口は減っても、店を営む人は変わる
+## 大三島の人口減少と移住者による創業
 
 大三島の人口は2010年から2020年までの10年間で約24％減少した。 [11](#source-11)
 
@@ -56,7 +56,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/what-cyclists-leave-beh
 
 人口が減少する一方で、地域の産業構造や、そこで働く人々の構成は変わりつつある。
 
-## 島の人がつくる休憩所
+## 島の人がつくるサイクルオアシス
 
 しまなみ海道には「サイクルオアシス」と呼ばれる休憩所が点在している。行政やNPO法人シクロツーリズムしまなみが、地域住民の協力を得ながら整備してきたものだ。
 
@@ -80,7 +80,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/what-cyclists-leave-beh
 
 観光消費額だけでは測れない、地域の大きな資産である。
 
-## 走り抜ける旅から、滞在する旅へ
+## 通過型観光から滞在型観光へ
 
 一方で、しまなみ海道のシクロツーリズムには、通過型から滞在型への転換という課題もある。 [14](#source-14)
 

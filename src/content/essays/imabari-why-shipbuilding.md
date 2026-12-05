@@ -12,7 +12,7 @@ openQuestions: ["波止浜湾の時代別海図・水深図で浚渫範囲の変
 sources: [{"id":1,"title":"今治の歴史 海事編","publisher":"今治市","url":"https://www.city.imabari.ehime.jp/kaiji/rekisi/"},{"id":2,"title":"日本最大の海事都市今治とは","publisher":"今治市","url":"https://www.city.imabari.ehime.jp/kaiji/about/"},{"id":3,"title":"今治海事都市発展ビジョン","publisher":"今治市","url":"https://www.city.imabari.ehime.jp/kaiji/vision/"},{"id":4,"title":"臨海都市圏の生活文化―今治の造船・波止浜湾","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:1/5/view/963"},{"id":5,"title":"愛媛県史 地誌Ⅱ・波止浜港（浚渫と塩田跡地）","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4729"},{"id":6,"title":"愛媛県史 地誌Ⅰ・造船業の立地と塩田埋立","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://i-manabi.jp/system/regionals/regionals/ecode:2/31/view/4432"},{"id":7,"title":"愛媛県史 社会経済３・鋼船の大型化と波止浜の水深制約","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:2/45/view/5826"},{"id":8,"title":"郷土紹介 造船の町 今治（波止浜湾の形状）","publisher":"西部造船会","url":"https://www.jasnaoe.or.jp/old_sites/wjsna/mm/017/article02.html"},{"id":9,"title":"会社沿革（1968年 大西移転）","publisher":"株式会社新来島どっく","url":"https://www.skdy.co.jp/company/"},{"id":10,"title":"丸亀事業本部新社屋建設のお知らせ（1971年操業・大型船建造）","publisher":"今治造船株式会社","url":"https://www.imazo.co.jp/news/230703/"},{"id":11,"title":"新来島波止浜どっく（現在の小型船の建造・修理）","publisher":"株式会社新来島どっく","url":"https://www.skdy.co.jp/group/hashihama/"},{"id":12,"title":"波止浜製塩業と塩田跡地の土地利用","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:1/27/view/3793"}]
 migration: {"status":"generated-copy","publicUrl":"/book/imabari-why-shipbuilding/"}
 ---
-## 急潮の手前にある、静かな湾
+## 来島海峡と波止浜港 ― 今治の造船業の起源
 
 今治・波止浜の細長い湾には、造船所のクレーンが並んでいる。湾口の先には、潮の流れが速い来島海峡がある。こんな海峡のそばで、なぜ造船業が育ったのだろう。
 
@@ -35,7 +35,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/imabari-why-shipbuildin
 
 西部造船会の記録によれば、波止浜の入り江は水門までおよそ一キロ、幅は二〇〇～三〇〇メートル。船を風波から守るにはよくても、船台やドックを延ばし、完成した船を浮かべて方向を変えるには、使える水面が限られていた。 [8](#source-8)
 
-## 海底を掘り、塩田を埋める
+## 波止浜港の浚渫と塩田の埋め立て
 
 船の仕事が増えるにつれ、人々は湾をそのまま使い続けたわけではなかった。愛媛県史によれば、波止浜港では大正期以降、五回にわたる大規模な**浚渫（しゅんせつ）**が行われた。海底の土砂を取り除き、船が出入りしやすい水深を確保する工事だ。 [5](#source-5)
 
@@ -43,7 +43,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/imabari-why-shipbuildin
 
 ただし、塩田のすべてが造船所になったのではない。製塩業が終わったあとは、住宅地やゴルフ場などにも姿を変えた。港の改良と陸地の造成を重ねても、湾そのものの広さを好きなだけ増やせるわけではなかった。 [12](#source-12)
 
-## 大型船は、別の海辺で造ることになった
+## 船の大型化と大西・丸亀・西条への進出
 
 明治三五年（一九〇二）には近代的な船渠の事業が始まり、戦後には木造船から鋼船へと造船の仕事が変わっていく。船が大きくなるほど、長い船台、広い工場敷地、進水・出渠に必要な水深や水域が求められた。 [1](#source-1) [6](#source-6)
 
@@ -51,7 +51,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/imabari-why-shipbuildin
 
 一九六八年、来島どっくは大西町（現在の今治市）に大型ドックを整備し、総合事務所も波止浜から移した。今治造船は一九七一年、香川県丸亀市の臨海部で新工場を稼働させた。さらに大型化が進むにつれ、今治造船は西条にも造船拠点を広げていく。 [7](#source-7) [9](#source-9) [10](#source-10)
 
-## 古い湾には、何が残ったのか
+## 波止浜の造船業と今治の海事産業集積
 
 波止浜の造船業がなくなったわけではない。現在も湾沿いには造船所があり、新来島波止浜どっくは比較的小型の特徴ある船の建造や修繕を手がける。大型船の仕事が別の拠点へ広がる一方、湾の規模に合う造船・修繕の仕事は続いた。 [11](#source-11)
 

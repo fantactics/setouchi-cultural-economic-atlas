@@ -16,7 +16,7 @@ sources: [{"id":1,"title":"土の地域差と地質","publisher":"DOWAエコジ�
 migration: {"status":"native-editorial","publicUrl":"/book/granite-soils-peach-olive/"}
 ---
 
-## 関西の土は白い
+## 関西の土が白い理由
 
 関西の土は白い、といわれる。
 
@@ -26,7 +26,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/granite-soils-peach-o
 
 瀬戸内では、この土が岡山の白桃と小豆島のオリーブの栽培にも関わっている。
 
-## 硬い岩石が、砂になる
+## 花崗岩の風化と真砂土の形成
 
 花崗岩は地下深くでマグマがゆっくり冷えて固まった岩石で、主に石英、長石、雲母からなる。硬く、石材にも使われるが、地表近くでは長い時間をかけて風化する。
 
@@ -36,7 +36,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/granite-soils-peach-o
 
 ところが、育てる植物によっては、その性質が好都合に働くのがおもしろい。
 
-## 果樹の根は、呼吸している
+## 果樹栽培に適した土壌の通気性と排水性
 
 植物の根には水や養分だけでなく、酸素も必要だ。土の隙間が長時間水で満たされると、根の呼吸が妨げられ、水や養分を吸収する働きも低下する。
 
@@ -44,7 +44,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/granite-soils-peach-o
 
 水を蓄えることと同じくらい、余分な水を逃がすことが大切なのである。
 
-## 肥料が残りにくい土で、甘い桃をつくる
+## 岡山の白桃を甘くする土壌の性質
 
 夏の岡山、収穫された白桃から漂う甘い香りも、この土地の風景の一部である。
 
@@ -56,7 +56,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/granite-soils-peach-o
 
 肥料を保持する力が弱い土は、成熟期に窒素を過剰に残さないという点では利点にもなる。もちろん、窒素が少なければ少ないほどよいわけではない。岡山の白桃のおいしさは、こうした土壌の性質と、品種改良や栽培技術の組み合わせによって育まれてきた。 [4](#source-4) [5](#source-5)
 
-## 土石流がつくったオリーブ畑
+## 土石流がつくった小豆島のオリーブ畑
 
 1908年、国は三重、香川、鹿児島の三県でオリーブの試験栽培を始めた。栽培が定着したのは小豆島だった。 [7](#source-7)
 
@@ -73,7 +73,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/granite-soils-peach-o
   <figcaption><span class="atlas-diagram-mobile-tip">スマートフォンでは図を左右に動かしてご覧ください。</span>資料<a href="#source-3">[3]</a>・<a href="#source-6">[6]</a>・<a href="#source-9">[9]</a>・<a href="#source-11">[11]</a>に基づくSETOUCHI ATLAS独自の模式図。西村地区の実測断面や1976年の土石流の経路を再現したものではない。</figcaption>
 </figure>
 
-## オリーブ畑をつくった力が、オリーブ畑を襲う
+## 花崗岩の恩恵と小豆島の土砂災害
 
 1976年9月、台風17号による豪雨が小豆島を襲った。 [9](#source-9)
 
