@@ -1,0 +1,94 @@
+<dialog class="essay-image-lightbox" id="essay-image-lightbox" aria-labelledby="essay-image-lightbox-title">
+  <div class="essay-lightbox-bar">
+    <h2 id="essay-image-lightbox-title">画像の拡大表示</h2>
+    <button type="button" data-image-close autofocus>閉じる ×</button>
+  </div>
+  <div class="essay-lightbox-view" data-image-view>
+    <img data-image-preview alt="" />
+  </div>
+  <p class="essay-lightbox-caption" data-image-caption></p>
+  <div class="essay-lightbox-actions">
+    <button type="button" data-image-zoom aria-pressed="false">さらに拡大</button>
+    <a data-image-original target="_blank" rel="noopener noreferrer">画像を別タブで開く ↗</a>
+  </div>
+</dialog>
+<script is:inline>
+  (() => {
+    const dialog=document.getElementById('essay-image-lightbox');
+    const article=document.querySelector('article.book-article');
+    if(!dialog || !article || typeof dialog.showModal!=='function')return;
+    const preview=dialog.querySelector('[data-image-preview]');
+    const view=dialog.querySelector('[data-image-view]');
+    const caption=dialog.querySelector('[data-image-caption]');
+    const close=dialog.querySelector('[data-image-close]');
+    const zoom=dialog.querySelector('[data-image-zoom]');
+    const original=dialog.querySelector('[data-image-original]');
+    let previous=null;
+    const resetZoom=()=>{
+      view.classList.remove('is-zoomed');
+      preview.style.width='';
+      zoom.textContent='さらに拡大';
+      zoom.setAttribute('aria-pressed','false');
+      view.scrollTop=0;
+      view.scrollLeft=0;
+    };
+    const open=(img)=>{
+      const url=img.currentSrc || img.src;
+      if(!url || dialog.open)return;
+      previous=img;
+      resetZoom();
+      preview.alt=img.alt || '記事の画像';
+      preview.src=url;
+      original.href=url;
+      caption.textContent=img.closest('figure')?.querySelector('figcaption')?.textContent.trim() || img.alt || '';
+      dialog.showModal();
+      close.focus();
+    };
+    const candidates=article.querySelectorAll('figure img, .markdown-essay-body p > img:only-child');
+    candidates.forEach(img=>{
+      // Keep existing source/navigation links, interactive maps and galleries intact.
+      if(img.closest('a,button,dialog,.leaflet-container,.reader-related-essays'))return;
+      img.setAttribute('data-essay-image-zoom','');
+      img.setAttribute('role','button');
+      img.setAttribute('tabindex','0');
+      img.setAttribute('aria-label',(img.alt || '記事の画像')+'を拡大表示');
+      img.setAttribute('aria-haspopup','dialog');
+      img.addEventListener('click',()=>open(img));
+      img.addEventListener('keydown',event=>{
+        if(event.key==='Enter' || event.key===' '){event.preventDefault();open(img);}
+      });
+    });
+    zoom.addEventListener('click',()=>{
+      if(view.classList.contains('is-zoomed')){resetZoom();return;}
+      const width=Math.max(preview.naturalWidth || 0, Math.ceil(preview.getBoundingClientRect().width*2), 760);
+      view.classList.add('is-zoomed');
+      preview.style.width=width+'px';
+      zoom.textContent='画面に合わせる';
+      zoom.setAttribute('aria-pressed','true');
+    });
+    close.addEventListener('click',()=>dialog.close());
+    dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
+    dialog.addEventListener('close',()=>{
+      resetZoom();
+      preview.removeAttribute('src');
+      previous?.focus({preventScroll:true});
+      previous=null;
+    });
+  })();
+</script>
+<style>
+  :global(img[data-essay-image-zoom]){cursor:zoom-in}
+  :global(img[data-essay-image-zoom]:focus-visible){outline:3px solid #6aa48c;outline-offset:4px}
+  .essay-image-lightbox{box-sizing:border-box;width:min(96vw,1360px);max-width:96vw;max-height:94dvh;overflow:auto;border:1px solid #d8e4da;border-radius:12px;padding:clamp(10px,2vw,20px);background:#fffdf8;color:#344f45}
+  .essay-image-lightbox::backdrop{background:rgba(15,29,25,.85)}
+  .essay-lightbox-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+  .essay-lightbox-bar h2{font:700 1rem/1.45 system-ui,sans-serif;margin:0}
+  .essay-lightbox-view{max-height:calc(94dvh - 185px);overflow:auto;background:#f5f6ef;overscroll-behavior:contain}
+  .essay-lightbox-view img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(94dvh - 185px);object-fit:contain;margin:0 auto}
+  .essay-lightbox-view.is-zoomed img{max-width:none;max-height:none;margin:0}
+  .essay-lightbox-caption{font-size:.83rem;line-height:1.7;margin:10px 0;overflow-wrap:anywhere}
+  .essay-lightbox-actions{display:flex;flex-wrap:wrap;gap:8px}
+  .essay-image-lightbox button,.essay-image-lightbox a{display:inline-flex;align-items:center;justify-content:center;font:700 .85rem/1.4 system-ui,sans-serif;min-height:38px;box-sizing:border-box;padding:8px 12px;border:1px solid #d2ded2;border-radius:6px;background:#edf3ed;color:#286a5c;text-decoration:none;cursor:pointer}
+  .essay-image-lightbox button:focus-visible,.essay-image-lightbox a:focus-visible{outline:2px solid #6aa48c;outline-offset:2px}
+  .essay-lightbox-bar button{flex-shrink:0}
+</style>

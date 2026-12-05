@@ -77,6 +77,34 @@ try {
     console.log('ESSAY LEAD ALIGNMENT',width,centered?'PASS':'FAIL',JSON.stringify(geometry));
     await page.close();
   }
+
+  // Both the native Markdown schematic and photographs must open in place.
+  for(const width of [390,1280]){
+    const page=await browser.newPage();
+    await page.setViewport({width,height:850,deviceScaleFactor:1,isMobile:width===390,hasTouch:width===390});
+    const pathname='/book/rokko-natural-ice/';
+    await page.goto(base+pathname,{waitUntil:'domcontentloaded',timeout:45000});
+    for(const selector of ['.book-hero-photo img','.markdown-essay-body figure.atlas-explanatory-diagram img','.markdown-essay-body figure:not([class]) img']){
+      const image=await page.$(selector);
+      if(!image){errors.push({pathname,width,selector,reason:'image missing'});continue;}
+      await image.evaluate(el=>el.scrollIntoView({block:'center'}));
+      await image.click();
+      const opened=await page.waitForFunction(()=>document.querySelector('#essay-image-lightbox')?.open===true,{timeout:5000}).then(()=>true).catch(()=>false);
+      if(!opened){errors.push({pathname,width,selector,reason:'image did not open'});continue;}
+      const valid=await page.evaluate(()=>{
+        const dialog=document.querySelector('#essay-image-lightbox');
+        const img=dialog.querySelector('[data-image-preview]');
+        return !!img.getAttribute('src') && !!dialog.querySelector('[data-image-original]').href;
+      });
+      if(!valid)errors.push({pathname,width,selector,reason:'lightbox source missing'});
+      await page.click('[data-image-zoom]');
+      if(!await page.$eval('[data-image-view]',el=>el.classList.contains('is-zoomed')))errors.push({pathname,width,selector,reason:'extra zoom failed'});
+      await page.click('[data-image-close]');
+      if(await page.$eval('#essay-image-lightbox',el=>el.open))errors.push({pathname,width,selector,reason:'lightbox did not close'});
+      console.log('ESSAY IMAGE ZOOM',width,selector,valid?'PASS':'FAIL');
+    }
+    await page.close();
+  }
 } finally {await browser.close();}
 if(errors.length){console.error('Mobile navigation failures',JSON.stringify(errors));process.exitCode=1;}
 else console.log('Mobile navigation: 5 routes and homepage search passed.');
