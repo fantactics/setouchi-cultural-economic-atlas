@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 688" role="img" aria-labelledby="title desc">
 <title id="title">鹿忍の旧塩田跡地に水がたまる仕組み</title><desc id="desc">SETOUCHI ATLAS独自の推定。直接降雨と蒸発、停止した排水ポンプ、後背地の表流水と地下水、海水の浸透という未確認の経路を描いた模式図。距離や水位は実測ではない。</desc>
 <defs><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#20738e"/></marker><marker id="green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#55784c"/></marker><marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#67736e"/></marker></defs>
 <rect width="1120" height="600" rx="18" fill="#f8f8f1"/>
@@ -29,4 +29,6 @@
 <text x="726" y="196" font-size="22" font-weight="bold" fill="#9e4435">排水ポンプ停止</text>
 <g font-size="19"><path d="M45 511h54" stroke="#20738e" stroke-width="3" marker-end="url(#blue)"/><text x="114" y="517">降雨・蒸発</text><path d="M320 511h54" stroke="#55784c" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#green)"/><text x="391" y="517">推定流入経路（未確認）</text><path d="M730 511h54" stroke="#67736e" stroke-width="3" stroke-dasharray="8 6"/><text x="797" y="517">停止した排水経路</text></g>
 <text x="44" y="565" font-size="17" fill="#62716b">※ 距離・標高・水位・施設配置は実測ではない。流入量や個別の水路接続は未確認。</text>
-</g></svg>
+</g>
+<g id="atlas-diagram-credit"><rect x="0" y="600" width="1120" height="88" fill="#f7f6ef"/><path d="M28 608H1092" stroke="#c7cfc4"/><text x="28" y="630" style="font-family:sans-serif;font-size:18px;font-weight:700;fill:#344f45">SETOUCHI ATLAS 独自の推定模式図</text><text x="28" y="652" style="font-family:sans-serif;font-size:16px;font-weight:400;fill:#52665a">出典：瀬戸内市内水ハザードマップ・市議会資料、錦海塩田跡地活用基本構想、湿地再生報告（本文資料7〜10）</text><text x="28" y="674" style="font-family:sans-serif;font-size:16px;font-weight:400;fill:#52665a">注：破線は未確認の流入経路。距離・標高・水位・施設位置は実測ではない。</text></g>
+</svg>
