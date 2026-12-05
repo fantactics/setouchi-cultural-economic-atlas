@@ -5,13 +5,13 @@ title: "讃岐富士は、崩れることで美しい形を保つ"
 subtitle: "讃岐富士のなめらかな山容を支える侵食と堆積"
 cities: ["飯野山","丸亀","坂出","屋島","女木島"]
 primaryPlaces: [{"id":"iinoyama","name":"飯野山（讃岐富士）","prefecture":"香川県","group":"shikoku","lat":34.2744,"lon":133.8459,"aliases":["飯野山","讃岐富士"],"subtitle":"讃岐平野に浮かぶおむすび山。","photoEssay":"sanuki-plain-islands"},"takamatsu"]
-keywords: ["讃岐富士","飯野山","安山岩","花崗岩","差別侵食","崩積土","火山岩頸","メサ","ビュート","寺勾配","女木島","一日一石運動","登山道"]
+keywords: ["讃岐富士","飯野山","安山岩","花崗岩","差別侵食","崩積土","火山岩頸","メサ","ビュート","寺勾配","讃岐七富士","凝灰岩","地すべり","女木島","一日一石運動","登山道"]
 heroPhoto: {"imageUrl":"https://commons.wikimedia.org/wiki/Special:FilePath/Mt.Iino.jpg?width=1400","title":"北北西から望む飯野山","alt":"北北西から望む飯野山","caption":"北北西から望む飯野山（表示枠に応じてトリミング）","kind":"photo","author":"Captain76","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","sourcePage":"https://commons.wikimedia.org/wiki/File:Mt.Iino.jpg"}
 lead: "深い谷が少ない讃岐富士。その美しい輪郭を保つのは、山頂から崩れ落ちる岩塊かもしれない。地形の維持から登山者による一日一石運動までをたどる。"
 narrativeMode: "sketch"
-provisionalConclusion: "長谷川修一氏のモデルでは、安山岩由来の崩積土が谷の成長を妨げる。"
+provisionalConclusion: "長谷川修一氏のモデルでは、安山岩由来の崩積土が谷の成長を妨げる。讃岐七富士の比較では、岩石の配置や凝灰岩層の有無による崩壊様式の違いも山容に関係すると考えられる。"
 openQuestions: ["崩積土の供給速度と侵食速度の定量比較","少雨・集水面積の寄与"]
-sources: [{"id":1,"title":"長谷川修一「屋島のメサはどのようにしてできたのか？」（2013年、特に1・10–11頁）","publisher":"高松市・香川大学","url":"https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/kako/kako.files/20736_L87_2-1.pdf"},{"id":2,"title":"県民に親しまれる飯野山での取組について（『林野』2022年8月号、16–17頁）","publisher":"林野庁・香川森林管理事務所","url":"https://www.rinya.maff.go.jp/j/kouhou/kouhousitu/jouhoushi/attach/pdf/0408-9.pdf"}]
+sources: [{"id":1,"title":"長谷川修一「屋島のメサはどのようにしてできたのか？」（2013年、特に1・10–11頁）","publisher":"高松市・香川大学","url":"https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/kako/kako.files/20736_L87_2-1.pdf"},{"id":2,"title":"県民に親しまれる飯野山での取組について（『林野』2022年8月号、16–17頁）","publisher":"林野庁・香川森林管理事務所","url":"https://www.rinya.maff.go.jp/j/kouhou/kouhousitu/jouhoushi/attach/pdf/0408-9.pdf"},{"id":3,"title":"長谷川修一・鶴田聖子・三野愛香・山中稔「讃岐七富士になる山とならない山」（2005年）","publisher":"日本応用地質学会中国四国支部","url":"https://www.jseg.or.jp/chushikoku/wp-jseg/wp-content/uploads/2023/02/1715.pdf"},{"id":4,"title":"上田夏生学長と地質博士 長谷川修一特任教授の特別対談","publisher":"香川大学","url":"https://www.kagawa-u.ac.jp/information/public/kagaado/33448/33405/"}]
 researchLinks: [{"label":"連作 第1篇｜讃岐平野には、海に浮かばなかった島々がある","href":"/setouchi-cultural-economic-atlas/book/sanuki-plain-islands/"},{"label":"サヌカイトの音風景","href":"/setouchi-cultural-economic-atlas/book/sanukite-stone-soundscape/"}]
 migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"}
 ---
@@ -87,6 +87,22 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 この地質構造が、円錐形の山容を長期にわたって保つうえで重要な役割を果たしていると考えられている。 [1](#source-1)
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-volcanic-remnants.svg" alt="メサ・ビュート・火山岩頸の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の分類と解釈による模式図。実際の地質断面ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の模式図。</strong> 出典：<a href="#source-1">[1]</a>。</span></figcaption></figure>
+
+## 讃岐七富士の地質と、凝灰岩の有無
+
+では、讃岐のおむすび山には、どれも飯野山のように硬い安山岩の芯があるのだろうか。
+
+長谷川氏らが2005年に発表した讃岐七富士の調査によると、爺神山（高瀬富士）や江甫草山（有明富士）では、安山岩が花崗岩の中に入り込んだ貫入構造が認められる。一方、白山（東讃富士）ではデイサイト、堤山（羽床富士）では流紋岩が花崗岩を覆っている。似た山容でも、岩石の種類や内部の構造は異なる。 [3](#source-3)
+
+もっとも、飯野山についても、2005年の調査では安山岩が花崗岩を覆う構造が推定されていた。長谷川氏は2013年の講演やその後の香川大学の対談では、安山岩が中心部に残る火山岩頸として説明している。 [1](#source-1) [3](#source-3) [4](#source-4)
+
+同じ調査で、さらに面白い共通点が見つかっている。七富士のうち六ツ目山を除く六山では、火山岩と花崗岩の境界に凝灰岩が確認されていない。凝灰岩とは、火山灰などが堆積して固まった岩石である。
+
+坂出の金山や高松の日山では、硬い火山岩の下にある凝灰岩の層やその境界がすべり面となり、山体の一部が大きく崩れている。こうした地すべりが起きると、山は一方に偏って削られ、整った円錐形になりにくい。
+
+長谷川氏らは、すべり面となりやすい凝灰岩層がなければ、表層崩壊や落石などによって斜面が比較的均等に削られていくと考えている。 [3](#source-3)
+
+おむすび山の美しさは、硬い岩石が残ることだけでなく、山がどのように崩れるかにも関係しているのである。
 
 ## 女木島に見る、安山岩の分布と山容の違い
 
