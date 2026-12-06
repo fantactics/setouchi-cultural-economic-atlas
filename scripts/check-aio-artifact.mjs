@@ -47,7 +47,11 @@ for(const key of process.argv.slice(2).length?process.argv.slice(2):Object.keys(
   const rssUrls=[...feed.matchAll(/<guid isPermaLink="true">([^<]+)<\/guid>/g)].map(m=>m[1]);
   assert.ok(rssUrls.length>0 && rssUrls.length<=20 && rssUrls.every(url=>pageUrls.includes(url)),key+' RSS contains missing or noncanonical articles');
   const pageXml=index.includes('<sitemapindex')?locs(index).map(url=>read(root,new URL(url).pathname.slice(1))).join(''):index;
-  const modifications=new Map([...pageXml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>\s*<\/url>/g)].map(m=>[m[1],m[2]]));
+  const modifications=new Map([...pageXml.matchAll(/<url>([\s\S]*?)<\/url>/g)].flatMap(m=>{
+    const url=m[1].match(/<loc>\s*([^<]+?)\s*<\/loc>/)?.[1];
+    const date=m[1].match(/<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/)?.[1];
+    return url && date ? [[url,date]] : [];
+  }));
   assert.ok(rssUrls.every(url=>modifications.has(url)),key+' RSS dates must agree with sitemap');
   let count=0;
   for(const dir of readdirSync(path.join(root,'book'),{withFileTypes:true})){
