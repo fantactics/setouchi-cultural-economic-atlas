@@ -1,5 +1,9 @@
 // Shared public Article metadata, derived from the same data as the visible essay.
 // Do not infer a byline from the publisher or dates from the build clock.
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+let sourceRevisions={};
+try{sourceRevisions=JSON.parse(readFileSync(resolve(process.cwd(),'.atlas-essay-revisions.json'),'utf8'));}catch{}
 const clean = value => typeof value === 'string' ? value.trim() : '';
 const unique = values => [...new Set((values || []).map(clean).filter(Boolean))];
 const httpUrl = value => {
@@ -16,10 +20,13 @@ export function editorialDate(value) {
 }
 export function essayDates(article) {
   const datePublished = editorialDate(article.datePublished);
-  const dateModified = editorialDate(article.dateModified);
-  if (datePublished && dateModified && dateModified < datePublished)
+  const explicitModified = editorialDate(article.dateModified);
+  const sourceModified = article.slug ? editorialDate(sourceRevisions[article.slug]) : undefined;
+  // Keep explicit editorial dates authoritative where later than source history.
+  const dateModified = [explicitModified,sourceModified].filter(Boolean).sort().at(-1);
+  if (datePublished && explicitModified && explicitModified < datePublished)
     throw new Error('Modified date precedes publication: ' + article.slug);
-  return { datePublished, dateModified };
+  return { datePublished, dateModified: datePublished && dateModified && dateModified < datePublished ? datePublished : dateModified };
 }
 export function articleMetadata({article, regions, naturalTags, cultureTags, sources}) {
   return {

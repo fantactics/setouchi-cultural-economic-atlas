@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { readdir, readFile, writeFile, mkdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
+import {publishEssayFeeds} from './publish-essay-feeds.mjs';
 
 const dist = path.resolve('dist');
 const domain = 'https://setouchi-atlas.pia2.org';
@@ -160,3 +161,5 @@ assert.ok(!sitemap.includes(legacyOrigin), 'Sitemap still points to old host');
 assert.ok(sitemapIndex.includes(domain + '/sitemap-0.xml'), 'Sitemap index points to old host');
 assert.ok((await stat(path.join(dist, 'setouchi-cultural-economic-atlas', 'book', 'hiketa-castle-port-town', 'index.html'))).isFile(), 'Missing old Hiketa URL redirect');
 console.log(`Custom domain artifact ready: ${rewritten} rewritten files; ${cssFiles.length} bundled CSS files; ${redirects} legacy-path redirects.`);
+
+publishEssayFeeds({root:dist,origin:domain,name:'SETOUCHI ATLAS',sitemapFile:'sitemap-0.xml'});

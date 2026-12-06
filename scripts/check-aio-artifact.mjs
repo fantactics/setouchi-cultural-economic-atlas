@@ -41,6 +41,14 @@ for(const key of process.argv.slice(2).length?process.argv.slice(2):Object.keys(
     return locs(read(root,new URL(url).pathname.slice(1)));
   }):locs(index);
   assert.ok(pageUrls.length>=minimum && pageUrls.every(url=>url.startsWith(origin+'/')),key+' wrong sitemap origin');
+  const feed=read(root,'rss.xml');
+  assert.match(feed,/<rss version="2\.0"/);
+  assert.ok(feed.includes(origin+'/rss.xml'),key+' RSS self URL missing');
+  const rssUrls=[...feed.matchAll(/<guid isPermaLink="true">([^<]+)<\/guid>/g)].map(m=>m[1]);
+  assert.ok(rssUrls.length>0 && rssUrls.length<=20 && rssUrls.every(url=>pageUrls.includes(url)),key+' RSS contains missing or noncanonical articles');
+  const pageXml=index.includes('<sitemapindex')?locs(index).map(url=>read(root,new URL(url).pathname.slice(1))).join(''):index;
+  const modifications=new Map([...pageXml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>\s*<\/url>/g)].map(m=>[m[1],m[2]]));
+  assert.ok(rssUrls.every(url=>modifications.has(url)),key+' RSS dates must agree with sitemap');
   let count=0;
   for(const dir of readdirSync(path.join(root,'book'),{withFileTypes:true})){
     if(!dir.isDirectory())continue;
@@ -68,6 +76,7 @@ for(const key of process.argv.slice(2).length?process.argv.slice(2):Object.keys(
     assert.ok(!JSON.stringify(schema).includes('https://fantactics.github.io/setouchi-cultural-economic-atlas/'));
     if(schema.citation)assert.ok(schema.citation.every(c=>c.name && /^https?:\/\//.test(c.url)));
     for(const field of ['datePublished','dateModified'])if(schema[field])assert.ok(html.includes('datetime="'+schema[field]+'"'),url+' missing visible date');
+    if(modifications.has(url))assert.equal(modifications.get(url),schema.dateModified || schema.datePublished,url+' sitemap and Article dates differ');
     count++;
   }
   assert.ok(count>=minimum,key+' insufficient Article metadata: '+count);

@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
+    "dev": "node scripts/generate-essay-revision-dates.mjs && astro dev",
+    "build": "node scripts/generate-essay-revision-dates.mjs && astro build",
     "preview": "astro preview",
     "lint:editorial": "node scripts/check-editorial-language.mjs",
     "lint:editorial:strict": "node scripts/check-editorial-language.mjs --strict"

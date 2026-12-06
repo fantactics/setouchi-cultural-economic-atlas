@@ -10,6 +10,7 @@
  */
 import { access, cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve, relative, join, extname } from 'node:path';
+import {publishEssayFeeds} from './publish-essay-feeds.mjs';
 
 const source = resolve('dist');
 const input = join(source, 'kii');
@@ -124,6 +125,7 @@ const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
   routes.map(url => '  <url><loc>' + url.replaceAll('&', '&amp;') + '</loc></url>').join('\n') +
   '\n</urlset>\n';
 await writeFile(join(output, 'sitemap.xml'), sitemap);
+publishEssayFeeds({root:output,origin,name:'KII ATLAS',sitemapFile:'sitemap.xml'});
 await writeFile(join(output, 'robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: ' + origin + '/sitemap.xml\n');
 await writeFile(join(output, '.nojekyll'), '');
 await writeFile(join(output, 'BUILD_INFO.txt'),

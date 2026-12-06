@@ -19,6 +19,7 @@ export const atlasSites = {
     footer: [
       { label: 'このサイトについて', path: 'about/' },
       { label: 'アクセス解析について', path: 'about/#analytics-privacy' },
+      { label: 'RSS購読', path: 'rss.xml' },
       { label: '図解で読み解く瀬戸内', path: 'diagrams/' },
       { label: '調査と研究ノート', path: 'chapters/' },
       { label: '地域アトラスをつくる', path: 'projects/' }
@@ -49,7 +50,8 @@ export const atlasSites = {
       { label: '文化・営みから', path: 'culture/' },
       { label: '図解で読み解く紀伊半島', path: 'diagrams/' },
       { label: 'このサイトについて', path: 'about/' },
-      { label: 'アクセス解析について', path: 'about/#analytics-privacy' }
+      { label: 'アクセス解析について', path: 'about/#analytics-privacy' },
+      { label: 'RSS購読', path: 'rss.xml' }
     ]
   }
 };
