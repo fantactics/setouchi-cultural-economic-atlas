@@ -49,6 +49,7 @@
       original.href=url;
       caption.textContent=img.closest('figure')?.querySelector('figcaption')?.textContent.trim() || img.alt || '';
       dialog.showModal();
+      if(img.closest('figure.atlas-explanatory-diagram,figure.kashino-water-diagram,figure.onomichi-section-diagram') || /\.svg$/i.test(new URL(url,location.href).pathname)) document.dispatchEvent(new CustomEvent('atlas:diagram',{detail:{name:'diagram_open',src:url,surface:'essay'}}));
       close.focus();
     };
     const candidates=article.querySelectorAll('figure img, .markdown-essay-body p > img:only-child');
@@ -114,6 +115,7 @@
         download.remove();
         window.setTimeout(()=>URL.revokeObjectURL(objectUrl),60000);
         status.textContent='PNG画像の保存を開始しました。';
+        if(previous?.closest('figure.atlas-explanatory-diagram,figure.kashino-water-diagram,figure.onomichi-section-diagram') || vector) document.dispatchEvent(new CustomEvent('atlas:diagram',{detail:{name:'diagram_png_save',src:url,surface:'essay'}}));
       }catch(error){
         if(isCurrent())status.textContent='PNG変換ができませんでした。外部画像の場合は配信元の制限があります。「画像を別タブで開く」から元画像をご利用ください。';
       }finally{

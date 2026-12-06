@@ -1,0 +1,93 @@
+---
+const {siteKey} = Astro.props;
+const streams = {
+  setouchi: {id:'G-Y6TQBJHQSJ',host:'setouchi-atlas.pia2.org'},
+  kii: {id:'G-6E9TH9GVET',host:'kii-atlas.pia2.org'}
+};
+const stream=streams[siteKey];
+---
+<script is:inline define:vars={{stream}}>
+  (() => {
+    // Do not count previews, legacy hosts, or the other ATLAS site.
+    if (!stream || location.hostname !== stream.host || window.__atlasAnalyticsReady) return;
+    window.__atlasAnalyticsReady = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){window.dataLayer.push(arguments);};
+    const gtag = window.gtag;
+    // Preserve ordinary acquisition parameters, but exclude internal search
+    // query strings and other unrecognized URL parameters.
+    const cleanLocation = (raw, keepCampaign=false) => {
+      if (!raw) return '';
+      try {
+        const url = new URL(raw,location.origin);
+        const safe = new URL(url.origin + url.pathname);
+        if (keepCampaign) for (const key of ['utm_source','utm_medium','utm_campaign','utm_id','utm_content','utm_term','gclid','dclid','gbraid','wbraid']) {
+          const value=url.searchParams.get(key);
+          if (value && value.length <= 100 && !value.includes('@')) safe.searchParams.set(key,value);
+        }
+        return safe.href;
+      } catch { return ''; }
+    };
+    const script=document.createElement('script');
+    script.async=true;
+    script.src='https://www.googletagmanager.com/gtag/js?id='+stream.id;
+    gtag('js',new Date());
+    gtag('config',stream.id,{
+      allow_google_signals:false,
+      allow_ad_personalization_signals:false,
+      page_location:cleanLocation(location.href,true),
+      page_referrer:cleanLocation(document.referrer)
+    });
+    document.head.appendChild(script);
+    const slugFrom = (href) => {
+      try {
+        const url=new URL(href,location.href);
+        if(url.origin!==location.origin)return '';
+        return url.pathname.match(/\/book\/([a-z0-9-]+)\/?$/)?.[1] || '';
+      } catch { return ''; }
+    };
+    const assetId=(src)=>{
+      try { return (new URL(src,location.href).pathname.split('/').pop() || '').replace(/\.[^.]+$/,'').slice(0,100); }
+      catch { return ''; }
+    };
+    const event=(name,params={})=>gtag('event',name,{...params,send_to:stream.id,essay_slug:slugFrom(location.href)});
+    // The components emit only when a diagram opens or a PNG download starts.
+    document.addEventListener('atlas:diagram',e=>{
+      const detail=e.detail || {};
+      if(!['diagram_open','diagram_png_save'].includes(detail.name))return;
+      const id=assetId(detail.src);
+      if(id)event(detail.name,{diagram_id:id,diagram_surface:detail.surface==='gallery'?'gallery':'essay'});
+    });
+    document.addEventListener('click',e=>{
+      const link=e.target instanceof Element ? e.target.closest('a[href]') : null;
+      if(!link)return;
+      const destination=slugFrom(link.href);
+      if(!destination || destination===slugFrom(location.href))return;
+      if(link.matches('.atlas-search-result,.atlas-region-search-result')) {
+        event('atlas_search_result_click',{destination_slug:destination});
+      } else if(link.matches('.reader-related-card') || link.closest('article.book-article,article.atlas-shared-essay')) {
+        event('related_essay_click',{destination_slug:destination});
+      } else if(link.matches('.gallery-essay-link')) {
+        event('diagram_essay_click',{destination_slug:destination,diagram_id:link.closest('.gallery-card')?.id || ''});
+      }
+    });
+    // Record completed search interactions after a pause, not each keystroke.
+    // Never include the reader's free-text query in custom event parameters.
+    const timers=new WeakMap(),lastValue=new WeakMap();
+    document.addEventListener('input',e=>{
+      const input=e.target;
+      if(!(input instanceof HTMLInputElement) || input.type!=='search' || !input.closest('[data-atlas-search],[data-atlas-region-search]'))return;
+      clearTimeout(timers.get(input));
+      if(!input.value.trim()){lastValue.delete(input);return;}
+      if(e.isComposing)return;
+      timers.set(input,setTimeout(()=>{
+        const value=input.value.trim();
+        if(!value || value===lastValue.get(input))return;
+        lastValue.set(input,value);
+        const root=input.closest('[data-atlas-search],[data-atlas-region-search]');
+        const count=root?.querySelectorAll('.atlas-search-result,.atlas-region-search-result').length || 0;
+        event('atlas_search',{result_count:count});
+      },1000));
+    });
+  })();
+</script>

@@ -93,6 +93,7 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
           original.href = link.href;
           status.textContent = '';
           dialog.showModal();
+          document.dispatchEvent(new CustomEvent('atlas:diagram',{detail:{name:'diagram_open',src:link.href,surface:'gallery'}}));
           close?.focus();
         });
       });
@@ -146,6 +147,7 @@ const essayHref=(item)=>base+'book/'+item.slug+'/';
           // Give mobile browsers time to consume the object URL.
           window.setTimeout(() => URL.revokeObjectURL(url), 60000);
           status.textContent = 'PNG画像の保存を開始しました';
+          document.dispatchEvent(new CustomEvent('atlas:diagram',{detail:{name:'diagram_png_save',src:sourceUrl,surface:'gallery'}}));
         } catch {
           if (dialog.open && original.href === sourceUrl) status.textContent = 'PNG画像を保存できませんでした。元画像を開いてご利用ください。';
         } finally {

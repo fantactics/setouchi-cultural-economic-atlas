@@ -32,6 +32,8 @@ jobs:
         run: node scripts/check-atlas-original-photos.mjs
       - name: Build
         run: npm run build
+      - name: Validate ATLAS analytics streams and event hooks
+        run: node scripts/check-atlas-analytics.mjs
       - name: Validate published essay routes, collection and internal links
         run: node scripts/check-published-links.mjs
       - name: Verify living research notebook coverage and writing references

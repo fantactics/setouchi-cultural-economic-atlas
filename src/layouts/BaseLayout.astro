@@ -2,6 +2,7 @@
 import { enrichArticleSchema } from '../data/articleMetadata.js';
 import NaturalSystemEnhancer from '../components/NaturalSystemEnhancer.astro';
 import { atlasSites, atlasHref } from '../config/atlasSites.js';
+import AtlasAnalytics from '../components/AtlasAnalytics.astro';
 import EssayResearchSynthesis from '../components/EssayResearchSynthesis.astro';
 import ResearchRelatedData from '../components/ResearchRelatedData.astro';
 import ResearchNoteOverview from '../components/ResearchNoteOverview.astro';
@@ -156,6 +157,7 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
 
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g,'\\u003c')} />
     <title>{pageTitle}</title>
+    <AtlasAnalytics siteKey={siteKey} />
   </head>
   <body class:list={[`page-type-${pageType}`,`atlas-theme-${atlasSite.theme}`,isResearchDetail&&'research-detail-page']} data-page-type={pageType}>
     <header class="site-header">
