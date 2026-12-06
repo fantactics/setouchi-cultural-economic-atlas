@@ -44,6 +44,8 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'setouchi-tidal-power':['sea','industry','ports'],
+  'setouchi-tidal-ai-data-centers':['industry','sea'],
   'izumi-sanuki-mountain-chain':['sea','townscape'],
   'takahachi-wind-cave-silkworms':['agriculture','industry'],
   'rokko-natural-ice':['industry','food','tourism'],

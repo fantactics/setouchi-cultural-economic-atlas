@@ -80,4 +80,4 @@ editorialPhotoPlacements:
 
 港の雁木から路地へ上がると、格子戸の脇にエアコンの室外機が置かれた家もある。1829年の波止と1907年の改修で船を迎えようとした町は、1994年には町並みを保存する場所になった。船宿だった建物のそばで、今も暮らしが続いている。 [1](#source-1) [4](#source-4) [5](#source-5) [6](#source-6)
 
-
+帆船が潮を待った時代から、AIが潮を待つかもしれない時代へ。関連エッセイ：[瀬戸内海の潮で、AIを動かす日](/setouchi-cultural-economic-atlas/book/setouchi-tidal-ai-data-centers/)。

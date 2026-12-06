@@ -183,6 +183,7 @@ export const diagramGroups = [
     "name": "潮流・海底地形・生き物",
     "intro": "潮の向きや速さがつくる海の風景と、そこでの営み。",
     "items": [
+{"id":"tidal-peak-times","file":"editorial/tidal-peak-times.svg","slug":"setouchi-tidal-power","place":"速吸瀬戸・備讃瀬戸・来島海峡","title":"海峡ごとに異なる最強流の時刻","description":"2026年12月25日午前の潮流推算を比較。","note":"実測・発電出力ではない。","width":1120,"height":688,"sourceRefs":[5],"sourceRelation":"関連資料"},
       {
         "id": "whirlpools",
         "file": "editorial/naruto-whirlpool-seafloor.svg",
@@ -229,6 +230,9 @@ export const diagramGroups = [
     "name": "森林・農業・産業連関",
     "intro": "自然条件が仕事を育み、人の仕事が自然や土地利用を変える。",
     "items": [
+{"id":"tidal-dc-energy","file":"editorial/tidal-dc-energy.svg","slug":"setouchi-tidal-ai-data-centers","place":"瀬戸内海","title":"潮流発電とデータセンターの年間電力量","description":"設備利用率30％で20基を仮定。","note":"年間電力量の試算。","width":1120,"height":688,"sourceRefs":[5,8],"sourceRelation":"関連資料"},
+{"id":"ai-waits-for-tide","file":"editorial/ai-waits-for-tide.svg","slug":"setouchi-tidal-ai-data-centers","place":"瀬戸内海","title":"AIも潮を待つ","description":"潮流に合わせて計算処理の時刻を選ぶ構想。","note":"実測・実際の出力ではない。","width":1120,"height":688,"sourceRefs":[6],"sourceRelation":"関連資料"},
+{"id":"tidal-dc-heat-cycle","file":"editorial/tidal-dc-heat-cycle.svg","slug":"setouchi-tidal-ai-data-centers","place":"瀬戸内海","title":"海を三度使う","description":"発電、冷却、排熱を結ぶ。","note":"地域産業の概念図。","width":1120,"height":688,"sourceRefs":[7,8],"sourceRelation":"関連資料"},
 
   {
     "id": "takahachi-silk-chain",

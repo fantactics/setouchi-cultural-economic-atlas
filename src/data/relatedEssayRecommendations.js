@@ -4,6 +4,9 @@ import { getNaturalConditionTags } from './naturalEnvironmentTags.js';
 import { getCultureTags } from './cultureTraditionTags.js';
 // Explicit connections outrank broad theme similarity; no research notes are included.
 const curated = {
+  'kurushima-tides-and-navigation':['setouchi-tidal-ai-data-centers','setouchi-tidal-power'],
+  'setouchi-tidal-power':['setouchi-tidal-ai-data-centers','kurushima-tides-and-navigation','jinori-okinori-navigation-system'],
+  'setouchi-tidal-ai-data-centers':['mitarai-economy-of-waiting','setouchi-tidal-power','kada-steel-data-center-transition'],
   'miyajima-visitor-tax':['iwakuni-river-city','miyajima-sewage-and-sacred-landscape','akitsu-saijo-soft-water-sake'],
   'granite-soils-peach-olive':['shodoshima-open-island','salt-fuel-pine-forests','mikan-slope-and-varieties'],
   'salt-fields-fuel-supply-landscape':['salt-fuel-pine-forests','takehara-salt-capital-to-townscape','ako-after-salt-fields'],
@@ -23,11 +26,11 @@ const curated = {
   'mikan-slope-and-varieties':['citrus-pomace-cascade','tatara-bridge-citrus-seasons','fish-waste-to-feed-and-citrus'],
   'fish-waste-to-feed-and-citrus':['citrus-pomace-cascade','mikan-slope-and-varieties','oyster-shells-after-the-meal'],
   'ports-that-needed-waiting':['tomo-two-act-tidal-port','mitarai-economy-of-waiting','jinori-okinori-navigation-system'],
-  'mitarai-economy-of-waiting':['jinori-okinori-navigation-system','gangi-tide-port-functions','ports-that-needed-waiting'],
+  'mitarai-economy-of-waiting':['setouchi-tidal-ai-data-centers','jinori-okinori-navigation-system','gangi-tide-port-functions','ports-that-needed-waiting'],
   'faith-as-transport-map':['gangi-tide-port-functions','mitarai-economy-of-waiting','ports-that-needed-waiting'],
-  'tomo-two-act-tidal-port':['gangi-tide-port-functions','ports-that-needed-waiting','jinori-okinori-navigation-system'],
+  'tomo-two-act-tidal-port':['setouchi-tidal-ai-data-centers','gangi-tide-port-functions','ports-that-needed-waiting','jinori-okinori-navigation-system'],
   'gangi-tide-port-functions':['tomo-two-act-tidal-port','mitarai-economy-of-waiting','faith-as-transport-map'],
-  'jinori-okinori-navigation-system':['mitarai-economy-of-waiting','tomo-two-act-tidal-port','ports-that-needed-waiting'],
+  'jinori-okinori-navigation-system':['setouchi-tidal-ai-data-centers','mitarai-economy-of-waiting','tomo-two-act-tidal-port','ports-that-needed-waiting'],
   'shimotsui-tako-meshi':['tai-meshi-two-seas','setouchi-sushi-not-nigiri','setouchi-shrimp-middle-layer'],
   'takehara-salt-capital-to-townscape':['yanai-trade-profit-to-whitewalls','onomichi-capital-to-culture-and-ships'],
   'yanai-trade-profit-to-whitewalls':['takehara-salt-capital-to-townscape','mitarai-economy-of-waiting','iwakuni-river-city'],

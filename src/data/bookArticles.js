@@ -11066,7 +11066,632 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "setouchi-tidal-power",
+  "part": "産業は、紡がれる",
+  "title": "潮を読んで船を走らせた海で、今度は電気をつくる",
+  "subtitle": "瀬戸内海の多島海地形と潮流発電の可能性",
+  "cities": [
+    "今治",
+    "来島海峡",
+    "尾道",
+    "生口島",
+    "周防大島",
+    "大畠瀬戸"
+  ],
+  "keywords": [
+    "潮流",
+    "潮汐",
+    "潮流発電",
+    "海峡",
+    "多島海",
+    "来島海峡",
+    "大畠瀬戸",
+    "瀬戸田",
+    "橋脚",
+    "再生可能エネルギー"
+  ],
+  "heroPhotoId": "photo-imabari-kurushima",
+  "lead": "来島海峡の海面には、川のように速い潮が流れる。かつて船を動かした潮を、今度は電気に変える。40年以上にわたる実験と、海峡ごとの潮の時間差をたどる。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "多島海の狭窄部に強い潮流が集中し、発電適地となり得る。潮流の位相差の利用は出力平準化の仮説であり、年間の実用性は未検証。",
+  "openQuestions": [
+    "年間の潮流推算と発電機出力曲線を組み合わせた平準化効果",
+    "航路・漁業・生態系に配慮した設置可能量"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "来島海峡航路 航行環境の現状把握",
+      "publisher": "国土交通省",
+      "url": "https://www.pa.skr.mlit.go.jp/general/image/policy/kurushima/report_1.pdf"
+    },
+    {
+      "id": 2,
+      "title": "潮流発電装置",
+      "publisher": "日本大学",
+      "url": "https://www.tech.cst.nihon-u.ac.jp/index.php/cstm/cstm08"
+    },
+    {
+      "id": 3,
+      "title": "橋脚利用式潮流発電に関する研究",
+      "publisher": "土木学会",
+      "url": "https://www.jstage.jst.go.jp/article/kaigan/73/2/73_I_1447/_article/-char/ja"
+    },
+    {
+      "id": 4,
+      "title": "潮流発電機の開発・瀬戸田港実証",
+      "publisher": "SETO iS POWER株式会社",
+      "url": "https://www.is-power.jp/"
+    },
+    {
+      "id": 5,
+      "title": "2026年潮流推算",
+      "publisher": "第六管区海上保安本部",
+      "url": "https://www1.kaiho.mlit.go.jp/KAN6/2_kaisyo_new/tidal-current/tidalc_forecast.html"
+    },
+    {
+      "id": 6,
+      "title": "海流・潮流・潮汐発電の動向（2025年10月29日、p.6）",
+      "publisher": "内閣府公開資料・石垣衛",
+      "url": "https://www8.cao.go.jp/ocean/policies/sanngyo_pf/sanngyo_pf_10/pdf/shiryo2_2_3.pdf"
+    },
+    {
+      "id": 7,
+      "title": "潮流発電による地域の脱炭素化モデル構築事業",
+      "publisher": "環境省",
+      "url": "https://www.env.go.jp/press/press_04969.html"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "連作第2篇｜瀬戸内海の潮で、AIを動かす日",
+      "href": "/setouchi-cultural-economic-atlas/book/setouchi-tidal-ai-data-centers/"
+    },
+    {
+      "label": "来島海峡の航法",
+      "href": "/setouchi-cultural-economic-atlas/book/kurushima-tides-and-navigation/"
+    },
+    {
+      "label": "地乗りと沖乗り",
+      "href": "/setouchi-cultural-economic-atlas/book/jinori-okinori-navigation-system/"
+    },
+    {
+      "label": "御手洗の潮待ち",
+      "href": "/setouchi-cultural-economic-atlas/book/mitarai-economy-of-waiting/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "海水が川のように流れる海",
+      "paragraphs": [
+        {
+          "text": "来島海峡を眺めていると、海を見ているのか、川を見ているのかわからなくなることがある。海面には筋が走り、渦が生まれ、島の岬を回り込むように海水が流れていく。",
+          "refs": []
+        },
+        {
+          "text": "大潮の来島海峡では、潮流が時速18km前後にも達する。自転車で走るほどの速さで、膨大な量の海水が移動しているのである。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "この流れで水車を回せば、相当な電気がつくれるのではないか。",
+          "refs": []
+        },
+        {
+          "text": "水は空気の約800倍の密度を持つ。しかも一定の面積を通過する流れの運動エネルギーは、流速の3乗に比例する。流速が2倍になれば、エネルギーの通過量は8倍になる。実際の発電出力は機械の効率や定格出力にも左右される。",
+          "refs": []
+        },
+        {
+          "text": "瀬戸内海には、島と島の間に海水の流れが集中する場所が数多くある。多島海という地形そのものが、潮流エネルギーを利用するうえで好都合なのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "世界に先駆けた来島海峡",
+      "paragraphs": [
+        {
+          "text": "実はこの発想は、決して新しいものではない。",
+          "refs": []
+        },
+        {
+          "text": "1983年、日本大学の研究グループが愛媛県今治市の来島海峡で、世界初とされる潮流発電実験に成功している。1986年には3号機を海底に固定し、1989年1月に引き上げるまで自動運転を行った。瀬戸内海は、潮流発電の黎明期を担った海だったのである。",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "それから40年以上が経過した。太陽光発電や風力発電が各地に普及する一方で、瀬戸内海の潮流はいまだほとんど発電に利用されていない。",
+          "refs": []
+        },
+        {
+          "text": "海底に発電機を設置するには、大がかりな工事が必要となる。海水による腐食や生物の付着にも対処しなければならない。故障しても陸上の機械のように簡単には修理できない。",
+          "refs": []
+        },
+        {
+          "text": "発電に適した強い潮流そのものが、発電機の設置と維持管理を難しくしているのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "すでに海峡には橋が架かっている",
+      "paragraphs": [
+        {
+          "text": "ところが瀬戸内海を見渡すと、潮流の速い海峡に、すでに巨大な構造物が建設されていることに気づく。",
+          "refs": []
+        },
+        {
+          "text": "橋脚である。",
+          "refs": []
+        },
+        {
+          "text": "山口県の大畠瀬戸に架かる大島大橋では、橋脚を利用した潮流発電の研究が行われてきた。新たに海底へ支持構造物を設置する必要がなくなれば、発電コストを削減できる可能性がある。",
+          "refs": []
+        },
+        {
+          "text": "もっとも、橋脚の背後には複雑な流れが生じるため、発電機をどこに配置するかにも工夫が必要となる。構造安全性や橋の維持管理との両立も不可欠だ。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "島々をつなぐためにつくられた構造物が、将来はエネルギーを取り出すための構造物にもなるかもしれない。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "自動車の技術で、海の発電機をつくる",
+      "paragraphs": [
+        {
+          "text": "さらに面白い動きが広島県呉市で始まっている。",
+          "refs": []
+        },
+        {
+          "text": "2024年に設立されたSETO iS POWER株式会社は、瀬戸内海で利用するための小型・軽量の潮流発電機を開発している。同社が掲げる考え方は、広島を代表するスポーツカー、マツダ・ロードスターにも通じる小型・軽量・手頃な価格という発想である。",
+          "refs": []
+        },
+        {
+          "text": "目指すのは直径2m程度、最大出力約5kWの発電機だ。橋脚や桟橋、防波堤などへの設置も想定している。",
+          "refs": []
+        },
+        {
+          "text": "2026年9月、尾道市の瀬戸田港で、ハーフサイズの発電機による実海域実証実験に成功したと同社は発表している。実用サイズでの長期運転や経済性の検証はこれからだ。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "巨大な発電機を少数設置するのではなく、小さな発電機を各地に設置する。漁業や海運業が盛んな瀬戸内海では、こちらの方が地域に適した発電方式となる可能性もある。",
+          "refs": []
+        },
+        {
+          "text": "自動車産業を育てた広島の技術が、今度は瀬戸内海の潮を電気に変えようとしているのが面白い。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "一つの海峡で潮が止まっても、別の海峡では流れている",
+      "paragraphs": [
+        {
+          "text": "潮流発電には弱点がある。潮の向きが変わる前後には流れが弱くなり、発電量が減ってしまうことである。",
+          "refs": []
+        },
+        {
+          "text": "しかし、瀬戸内海のすべての海峡で同時に潮が止まるわけではない。",
+          "refs": []
+        },
+        {
+          "text": "瀬戸内海の潮汐は主に東の紀伊水道と西の豊後水道から伝わってくる。そこに複雑な海底地形と島々の配置が加わり、海峡ごとに潮流の強まる時刻が異なる。",
+          "refs": []
+        },
+        {
+          "text": "実際に海上保安庁の2026年12月25日午前の潮流推算値を比較すると、速吸瀬戸では7時44分に5.7ノット、備讃瀬戸では8時32分に3.2ノット、来島海峡では9時10分に9.6ノットの最強流が予想されている。速吸瀬戸と来島海峡では1時間26分の差がある。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "複数の海峡に発電機を分散して設置すれば、発電量が落ち込む時間帯を互いに補える可能性がある。ただし一日の推算例だけでは、年間の平準化効果を判断できない。大潮・小潮、発電機の特性、送電網も含めて検証する必要がある。",
+          "refs": []
+        },
+        {
+          "text": "発電所を一つずつ評価するのではなく、瀬戸内海全体を一つの発電システムとして考える。",
+          "refs": []
+        },
+        {
+          "text": "そうすると、島と海峡が多いという地理的特徴に、もう一つの価値が見えてくる。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "どれほどの電気がつくれるのか",
+      "paragraphs": [
+        {
+          "text": "2025年に内閣府の会合で報告された推計によれば、芸予諸島から防予諸島にかけての瀬戸内海西部だけでも、最大で年間約6億4,000万kWh（640GWh）の発電可能性がある。約18万世帯の年間電力使用量に相当するという。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "もちろん、このすべてを事業化できるわけではない。航路や漁場として利用されている海域も多く、設置費用や送電費用を考えなければならない。発電装置の立地条件で推計値も大きく変わる。",
+          "refs": []
+        },
+        {
+          "text": "それでも、地域の電源として無視できない規模である。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海の流れは誰のものか",
+      "paragraphs": [
+        {
+          "text": "潮流は発電のために存在しているわけではない。",
+          "refs": []
+        },
+        {
+          "text": "瀬戸内海の海水をかき混ぜ、酸素や栄養分を運び、魚介類の幼生を移動させ、外海との海水交換にも関わっている。",
+          "refs": []
+        },
+        {
+          "text": "発電機を大量に設置して潮流からエネルギーを取り出せば、海の環境そのものに影響を与える可能性もある。",
+          "refs": []
+        },
+        {
+          "text": "航海や漁業を妨げず、海の生態系を損なわず、どこまで電気を取り出せるのか。発電技術だけでなく、海という共有資源の利用方法も考えなければならない。",
+          "refs": []
+        },
+        {
+          "text": "かつて瀬戸内海の人々は、潮の流れを読み、逆らわずに船を走らせる技術を磨いてきた。",
+          "refs": []
+        },
+        {
+          "text": "今度は潮の流れを読みながら電気をつくる。",
+          "refs": []
+        },
+        {
+          "text": "新しい技術を使っていても、その根底にあるのは、この海で長く培われてきた自然との付き合い方なのかもしれない。",
+          "refs": []
+        },
+        {
+          "text": "連作第2篇：瀬戸内海の潮で、AIを動かす日。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+},{
+  "slug": "setouchi-tidal-ai-data-centers",
+  "part": "産業は、紡がれる",
+  "title": "瀬戸内海の潮で、AIを動かす日",
+  "subtitle": "潮流発電とデータセンターが変える産業立地",
+  "cities": [
+    "坂出",
+    "瀬居島",
+    "加太",
+    "今治",
+    "来島海峡"
+  ],
+  "keywords": [
+    "潮流",
+    "潮汐",
+    "海峡",
+    "データセンター",
+    "AI",
+    "GPU",
+    "再生可能エネルギー",
+    "海水冷却",
+    "排熱利用",
+    "坂出",
+    "加太",
+    "潮待ち"
+  ],
+  "heroPhotoId": "photo-sakaide-bannosu",
+  "lead": "かつて帆船は潮を待った。AIの計算も、電気が豊富になる潮時に合わせられるかもしれない。瀬戸内海の潮流発電、データセンター、冷却、排熱利用から、新しい産業立地を考える。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "潮流発電は予測可能な補助電源としてデータセンターと組み合わせられる可能性がある。計算時刻の調整、海水冷却、排熱利用は地域連携の構想で、坂出・加太の事業との具体的接続は未確認。",
+  "openQuestions": [
+    "潮流電源の価格、系統接続、発電量とGPU稼働率の経済性",
+    "夏季水温、取水・排水、排熱需要の条件"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Decarbonizing data centers with tidal power",
+      "publisher": "AECOM",
+      "url": "https://publications.aecom.com/sustainable-legacies/projects/decarbonizing-data-centers-with-tidal-power/"
+    },
+    {
+      "id": 2,
+      "title": "データセンター集積型のGX戦略地域への認定",
+      "publisher": "香川県",
+      "url": "https://www.pref.kagawa.lg.jp/kigyoritti/topics/2026gx02.html"
+    },
+    {
+      "id": 3,
+      "title": "坂出市にデータセンター開設へ（2026年11月20日）",
+      "publisher": "瀬戸内海放送",
+      "url": "https://news.ksb.co.jp/article/17067356"
+    },
+    {
+      "id": 4,
+      "title": "データセンター計画に関する県議会答弁",
+      "publisher": "和歌山県",
+      "url": "https://www.pref.wakayama.lg.jp/gijiroku/d00222251.html"
+    },
+    {
+      "id": 5,
+      "title": "潮流発電による地域の脱炭素化モデル構築事業",
+      "publisher": "環境省",
+      "url": "https://www.env.go.jp/press/press_04969.html"
+    },
+    {
+      "id": 6,
+      "title": "Optimize resource usage for sustainability",
+      "publisher": "Google Cloud",
+      "url": "https://docs.cloud.google.com/architecture/framework/sustainability/optimize-resource-usage"
+    },
+    {
+      "id": 7,
+      "title": "Hamina, Finland",
+      "publisher": "Google Data Centers",
+      "url": "https://www.datacenters.google/locations/hamina-finland/"
+    },
+    {
+      "id": 8,
+      "title": "海流・潮流・潮汐発電の動向",
+      "publisher": "内閣府公開資料・石垣衛",
+      "url": "https://www8.cao.go.jp/ocean/policies/sanngyo_pf/sanngyo_pf_10/pdf/shiryo2_2_3.pdf"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "連作第1篇｜潮を読んで船を走らせた海で、今度は電気をつくる",
+      "href": "/setouchi-cultural-economic-atlas/book/setouchi-tidal-power/"
+    },
+    {
+      "label": "帆船時代の潮待ち｜御手洗",
+      "href": "/setouchi-cultural-economic-atlas/book/mitarai-economy-of-waiting/"
+    },
+    {
+      "label": "地乗りと沖乗り",
+      "href": "/setouchi-cultural-economic-atlas/book/jinori-okinori-navigation-system/"
+    },
+    {
+      "label": "加太のデータセンター計画",
+      "href": "/setouchi-cultural-economic-atlas/book/kada-steel-data-center-transition/"
+    },
+    {
+      "label": "今治の造船業",
+      "href": "/setouchi-cultural-economic-atlas/book/imabari-why-shipbuilding/"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "電気を運ぶ代わりに、情報を運ぶ",
+      "paragraphs": [
+        {
+          "text": "瀬戸内海を旅していると、海岸沿いに巨大な工場が立ち並ぶ風景にしばしば出会う。",
+          "refs": []
+        },
+        {
+          "text": "製鉄所、石油化学工場、造船所、製紙工場。",
+          "refs": []
+        },
+        {
+          "text": "原材料や製品を船で大量に運ぶことができ、工業用地を確保しやすい。瀬戸内海の地理的条件は、近代の日本の産業立地に深く関わってきた。",
+          "refs": []
+        },
+        {
+          "text": "では、AIの時代にはどのような自然条件が産業立地を左右するのだろうか。",
+          "refs": []
+        },
+        {
+          "text": "AIを動かすデータセンターは、大量の電力を消費する。一方、その生産物である情報は、通信回線を通じて遠くまで運ぶことができる。",
+          "refs": []
+        },
+        {
+          "text": "電気を需要地へ運ぶだけでなく、電気のある場所に情報処理施設をつくるという選択肢があるのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "すでに英国では検討されていた",
+      "paragraphs": [
+        {
+          "text": "スコットランドの北端とオークニー諸島の間に、ペントランド海峡という潮流の速い海峡がある。ここではMeyGenという潮流発電事業が進められている。",
+          "refs": []
+        },
+        {
+          "text": "インフラコンサルティング会社AECOMは、この潮流発電所の電力を利用したデータセンターの事業可能性を紹介している。",
+          "refs": []
+        },
+        {
+          "text": "潮流発電による予測可能な電力、近隣の光ファイバー網、冷涼な気候。これらの条件を組み合わせ、不足する電力は既存の電力網から供給するという構想である。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "世界には、瀬戸内海と似た自然条件に新しい産業を結びつけようとする動きがすでにある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "坂出と加太に生まれる新しい電力需要",
+      "paragraphs": [
+        {
+          "text": "2026年9月、香川県はデータセンター集積型のGX戦略地域として認定された。同年11月20日には、坂出市の旧瀬居中学校にAI開発用のGPU専用データセンターを整備するため、事業者と県、市が立地協定を締結している。2027年11月の完成が予定されている。",
+          "refs": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "一方、和歌山市のコスモパーク加太では、2024年にGoogleの関連会社が約37haの土地を取得した。2026年の和歌山県議会では、必要な電力や冷却方法を含めてデータセンターの建設計画が検討されていることが説明されている。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "坂出の沖には備讃瀬戸があり、加太の沖には友ヶ島水道がある。",
+          "refs": []
+        },
+        {
+          "text": "どちらの事業にも潮流発電との連携計画は確認されていない。しかし、将来の電力需要と、まだ十分には利用されていない海洋エネルギー資源が近接しているのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "10MWのデータセンターを動かすには",
+      "paragraphs": [
+        {
+          "text": "2026年、九電みらいエナジーと四国電力は、長崎県五島列島の奈留瀬戸において、1,100kW級の海底固定型潮流発電機の長期信頼性を検証する共同事業に採択された。",
+          "refs": [
+            5,
+            8
+          ]
+        },
+        {
+          "text": "この規模の発電機を20基設置し、設備利用率を30％と仮定すると、年間約5,800万kWhの電気をつくることができる。施設全体の消費電力が常時10MWのデータセンターなら、年間需要8,760万kWhの約66％に相当する。",
+          "refs": []
+        },
+        {
+          "text": "潮流発電だけでデータセンターを24時間稼働させることは難しい。しかし、複数ある電源の一つとしてなら、十分に検討する価値がある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "AIも潮を待つ",
+      "paragraphs": [
+        {
+          "text": "潮流発電には、太陽光発電や風力発電とは異なる特徴がある。発電に適した時間帯を、何年も先まで予測できることである。",
+          "refs": []
+        },
+        {
+          "text": "一般的な電力需要は、発電量に関係なく発生する。家庭の照明をつけたい時刻も、工場で製品をつくらなければならない時刻も、潮の都合で決めるわけにはいかない。",
+          "refs": []
+        },
+        {
+          "text": "ところがデータセンターの仕事の中には、処理時刻を調整できるものもある。大量のデータ処理や、即時性を必要としない計算などである。実際、Google Cloudは時間を調整できる処理を再生可能エネルギーの豊富な時間帯に移す方法を紹介している。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "発電量の変動に合わせて電力を蓄えるだけでなく、電力のある時間帯に仕事を移す。ただし高価なGPUを遊休させるコストや処理期限との兼ね合いもある。",
+          "refs": []
+        },
+        {
+          "text": "かつて瀬戸内海の船乗りたちは、潮が変わるのを港で待った。御手洗では、そんな船を迎えることで町が育った。",
+          "refs": []
+        },
+        {
+          "text": "将来は瀬戸内海で稼働するAIも、仕事によっては潮を待つようになるのだろうか。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海を三度使う",
+      "paragraphs": [
+        {
+          "text": "データセンターは電力を消費すると同時に、熱を発生させる。その熱を取り除くためにもエネルギーが必要となる。",
+          "refs": []
+        },
+        {
+          "text": "フィンランドの港町ハミナでは、Googleが旧製紙工場を転用してデータセンターを運営している。バルト海の海水を冷却に使い、発生した熱を地域暖房にも活用する取り組みを進めている。",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "text": "瀬戸内海でも、同様の考え方を応用できるかもしれない。",
+          "refs": []
+        },
+        {
+          "text": "潮流から電気をつくり、海水で機器を冷却し、取り出した熱を陸上養殖や施設園芸、水産加工などに利用する。",
+          "refs": []
+        },
+        {
+          "text": "もっとも、瀬戸内海は夏になると海水温が高くなるため、北欧ほど冷却には適していない。排熱の利用にも、必要な温度への昇温や、熱を運ぶ設備が必要となる。加太の候補地は丘陵上にあるため、海水冷却には取水・送水の条件も検討しなければならない。",
+          "refs": []
+        },
+        {
+          "text": "それでも、電力と冷却と排熱利用を別々に考えるのではなく、一つの地域産業システムとして設計することには可能性がある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "造船の海が、エネルギーを生み出す海になる",
+      "paragraphs": [
+        {
+          "text": "潮流発電には、水中で長期間使用できる機械を製造する技術、腐食を防ぐ技術、大型の構造物を海上で運搬し、設置し、維持する技術が必要になる。",
+          "refs": []
+        },
+        {
+          "text": "考えてみれば、瀬戸内海沿岸には、これらに関連する技術を持つ造船業や舶用機器産業、海洋土木産業がすでに集積している。",
+          "refs": []
+        },
+        {
+          "text": "自然条件だけでなく、これまで自然条件に応答することで育ってきた産業技術もまた、新しい産業の立地条件になるのである。",
+          "refs": []
+        },
+        {
+          "text": "瀬戸内海の潮は、かつて船を走らせ、交易を発展させ、港町を繁栄させた。",
+          "refs": []
+        },
+        {
+          "text": "その海に架橋する技術が生まれ、その海で大型船を建造する技術が育った。",
+          "refs": []
+        },
+        {
+          "text": "そして今、その技術を使って潮の流れから電気をつくり、その電気でAIを動かす可能性が生まれている。",
+          "refs": []
+        },
+        {
+          "text": "海の流れは昔も今も変わらない。",
+          "refs": []
+        },
+        {
+          "text": "変わっていくのは、人間がその流れに見いだす価値である。",
+          "refs": []
+        },
+        {
+          "text": "連作第1篇：潮を読んで船を走らせた海で、今度は電気をつくる。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ]
+});
+
+export const storyOrder = ["setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
