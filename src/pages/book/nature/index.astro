@@ -6,6 +6,8 @@ import { applyEssayEditorialOverride } from '../../../data/essayEditorialOverrid
 import { naturalConditionTagIndex } from '../../../data/naturalEnvironmentTags.js';
 import { photoEvidence } from '../../../data/photoEvidence.js';
 import { additionalPlacePhotos } from '../../../data/additionalPlacePhotos.js';
+import { cardPhotoId } from '../../../data/essayCardCopy.js';
+import { essayIndexPhotoOverrides } from '../../../data/essayIndexPhotos.js';
 import { natureTopics } from '../../../data/natureTopics.js';
 
 // Keep this discovery page in sync with the canonical published essay index.
@@ -31,9 +33,49 @@ const categories=[...categoryDefinitions,...(unassigned.length ? [{id:'other',ti
   }))
   ;
 const photoById=Object.fromEntries([...photoEvidence,...Object.values(additionalPlacePhotos).flat()].map(photo=>[photo.id,photo]));
-const hero=photoById['photo-ushimado-islands'];
 const natureFeatures=natureTopics.map(topic=>({...topic,displayTitle:({geology:'火山・断層・岩石',water:'少雨と水の循環',tides:'潮汐・潮流・海底地形'})[topic.id]||topic.title}));
-const naturePhotos=[...new Map([hero,...categories.map(category=>photoById[category.photoId])].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
+// Editorial pairings are explicit; do not infer a cultural relationship from a tag alone.
+const storySelections=[
+ ['granite-soils-peach-olive','地質','花崗岩 × 果樹栽培'],
+ ['sanuki-fuji-erosion','地質','岩石 × 侵食'],
+ ['izumi-sanuki-mountain-chain','地質','地質 × 海峡'],
+ ['sanukite-stone-soundscape','地質','火山岩 × 音楽'],
+ ['sanuki-store-the-rain','水','少雨 × 水の管理'],
+ ['naoshima-water-across-sea','水','島の水源 × 送水技術'],
+ ['nada-fushimi-watermill-rice-polishing','水','河川の勾配 × 酒造り'],
+ ['akitsu-saijo-soft-water-sake','水','水質 × 酒造り'],
+ ['setouchi-tidal-ai-data-centers','潮','潮汐 × エネルギー'],
+ ['tomo-two-act-tidal-port','潮','潮汐 × 港の仕事'],
+ ['kurushima-tides-and-navigation','潮','潮流 × 航法'],
+ ['kada-sea-bream-one-line','潮','急潮流 × 一本釣り'],
+ ['rokko-natural-ice','気候','寒冷 × 製氷'],
+ ['takahachi-wind-cave-silkworms','気候','風穴 × 養蚕'],
+ ['shodoshima-somen-to-sesame-oil','気候','冬の晴れ間と風 × 製麺'],
+ ['mikan-slope-and-varieties','地形','斜面 × 柑橘栽培'],
+ ['kinkai-salt-field-to-solar','地形','干潟 × 土地利用'],
+ ['awaji-onion-rice-field','地形','土地の条件 × 農業'],
+ ['oysters-taste-of-small-seas','生態系','海の環境 × 牡蠣養殖'],
+ ['ibuki-fat-sardines-revalued','生態系','潮流と栄養塩 × 煮干し'],
+ ['salt-fuel-pine-forests','植生','マツ林 × 製塩']
+];
+const storyPhoto=article=>{
+ const curated=essayIndexPhotoOverrides[article.slug];
+ if(curated?.imageUrl)return curated;
+ return photoById[cardPhotoId(article)]||article.heroPhoto||[article.heroPhotoId,...(article.sections||[]).flatMap(section=>section.photoIds||[])].map(id=>photoById[id]).find(photo=>photo?.imageUrl);
+};
+const stories=storySelections.flatMap(([slug,group,pair])=>{
+ const article=essays.find(item=>item.slug===slug);if(!article)return [];
+ const photo=storyPhoto(article);return photo?.imageUrl?[{article,photo,group,pair}]:[];
+});
+const chooseStories=(items)=>{
+ const chosen=[],groups=new Set(),images=new Set();
+ for(const item of items){if(groups.has(item.group)||images.has(item.photo.imageUrl))continue;chosen.push(item);groups.add(item.group);images.add(item.photo.imageUrl);if(chosen.length===6)return chosen;}
+ for(const item of items){if(chosen.includes(item)||images.has(item.photo.imageUrl))continue;chosen.push(item);images.add(item.photo.imageUrl);if(chosen.length===6)break;}
+ return chosen;
+};
+const initialStories=chooseStories(stories);
+if(initialStories.length!==6)throw new Error('Nature discovery requires six distinct essay photographs');
+const naturePhotos=[...new Map([...stories.map(story=>story.photo),...categories.map(category=>photoById[category.photoId])].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
 
 ---
 <BaseLayout title="瀬戸内の自然環境を読む | SETOUCHI ATLAS" description="多島海、潮汐と潮流、気候、地質、川と地下水、海の生態系、植生。瀬戸内の自然環境を観察し、その仕組みを読み解く自然誌の入口。">
@@ -41,25 +83,37 @@ const naturePhotos=[...new Map([hero,...categories.map(category=>photoById[categ
     <header class="nature-intro">
       <p class="nature-kicker">SETOUCHI NATURAL ATLAS</p>
       <h1>自然環境から、瀬戸内を読む。</h1>
-      <p>島々の輪郭、海の流れ、山の岩石、風の通り道、森と海の生き物。瀬戸内の自然は、どのような仕組みで形づくられ、いまも変化しているのだろう。</p>
+      <p>風景の「なんで？」を探そう。自然の条件が変われば、人の知恵も変わる。島々の輪郭から、食卓や港の仕事まで、風景の奥にあるつながりを訪ねてみよう。</p>
     </header>
-    {hero && <figure class="nature-landscape-hero"><img src={hero.imageUrl} alt={hero.alt||hero.title} fetchpriority="high" decoding="async" /><figcaption>{hero.title} — 瀬戸内の自然を見渡す</figcaption></figure>}
+    <section class="nature-featured" aria-labelledby="nature-feature-title">
+      <div class="nature-section-title"><span>NATURE × STORIES</span><h2 id="nature-feature-title">自然が、こんな風景を生んだ。</h2></div>
+      <p class="nature-feature-lead">自然と人の営みが出会う、六つのエッセイ。訪れるたびに、新しい発見を。</p>
+      <div class="nature-feature-grid" data-nature-feature-grid>
+        {initialStories.map(({article,photo,pair,group})=><a class="nature-feature-card" data-nature-story={article.slug} data-nature-group={group} href={'/setouchi-cultural-economic-atlas/book/'+article.slug+'/'}>
+          <div class="nature-feature-image"><img src={photo.imageUrl} alt={photo.alt||article.title} loading="lazy" decoding="async"/></div>
+          <div class="nature-feature-copy"><small>{pair}</small><h3>{article.title}</h3>{article.subtitle&&<p>{article.subtitle}</p>}<span>エッセイを読む ↗</span></div>
+        </a>)}
+      </div>
+      <template id="nature-story-pool">
+        {stories.map(({article,photo,pair,group})=><a class="nature-feature-card" data-nature-story={article.slug} data-nature-group={group} href={'/setouchi-cultural-economic-atlas/book/'+article.slug+'/'}>
+          <div class="nature-feature-image"><img src={photo.imageUrl} alt={photo.alt||article.title} loading="lazy" decoding="async"/></div>
+          <div class="nature-feature-copy"><small>{pair}</small><h3>{article.title}</h3>{article.subtitle&&<p>{article.subtitle}</p>}<span>エッセイを読む ↗</span></div>
+        </a>)}
+      </template>
+    </section>
     <section class="nature-overview" aria-labelledby="nature-overview-title">
-      <div class="nature-section-title"><span>NATURAL SYSTEMS</span><h2 id="nature-overview-title">瀬戸内の自然を構成するもの</h2></div>
-      <p>自然環境を七つの視点で見ていく。地形、気候、水、生き物は互いに関わりながら変化しています。</p>
-      <nav class="nature-category-nav" aria-label="自然環境の分類">
-        {categories.map(category=><a href={'#nature-category-'+category.id}><small>{category.number} / {category.english}</small><strong>{category.title}</strong><span>{category.groups.length}の自然条件 →</span></a>)}
-      </nav>
+      <div class="nature-section-title"><span>EXPLORE BY NATURE</span><h2 id="nature-overview-title">自然条件から、さらに探す。</h2></div>
+      <p>気になる自然条件を選ぶと、解説と関連エッセイが開きます。</p>
     </section>
     <div class="nature-category-results" aria-label="自然環境の解説と観察の手がかり">
       {categories.map(category=>{
         const photo=photoById[category.photoId];
         const topic=natureFeatures.find(t=>t.id===category.topic);
-        return <section class="nature-category" id={'nature-category-'+category.id} aria-labelledby={'nature-heading-'+category.id}>
-          <div class="nature-category-heading">
-            <div><p class="nature-system-number">{category.number} / {category.english}</p><h2 id={'nature-heading-'+category.id}>{category.title}</h2></div>
-            <a href="#nature-overview-title">分類一覧へ ↑</a>
-          </div>
+        return <details class="nature-category" id={'nature-category-'+category.id} aria-labelledby={'nature-heading-'+category.id}>
+          <summary class="nature-category-heading">
+            <span><small>{category.english}</small><strong id={'nature-heading-'+category.id}>{category.title}</strong></span>
+            <span>{category.groups.length}の自然条件</span>
+          </summary>
           <div class:list={['nature-system-intro',photo && 'nature-system-intro--photo']}>
             {photo && <figure class="nature-system-photo"><img src={photo.imageUrl} alt={photo.alt||photo.title} loading="lazy" decoding="async"/><figcaption>{photo.title}</figcaption></figure>}
             <div class="nature-system-text">
@@ -80,7 +134,7 @@ const naturePhotos=[...new Map([hero,...categories.map(category=>photoById[categ
               </details>)}
             </div>
           </>}
-        </section>;
+        </details>;
       })}
     </div>
     <details class="nature-notes">
@@ -92,7 +146,32 @@ const naturePhotos=[...new Map([hero,...categories.map(category=>photoById[categ
     <nav class="nature-end" aria-label="他の読み方"><a href="/setouchi-cultural-economic-atlas/book/">エッセイ一覧 ↗</a> <a href="/setouchi-cultural-economic-atlas/book/culture/">文化・風習から ↗</a></nav>
   </main>
   <script is:inline>
-    (()=>{function openTarget(){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(_){return}const target=document.getElementById(id);if(target?.matches('details.nature-group'))target.open=true;}openTarget();window.addEventListener('hashchange',openTarget);document.querySelectorAll('.nature-chip-list a').forEach(a=>a.addEventListener('click',()=>{const target=document.getElementById(decodeURIComponent(a.hash.slice(1)));if(target)target.open=true;}));})();
+    (()=>{
+      function openTarget(){
+        let id;try{id=decodeURIComponent(location.hash.slice(1))}catch(_){return}
+        const target=document.getElementById(id);if(!target)return;
+        if(target.matches('details'))target.open=true;
+        for(let parent=target.parentElement;parent;parent=parent.parentElement){if(parent.matches('details'))parent.open=true;}
+        if(id.startsWith('nature-'))requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));
+      }
+      openTarget();window.addEventListener('hashchange',openTarget);
+      document.querySelectorAll('.nature-chip-list a').forEach(a=>a.addEventListener('click',()=>{const target=document.getElementById(decodeURIComponent(a.hash.slice(1)));if(target)target.open=true;}));
+      const grid=document.querySelector('[data-nature-feature-grid]'),pool=document.getElementById('nature-story-pool');
+      if(!grid||!pool)return;
+      function rotate(){
+        const cards=[...pool.content.querySelectorAll('[data-nature-story]')];
+        let previous='';try{previous=sessionStorage.getItem('setouchi-nature-last-story')||'';}catch(_){}
+        for(let i=cards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[cards[i],cards[j]]=[cards[j],cards[i]];}
+        if(cards[0]?.dataset.natureStory===previous){const other=cards.findIndex(card=>card.dataset.natureStory!==previous);if(other>0)[cards[0],cards[other]]=[cards[other],cards[0]];}
+        const chosen=[],groups=new Set(),images=new Set();
+        for(const card of cards){const group=card.dataset.natureGroup,src=card.querySelector('img').getAttribute('src');if(groups.has(group)||images.has(src))continue;chosen.push(card);groups.add(group);images.add(src);if(chosen.length===6)break;}
+        for(const card of cards){if(chosen.length===6)break;const src=card.querySelector('img').getAttribute('src');if(chosen.includes(card)||images.has(src))continue;chosen.push(card);images.add(src);}
+        if(chosen.length!==6)return;
+        grid.replaceChildren(...chosen.map(card=>card.cloneNode(true)));
+        try{sessionStorage.setItem('setouchi-nature-last-story',chosen[0].dataset.natureStory);}catch(_){}
+      }
+      rotate();window.addEventListener('pageshow',event=>{if(event.persisted)rotate();});
+    })();
   </script>
 </BaseLayout>
 
@@ -220,4 +299,18 @@ const naturePhotos=[...new Map([hero,...categories.map(category=>photoById[categ
   .nature-field-guide .nature-end a{background:transparent;color:#316d73;border:1px solid #bad3d2;margin:3px}
   @media(max-width:700px){.nature-system-intro--photo{grid-template-columns:1fr}.nature-field-guide .nature-category-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.nature-field-guide .nature-category-results{gap:36px}}
   @media(max-width:380px){.nature-field-guide .nature-category-nav{grid-template-columns:1fr}}
+  .nature-feature-lead{margin:0 0 18px;color:#667970;font-size:.92rem;line-height:1.7}
+  .nature-field-guide .nature-feature-card{border-radius:10px}
+  .nature-field-guide .nature-overview{padding:0;background:none;border:0;margin:0 0 12px}
+  .nature-field-guide .nature-category-results{gap:10px}
+  .nature-field-guide .nature-category{border:1px solid #d6e2df;border-radius:8px;padding:0 18px;background:#fcfdfb}
+  .nature-field-guide .nature-category-heading{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;padding:15px 0;border:0}
+  .nature-category-heading>span:first-child{display:flex;flex-direction:column;gap:4px}
+  .nature-category-heading small{font-size:.64rem;letter-spacing:.08em;color:#538087}
+  .nature-category-heading strong{font-size:1.05rem;color:#203e42}
+  .nature-category-heading>span:last-child{font-size:.75rem;color:#52777a;white-space:nowrap}
+  .nature-category-heading>span:last-child:after{content:' ＋'}
+  .nature-category[open]>.nature-category-heading>span:last-child:after{content:' −'}
+  .nature-category[open]{padding-bottom:18px}
+  .nature-category[open]>.nature-category-heading{margin-bottom:18px;border-bottom:1px solid #d6e2df}
 </style>

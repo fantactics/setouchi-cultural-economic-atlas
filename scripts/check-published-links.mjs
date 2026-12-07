@@ -222,6 +222,10 @@ for(const slug of ["setouchi-250-submarine-caldrons","nada-fushimi-watermill-ric
  
 // Nature overviews must be discoverable in both directions and included in the sitemap.
 const natureIndex=assertPage('book/nature');
+assert.ok(natureIndex.includes('自然が、こんな風景を生んだ。') && natureIndex.includes('id="nature-story-pool"'),'Nature essay discovery is missing');
+const natureInitial=natureIndex.split('<template id="nature-story-pool"')[0];
+assert.equal((natureInitial.match(/data-nature-story="/g)||[]).length,6,'Six nature essay cards must be visible initially');
+assert.ok(/<details[^>]*class="nature-category"/.test(natureIndex),'Nature classification must remain expandable');
 for(const topic of natureTopics){
   const route='book/nature/'+topic.id;
   const html=assertPage(route);
