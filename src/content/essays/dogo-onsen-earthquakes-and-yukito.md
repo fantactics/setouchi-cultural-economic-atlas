@@ -11,7 +11,7 @@ lead: "毎年三月十九日、道後の旅館やホテルの人々は朝一番�
 narrativeMode: "sketch"
 provisionalConclusion: "非火山性温泉の上昇経路となる断層・岩盤の割れ目と、地震による地下水圧の変化を背景に、湧出再開を願う祈りが道後の祭礼として継承されてきた。"
 openQuestions: ["道後温泉固有の熱源・水の起源"]
-sources: [{"id":1,"title":"湯祈祷祭","publisher":"湯神社","url":"https://yu-jinja.official.jp/yuisho/yugitosai.htm"},{"id":2,"title":"湯祈祷と道後温泉祭り","publisher":"愛媛県・えひめの記憶","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:1/9/view/1636"},{"id":3,"title":"道後温泉","publisher":"日本大百科全書（ニッポニカ）","url":"https://kotobank.jp/word/道後温泉-103523"},{"id":4,"title":"地震と道後温泉（2014）","publisher":"高橋治郎・愛媛大学教育学部紀要","url":"https://www.ed.ehime-u.ac.jp/~kiyou/2014/pdf/10.pdf"},{"id":5,"title":"地震による地下水の変化","publisher":"日本原子力研究開発機構・東濃地科学センター","url":"https://www.jaea.go.jp/04/tono/antei/faq/jisin_040.html"},{"id":6,"title":"道後温泉における地震後の水位上昇について（2017）","publisher":"小泉尚嗣・木下千裕","url":"https://doi.org/10.4294/zisin.2016-21"},{"id":7,"title":"道後温泉まつり","publisher":"松山市","url":"https://www.city.matsuyama.ehime.jp/kanko/kankoguide/matsurievent/onsenmatsuri.html"},{"id":8,"title":"道後温泉の源泉","publisher":"松山市","url":"https://www.city.matsuyama.ehime.jp/kanko/kankoguide/kankomeisho/dogoonsen/gensen.html"},{"id":9,"title":"湯神社の写真（CC BY 3.0）","publisher":"Wikimedia Commons / Jyo81","url":"https://commons.wikimedia.org/wiki/File:Dogo_Yu-Jinja(Shrine)_Matsuyama_City.JPG"},{"id":10,"title":"道後温泉と温泉祭りの聞き書き","publisher":"愛媛県・えひめの記憶","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:1/15/view/2442"}]
+sources: [{"id":1,"title":"湯祈祷祭","publisher":"湯神社","url":"https://yu-jinja.official.jp/yuisho/yugitosai.htm"},{"id":2,"title":"湯祈祷と道後温泉祭り","publisher":"愛媛県・えひめの記憶","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:1/9/view/1636"},{"id":3,"title":"道後温泉","publisher":"日本大百科全書（ニッポニカ）","url":"https://kotobank.jp/word/道後温泉-103523"},{"id":4,"title":"地震と道後温泉（2014）","publisher":"高橋治郎・愛媛大学教育学部紀要","url":"https://www.ed.ehime-u.ac.jp/~kiyou/2014/pdf/10.pdf"},{"id":5,"title":"地震による地下水の変化","publisher":"日本原子力研究開発機構・東濃地科学センター","url":"https://www.jaea.go.jp/04/tono/antei/faq/jisin_040.html"},{"id":6,"title":"道後温泉における地震後の水位上昇について（2017）","publisher":"小泉尚嗣・木下千裕","url":"https://doi.org/10.4294/zisin.2016-21"},{"id":7,"title":"道後温泉まつり","publisher":"松山市","url":"https://www.city.matsuyama.ehime.jp/kanko/kankoguide/matsurievent/onsenmatsuri.html"},{"id":8,"title":"道後温泉の源泉","publisher":"松山市","url":"https://www.city.matsuyama.ehime.jp/kanko/kankoguide/kankomeisho/dogoonsen/gensen.html"},{"id":9,"title":"湯神社の写真（CC BY 3.0）","publisher":"Wikimedia Commons / Jyo81","url":"https://commons.wikimedia.org/wiki/File:Dogo_Yu-Jinja(Shrine)_Matsuyama_City.JPG"},{"id":10,"title":"道後温泉と温泉祭りの聞き書き","publisher":"愛媛県・えひめの記憶","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:1/15/view/2442"},{"id":11,"title":"地殻活動の予測シミュレーションとモニタリングのための観測研究の推進","publisher":"文部科学省","url":"https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/toushin/attach/1333313.htm"}]
 researchLinks: []
 migration: {"status":"native-editorial","publicUrl":"/book/dogo-onsen-earthquakes-and-yukito/"}
 ---
@@ -45,9 +45,13 @@ migration: {"status":"native-editorial","publicUrl":"/book/dogo-onsen-earthquake
 
 四国の南の海で起きた地震が、瀬戸内海に近い道後の湯を止めてしまうのである。
 
-昭和南海地震では、源泉の水位が約十四メートルも低下した。地震によって地下の岩盤がわずかに膨張し、水圧が低下したことが原因と考えられている。 [5](#source-5) [6](#source-6)
+昭和南海地震では、源泉の水位が約十四メートルも低下したと報告されている。地震に伴う岩盤の体積膨張によって水圧が低下するというモデルで、この水位低下を定量的に説明できるとする研究がある。 [5](#source-5) [11](#source-11)
 
-温泉そのものが失われたのではなく、湯を地表まで押し上げる力が弱まったと考えられるのだ。
+この説明に従えば、温泉水そのものが消えたのではなく、湯を地表まで押し上げる力が弱まったことになる。
+
+一方、地震学者の小泉尚嗣氏と木下千裕氏は2017年の論文で、1946年の南海地震直後の記録と1985〜2015年の31年間の源泉水位データを分析した。松山市で震度4以上を記録した地震に関連して、地震後に水位が上昇する五つの事例を抽出したところ、上昇の仕方に共通の時間的な変化が見つかったという。二人は地下水の移動を表す拡散方程式でこれを説明できることを示した。ただし、水圧の伝わりやすさを表す水理拡散率そのものの変化は検出できなかった。 [6](#source-6)
+
+地震によって湯が止まる仕組みと、地震の後に水位が変わっていく仕組み。温泉が戻るまでの時間も、地下の水の動きを解く手掛かりになる。
 
 <figure class="atlas-explanatory-diagram">
   <div class="atlas-diagram-scroll">
@@ -80,7 +84,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/dogo-onsen-earthquake
 
 現在も、毎年三月十九日になると、旅館やホテルの人々は朝一番の湯を青竹に汲み、湯神社へ運ぶ。 [1](#source-1) [7](#source-7)
 
-地下の岩盤のわずかな変形によって、何度も失われた温泉。
+南海地震のたびに、湯の恵みを失う経験を重ねてきた道後。
 
 今日も湯が湧いていることを、道後の人々は三百年以上にわたって祝ってきた。
 

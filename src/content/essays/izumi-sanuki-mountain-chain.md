@@ -10,7 +10,7 @@ lead: "紀伊水道を挟んで向かい合う二つの山脈と二つの吉野�
 narrativeMode: "sketch"
 provisionalConclusion: "讃岐山脈・諭鶴羽山地・和泉山脈は中央構造線北側に連なる山地で、和泉層群を主体とする。友ヶ島や鳴門海峡の岩礁も同じ地質帯に属するが、連続する海底尾根の存在を意味しない。差別侵食と潮流は海峡地形に影響し。"
 openQuestions: ["紀淡海峡における岩盤の連続性と海底起伏の詳細"]
-sources: [{"id":1,"title":"紀の川水系","publisher":"国土交通省近畿地方整備局","url":"https://www.kkr.mlit.go.jp/river/kasen/kinokawa.html"},{"id":2,"title":"日本の川・吉野川","publisher":"国土交通省","url":"https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0801_yoshino/0801_yoshino_00.html"},{"id":3,"title":"和泉層群","publisher":"徳島県立博物館","url":"https://museum.bunmori.tokushima.jp/bb/chigaku/fossils/Izumi.html"},{"id":4,"title":"兵庫県南部地震に伴う淡路島北部地域の地形変化","publisher":"国土地理院","url":"https://www.gsi.go.jp/REPORT/JIHO/vol83-6.html"},{"id":5,"title":"和泉層群（多奈川・加太・友ヶ島・諭鶴羽・鳴門）","publisher":"大鹿村中央構造線博物館","url":"https://mtl-muse.com/mtl/aboutmtl/izumi-group/"},{"id":6,"title":"国指定名勝 鳴門","publisher":"鳴門市","url":"https://www.city.naruto.lg.jp/promotion_new/docs/2026041000036/"},{"id":7,"title":"西山賢一ほか（2017）地形・地質から見た鳴門海峡の成立（書誌・要旨）","publisher":"徳島大学","url":"https://web.db.tokushima-u.ac.jp/Assistance/browse?eid=325571"},{"id":8,"title":"鳴門のうず潮","publisher":"鳴門市","url":"https://www.city.naruto.lg.jp/docs/2024042503686/"},{"id":10,"title":"図1-1 中央構造線断層帯の概略位置図","publisher":"地震調査研究推進本部","url":"https://www.jishin.go.jp/main/chousa/11feb_chuokozo/f01-1h.htm"},{"id":11,"title":"GEBCO 2026 Grid（15秒角）","publisher":"GEBCO Compilation Group (2026)","url":"https://www.gebco.net/"}]
+sources: [{"id":1,"title":"紀の川水系","publisher":"国土交通省近畿地方整備局","url":"https://www.kkr.mlit.go.jp/river/kasen/kinokawa.html"},{"id":2,"title":"日本の川・吉野川","publisher":"国土交通省","url":"https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0801_yoshino/0801_yoshino_00.html"},{"id":3,"title":"和泉層群","publisher":"徳島県立博物館","url":"https://museum.bunmori.tokushima.jp/bb/chigaku/fossils/Izumi.html"},{"id":4,"title":"兵庫県南部地震に伴う淡路島北部地域の地形変化","publisher":"国土地理院","url":"https://www.gsi.go.jp/REPORT/JIHO/vol83-6.html"},{"id":5,"title":"和泉層群（多奈川・加太・友ヶ島・諭鶴羽・鳴門）","publisher":"大鹿村中央構造線博物館","url":"https://mtl-muse.com/mtl/aboutmtl/izumi-group/"},{"id":6,"title":"国指定名勝 鳴門","publisher":"鳴門市","url":"https://www.city.naruto.lg.jp/promotion_new/docs/2026041000036/"},{"id":7,"title":"西山賢一ほか（2017）地形・地質から見た鳴門海峡の成立（書誌・要旨）","publisher":"徳島大学","url":"https://web.db.tokushima-u.ac.jp/Assistance/browse?eid=325571"},{"id":8,"title":"鳴門のうず潮","publisher":"鳴門市","url":"https://www.city.naruto.lg.jp/docs/2024042503686/"},{"id":10,"title":"図1-1 中央構造線断層帯の概略位置図","publisher":"地震調査研究推進本部","url":"https://www.jishin.go.jp/main/chousa/11feb_chuokozo/f01-1h.htm"},{"id":11,"title":"GEBCO 2026 Grid（15秒角）","publisher":"GEBCO Compilation Group (2026)","url":"https://www.gebco.net/"},{"id":12,"title":"西山賢一・瀬部直之・石田啓祐・中尾賢一・辻野泰之・橋本寿夫「地形・地質から見た鳴門海峡の成立」（2017年）","publisher":"阿波学会紀要61号 pp.1–10／徳島大学機関リポジトリ","url":"https://tokushima-u.repo.nii.ac.jp/record/2006051/files/awak_61_1.pdf"}]
 researchLinks: [{"label":"渦潮が生まれる海峡と生まれない海峡","href":"/setouchi-cultural-economic-atlas/book/setouchi-250-submarine-caldrons/"},{"label":"友ヶ島の潮が、しらすを運ぶ","href":"/setouchi-cultural-economic-atlas/book/kitan-strait-tai-to-shirasu/"},{"label":"加太で真鯛を釣る漁師の指先","href":"/setouchi-cultural-economic-atlas/book/kada-sea-bream-one-line/"}]
 migration: {"status":"native-editorial","publicUrl":"/book/izumi-sanuki-mountain-chain/"}
 ---
@@ -45,7 +45,15 @@ migration: {"status":"native-editorial","publicUrl":"/book/izumi-sanuki-mountain
 
 和泉層群には堅い砂岩と、それより侵食されやすい泥岩が交互に重なる場所がある。鳴門では侵食されにくい砂岩が岬や浅い岩礁として残り、侵食されやすい部分は削られていった。こうした岩石の性質の違いが、海峡の幅や海底の起伏にも関わっている。 [6](#source-6) [7](#source-7)
 
-海峡の両側には水深160mや210mを超える海釜が発達する。潮の流れが海底を削ってきた跡である。海底に山並みがそのまま保存されているのではなく、山地を構成する地層が、海の作用を受けて新たな地形に変わっているのだ。 [6](#source-6) [7](#source-7)
+海峡の両側には水深160mや210mを超える海釜が発達する。西山賢一氏らの2017年の研究によれば、音波探査の記録では海底の堆積物だけでなく和泉層群の岩盤まで深く削られている。潮流が運ぶ砂礫も岩盤の侵食に関わると考えられている。海底に山並みがそのまま保存されているのではなく、山地を構成する地層が、海の作用を受けて新たな地形に変わっているのだ。 [6](#source-6) [7](#source-7)
+
+## 岩盤の年齢と、海峡の年齢
+
+では、この海峡はいつ海になったのだろう。
+
+西山賢一氏らは2017年、従来の地質・地形研究を整理する一方、近くの小鳴門海峡で採取されたボーリング試料の堆積物や火山灰を調べ、かつての海と陸の分布を検討した。研究チームは、差別侵食で生まれた岬の間に約21万年前以降に播磨灘へ向かって海水が入るようになったとする説を有力視している。氷期と間氷期には、海峡の陸化と水没が繰り返されたと推定している。 [7](#source-7) [12](#source-12)
+
+和泉層群の岩盤の年齢は約7000万年。それに対して、海峡の形成ははるかに新しい。海の下に眠る地層や火山灰を調べることは、岩盤の歴史とは別の、海峡そのものの歴史を探る作業なのだ。
 
 ## 山地の切れ目に、激しい潮が流れる
 
