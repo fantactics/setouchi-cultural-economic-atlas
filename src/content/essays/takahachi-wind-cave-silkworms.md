@@ -11,7 +11,7 @@ lead: "真夏でも冷気が吹き出す讃岐・高鉢山の風穴。蚕の卵�
 narrativeMode: "sketch"
 provisionalConclusion: "蚕種の低温貯蔵は養蚕の多回数化を支えた。高鉢山でも夏秋蚕への利用が郷土資料に記録される。"
 openQuestions: ["高鉢山の蚕種貯蔵量、温度管理、利用農家数、年間飼育回数の実績","風穴内の季節的な冷気循環の実測"]
-sources: [{"id":1,"title":"高鉢山キャンプ場","publisher":"綾川町","url":"https://www.town.ayagawa.lg.jp/docs/2011071400147/"},{"id":2,"title":"香川県の綾川町にある高鉢山の風穴についてわかる資料はあるか","publisher":"綾川町立図書館・レファレンス協同データベース","url":"https://crd.ndl.go.jp/reference/entry/index.php?id=1000315874&page=ref_view"},{"id":3,"title":"高鉢山風穴","publisher":"日本観光振興協会・JAPAN 47 GO","url":"https://www.japan47go.travel/ja/detail/53ca111a-cb31-41d5-83f0-027d9d5b12c1"},{"id":4,"title":"蚕種製造","publisher":"農林水産省","url":"https://www.maff.go.jp/j/meiji150/you/01.html"},{"id":5,"title":"養蚕","publisher":"農林水産省","url":"https://www.maff.go.jp/j/meiji150/you/02.html"},{"id":6,"title":"製糸","publisher":"農林水産省","url":"https://www.maff.go.jp/j/meiji150/you/03.html"},{"id":7,"title":"世界遺産「荒船風穴」史跡概要","publisher":"下仁田町","url":"https://www.town.shimonita.lg.jp/fuketsu/m01/10.html"},{"id":8,"title":"aff 2018年2月号 文字情報","publisher":"農林水産省","url":"https://www.maff.go.jp/j/pr/aff/1802/characterinformation.html"}]
+sources: [{"id":1,"title":"高鉢山キャンプ場","publisher":"綾川町","url":"https://www.town.ayagawa.lg.jp/docs/2011071400147/"},{"id":2,"title":"香川県の綾川町にある高鉢山の風穴についてわかる資料はあるか","publisher":"綾川町立図書館・レファレンス協同データベース","url":"https://crd.ndl.go.jp/reference/entry/index.php?id=1000315874&page=ref_view"},{"id":3,"title":"高鉢山風穴","publisher":"日本観光振興協会・JAPAN 47 GO","url":"https://www.japan47go.travel/ja/detail/53ca111a-cb31-41d5-83f0-027d9d5b12c1"},{"id":4,"title":"蚕種製造","publisher":"農林水産省","url":"https://www.maff.go.jp/j/meiji150/you/01.html"},{"id":5,"title":"養蚕","publisher":"農林水産省","url":"https://www.maff.go.jp/j/meiji150/you/02.html"},{"id":6,"title":"製糸","publisher":"農林水産省","url":"https://www.maff.go.jp/j/meiji150/you/03.html"},{"id":7,"title":"世界遺産「荒船風穴」史跡概要","publisher":"下仁田町","url":"https://www.town.shimonita.lg.jp/fuketsu/m01/10.html"},{"id":8,"title":"aff 2018年2月号 文字情報","publisher":"農林水産省","url":"https://www.maff.go.jp/j/pr/aff/1802/characterinformation.html"},{"id":9,"title":"香川県の風穴（高鉢山風穴の循環経路の解説）","publisher":"風穴の個人調査サイト","url":"https://seitengrat.sakura.ne.jp/kagawafuketsu.html"},{"id":10,"title":"田中博・村規子・野原大輔「福島県下郷町中山風穴における風穴循環の成因」（2004）","publisher":"地理学評論 77巻1号 1–18頁","url":"https://doi.org/10.4157/grj.77.1"},{"id":11,"title":"堀内雅生・山口隆子「温暖な地域を中心とした風穴気温と周辺気温の関係性の検討」（2021）","publisher":"日本地理学会春季学術大会発表要旨","url":"https://doi.org/10.14866/ajg.2021s.0_113"}]
 researchLinks: [{"label":"六甲山の天然製氷と夏の販売","href":"/setouchi-cultural-economic-atlas/book/rokko-natural-ice/"},{"label":"讃岐平野には、海に浮かばなかった島々がある","href":"/setouchi-cultural-economic-atlas/book/sanuki-plain-islands/"},{"label":"崩れることで、美しい形を保つ山がある","href":"/setouchi-cultural-economic-atlas/book/sanuki-fuji-erosion/"}]
 migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-silkworms/"}
 ---
@@ -54,9 +54,13 @@ migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-s
 
 ## 山の中に、冬を残す
 
-そこで利用されたのが風穴である。高鉢山では、東側の岩の隙間から入った空気が冷やされ、南側の風穴から吹き出すと考えられている。 [3](#source-3)
+そこで利用されたのが風穴である。高鉢山では、夏に東側の岩塊斜面から入った空気が冷やされ、南側の風穴から出てくるという説明がある。 [9](#source-9)
 
-こうした岩塊の隙間にできる風穴では、一般に冬の冷気が岩の内部を冷やし、夏になっても岩の内部に残った冷たさによって空気が冷やされることがある。高鉢山での詳しい循環経路や季節ごとの温度変化には、なお調査の余地がある。
+では、岩の中を空気が流れる様子を、どうやって確かめるのだろう。
+
+筑波大学の田中博氏ら（村規子氏、野原大輔氏）は、2001年に福島県の中山風穴で夏と冬の観測を行い、2004年に研究を発表した。夏の実験では二酸化炭素を目印に空気を追跡したところ、斜面上部から入った空気が約1時間半で140メートル下方の風穴から出てきた。冬には空気の循環が逆向きになる。研究チームは季節ごとの熱の出入りも推計し、冬に岩塊斜面が冷やされ、夏には冷えた空気が下方へ流れ出すという対流説で、中山風穴の現象を説明できると考察した。 [10](#source-10)
+
+この実験は高鉢山で行われたものではない。高鉢山の内部でも同じ経路や速度で空気が流れるかは、現地で確かめる必要がある。
 
 平野部が夏を迎えても、山の中には冷涼な環境が残っていた。人々はそこへ蚕の卵を運んだ。
 
@@ -75,6 +79,14 @@ migration: {"status":"native-editorial","publicUrl":"/book/takahachi-wind-cave-s
 生物が成長する速度を変えるのではなく、成長を始める時期を変えて、生産回数を増やしたのである。
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/takahachi-three-harvests.svg" alt="春蚕のみの生産と風穴を用いた春蚕・夏蚕・秋蚕の模式比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>低温貯蔵を利用した養蚕の多回数化。概念図であり、高鉢山の実際の操業暦ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の概念図。</strong> 関連資料：<a href="#source-2">[2]</a> <a href="#source-7">[7]</a>。</span></figcaption></figure>
+
+## 天然冷蔵庫の温度は、変わらないのか
+
+法政大学の堀内雅生氏と山口隆子氏は2021年、小豆島、高鉢山、箸蔵、白髪山の四つの風穴の内部気温を比較した。小豆島では夏に周囲より10〜15℃ほど低い状態が保たれ、ほかの三地点でも同様の変化傾向がみられたという。
+
+二人はさらに、周辺の年平均気温が高い風穴ほど夏の風穴気温も高くなる傾向を見いだした。温暖化に伴って風穴の温度も上がりうる、という考察である。ただし、高鉢山で過去から現在までの温度上昇を直接測定した結果ではない。 [11](#source-11)
+
+かつて蚕の卵を預けた冷涼な場所には、冷涼な環境に適応した生きものが残る場合もある。天然の冷蔵庫は、いまでは気候と生態系の関係を考える手掛かりにもなっている。
 
 ## 山が持つ、もう一つの季節
 
