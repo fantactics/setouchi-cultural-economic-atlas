@@ -179,7 +179,7 @@ for(const id of ["awaji","tatsuno","kojima","kojima-bay","hiroshima","hinase-isl
 }
 assert.ok(regionIndex.includes('44 PLACES') || regionIndex.includes('45 PLACES') || /\d+ PLACES/.test(regionIndex),'Region directory count missing');
 const homepage=readFileSync(path.join(dist,'index.html'),'utf8');
-for(const fragment of ['偶然出会う、3篇。','3つの読書の旅','塩田の、その先。']){
+for(const fragment of ['偶然出会う、3篇。','風景の見方が変わる。','塩田の、その先。']){
   assert.ok(homepage.includes(fragment),`Missing homepage editorial section: ${fragment}`);
 }
 // Photo-first layout should preserve all three entry points, three expandable
