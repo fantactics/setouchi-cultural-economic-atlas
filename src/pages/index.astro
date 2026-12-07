@@ -43,36 +43,36 @@ const homePhotos={
 };
 const readingTrails=[
   {
-    "label": "地下に隠れた風景",
-    "question": "火山や断層は、どんな文化を残したのか。",
+    "label": "潮が、時計だった。",
+    "question": "船も、商人も、漁師も。瀬戸内の人々は海の時間で暮らしてきた。そして今、AIまでもが潮を待つ。",
     "slugs": [
-      "sanukite-stone-soundscape",
-      "busshozan-onsen-buried-volcano",
-      "dogo-onsen-earthquakes-and-yukito"
+      "tomo-two-act-tidal-port",
+      "mitarai-economy-of-waiting",
+      "setouchi-tidal-ai-data-centers"
     ],
-    "photoEssay": "sanukite-stone-soundscape",
+    "photoEssay": "tomo-two-act-tidal-port",
     "position": "50% 50%"
   },
   {
-    "label": "海を渡る知恵と祈り",
-    "question": "島々の山と潮を、人はどう読み解いたのか。",
+    "label": "風土を、味わう。",
+    "question": "岩石が土になり、土が果実を育てる。水の違いが酒の味を変える。土地を知ると、食卓が少し違って見えてくる。",
     "slugs": [
-      "kurushima-tides-and-navigation",
-      "omishima-mountains-and-sea-faith",
-      "setouchi-sea-gods-and-power"
+      "granite-soils-peach-olive",
+      "akitsu-saijo-soft-water-sake",
+      "oysters-taste-of-small-seas"
     ],
-    "photoEssay": "omishima-mountains-and-sea-faith",
+    "photoEssay": "granite-soils-peach-olive",
     "position": "50% 50%"
   },
   {
-    "label": "水が育てた食の風景",
-    "question": "土地ごとの水の事情は、食をどう変えたのか。",
+    "label": "不便は、知恵の母。",
+    "question": "冬の寒さも、作物に合わない土地も、使い方次第で資源になる。自然の制約から生まれた技術と産業を訪ねる。",
     "slugs": [
-      "sanuki-store-the-rain",
-      "oysters-taste-of-small-seas",
-      "shodoshima-somen-to-sesame-oil"
+      "rokko-natural-ice",
+      "takahachi-wind-cave-silkworms",
+      "awaji-onion-rice-field"
     ],
-    "photoId": "photo-hiroshima-oyster-rafts",
+    "photoEssay": "rokko-natural-ice",
     "position": "50% 50%"
   }
 ];
@@ -178,8 +178,8 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
 
     <section class="visual-home-section" aria-labelledby="visual-home-trails-title">
       <div class="visual-home-heading">
-        <div><p class="visual-home-eyebrow">STORY TRAILS</p><h2 id="visual-home-trails-title">3つの読書の旅</h2></div>
-        <p class="visual-home-heading-note">気になる風景から、3篇をめぐる。</p>
+        <div><p class="visual-home-eyebrow">STORY TRAILS</p><h2 id="visual-home-trails-title">風景の見方が変わる。</h2></div>
+        <p class="visual-home-heading-note">一つの発見から、次の風景へ。</p>
       </div>
       <div class="visual-home-trail-grid">
         {trailCards.map((trail,index)=>(
