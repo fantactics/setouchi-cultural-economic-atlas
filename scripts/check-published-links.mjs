@@ -221,6 +221,11 @@ for(const slug of ["setouchi-250-submarine-caldrons","nada-fushimi-watermill-ric
 
  
 // Nature overviews must be discoverable in both directions and included in the sitemap.
+const cultureIndex=assertPage('book/culture');
+assert.ok(cultureIndex.includes('人の知恵が、こんな風景を生んだ。') && cultureIndex.includes('id="culture-story-pool"'),'Culture essay discovery is missing');
+assert.equal((cultureIndex.split('<template id="culture-story-pool"')[0].match(/data-culture-story="/g)||[]).length,6,'Six culture essay cards must be visible initially');
+assert.ok(/<details[^>]*class="culture-category"/.test(cultureIndex),'Culture classification must remain expandable');
+assert.ok(cultureIndex.includes('/collections/salt-afterlife/'),'Salt feature must remain discoverable from culture');
 const natureIndex=assertPage('book/nature');
 assert.ok(natureIndex.includes('自然が、こんな風景を生んだ。') && natureIndex.includes('id="nature-story-pool"'),'Nature essay discovery is missing');
 const natureInitial=natureIndex.split('<template id="nature-story-pool"')[0];
