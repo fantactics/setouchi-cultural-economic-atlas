@@ -179,14 +179,14 @@ for(const id of ["awaji","tatsuno","kojima","kojima-bay","hiroshima","hinase-isl
 }
 assert.ok(regionIndex.includes('44 PLACES') || regionIndex.includes('45 PLACES') || /\d+ PLACES/.test(regionIndex),'Region directory count missing');
 const homepage=readFileSync(path.join(dist,'index.html'),'utf8');
-for(const fragment of ['偶然出会う、3篇。','風景の見方が変わる。','塩田の、その先。']){
+for(const fragment of ['偶然出会う、3篇。','風景の見方が変わる。']){
   assert.ok(homepage.includes(fragment),`Missing homepage editorial section: ${fragment}`);
 }
 // Photo-first layout should preserve all three entry points, three expandable
-// story trails, the contrasting salt-landscape pair, and the essay search.
+// story trails and the essay search. The salt collection remains independently discoverable.
 assert.ok(homepage.includes('visual-home-feature-grid'),'Homepage photo feature mosaic is missing');
 assert.equal((homepage.match(/class="visual-home-trail"/g)||[]).length,3,'Three reading-trail cards should be present');
-assert.equal((homepage.match(/class="visual-home-salt-card"/g)||[]).length,2,'Two salt comparison photo cards should be present');
+assert.ok(!homepage.includes('id="visual-home-salt-title"') && !homepage.includes('class="visual-home-salt-card"'),'Standalone salt feature should not be a dedicated homepage section');
 assert.ok(homepage.includes('data-atlas-search'),'Homepage keyword search must remain available');
 assert.ok(collectionHtml.includes('七つの土地、七つの問い'), 'Seven-place salt collection is missing');
 assert.ok(collectionHtml.includes('伯方島'), 'Salt collection is missing Hakata Island');

@@ -86,23 +86,14 @@ const featuredPhoto=(article)=>{
   if(article.slug==='tatara-bridge-citrus-seasons') return homePhotos['home-ikuchijima-orchard'];
   return essayPhoto(article);
 };
-const saltContrasts=[
-  {slug:'takehara-salt-capital-to-townscape',place:'竹原',caption:'塩の富が残した白壁',photoId:'photo-takehara-view'},
-  {slug:'kinkai-salt-field-to-solar',place:'錦海湾',caption:'海を仕切って生まれた土地',photoId:'photo-kinkai-solar'}
-].map((item)=>({
-  ...item,
-  article:allEssays.find((article)=>article.slug===item.slug),
-  photo:homePhotos[item.photoId]
-}));
-const fixedSlugs=new Set([...readingTrails.flatMap(trail=>trail.slugs),...saltContrasts.map(item=>item.slug)]);
+const fixedSlugs=new Set([...readingTrails.flatMap(trail=>trail.slugs)]);
 const randomStories=allEssays.filter(article=>!fixedSlugs.has(article.slug)).map(article=>({article,photo:featuredPhoto(article)})).filter(story=>story.photo?.imageUrl);
-const fixedPhotos=[...new Map([...trailCards.map(trail=>trail.coverPhoto),...saltContrasts.map(item=>item.photo)].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
+const fixedPhotos=[...new Map([...trailCards.map(trail=>trail.coverPhoto)].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
 const homepagePhotos=[...new Map([...fixedPhotos,...featuredArticles.map(featuredPhoto)].filter(Boolean).map(photo=>[photo.imageUrl,photo])).values()];
 const fixedPhotoKeys=new Set(fixedPhotos.map(photo=>photo.imageUrl));
 if(randomStories.length<4 || new Set(randomStories.map(story=>story.photo.imageUrl)).size<4) throw new Error('Not enough distinct published homepage essay photographs');
 if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhoto(article)?.imageUrl) ||
   trailCards.length!==3 || trailCards.some((trail)=>!trail.coverPhoto?.imageUrl || trail.articles.length!==3) ||
-  saltContrasts.some((item)=>!item.article || !item.photo?.imageUrl) ||
   new Set([...featuredSlugs,...readingTrails.flatMap(trail=>trail.slugs)]).size!==12) {
   throw new Error('Homepage photo selection is incomplete; review before deployment');
 }
@@ -201,25 +192,6 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
               ))}
             </ol>
           </details>
-        ))}
-      </div>
-    </section>
-
-    <section class="visual-home-section" aria-labelledby="visual-home-salt-title">
-      <div class="visual-home-heading">
-        <div>
-          <p class="visual-home-eyebrow">READ AS A SERIES</p>
-          <h2 id="visual-home-salt-title">塩田の、その先。</h2>
-          <p>海を仕切って生まれた土地は、塩づくりが終わったあと、どう変わったのか。</p>
-        </div>
-        <a href="/setouchi-cultural-economic-atlas/collections/salt-afterlife/">七つの土地を読み比べる <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="visual-home-salt-grid">
-        {saltContrasts.map((item)=>(
-          <a class="visual-home-salt-card" href={'/setouchi-cultural-economic-atlas/book/'+item.slug+'/'}>
-            <img src={item.photo.imageUrl} alt={item.photo.alt || item.article.title} loading="lazy" decoding="async" />
-            <div class="visual-home-salt-copy"><span>{item.place}</span><h3>{item.caption}</h3></div>
-          </a>
         ))}
       </div>
     </section>
