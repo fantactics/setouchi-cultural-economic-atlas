@@ -24,13 +24,15 @@ export const diagramGroups = [
   "file": "editorial/izumi-mountain-chain.svg",
   "slug": "izumi-sanuki-mountain-chain",
   "place": "紀伊水道・淡路島",
-  "title": "海を越えて続く和泉層群",
-  "description": "讃岐山脈、諭鶴羽山地、友ヶ島、和泉山脈の地質的なつながり。",
-  "note": "海底の連続した尾根を示す実測図ではない。",
-  "width": 1120,
-  "height": 748,
-        "sourceRefs": [3,4,5],
-        "sourceRelation": "関連資料"
+  "title": "海を越えて続く山脈",
+  "description": "讃岐山脈から諭鶴羽山地、友ヶ島を経て和泉山脈へ。GEBCO 2026 Gridに基づく陸海一体の地形断面。",
+  "note": "垂直方向を強調。海峡・小島の細部は格子解像度の制約を受ける。地下の地層構造を示す図ではない。",
+  "width": 1080,
+  "height": 648,
+  "sourceRefs": [
+    11
+  ],
+  "sourceRelation": "出典"
 },
 
 {
