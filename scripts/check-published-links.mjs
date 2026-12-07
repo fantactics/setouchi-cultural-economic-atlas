@@ -204,8 +204,8 @@ assert.ok(setodaHero.includes(setodaPhoto) && setodaHero.includes('No.6201'), 'S
 assert.ok(indexHtml.includes(setodaPhoto), 'Setoda discovery card must use the approved post photo');
 
 // Homepage trails represent nine distinct current essays, separate from the three featured works.
-for(const title of ["地下に隠れた風景","海を渡る知恵と祈り","水が育てた食の風景"]) assert.ok(homepage.includes(title),'Missing refreshed trail: '+title);
-for(const slug of ["sanukite-stone-soundscape","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","kurushima-tides-and-navigation","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sanuki-store-the-rain","oysters-taste-of-small-seas","shodoshima-somen-to-sesame-oil"]) assert.ok(homepage.includes('/book/'+slug+'/'),'Missing reading trail essay: '+slug);
+for(const title of ["潮が、時計だった。","風土を、味わう。","不便は、知恵の母。"]) assert.ok(homepage.includes(title),'Missing refreshed trail: '+title);
+for(const slug of ["tomo-two-act-tidal-port","mitarai-economy-of-waiting","setouchi-tidal-ai-data-centers","granite-soils-peach-olive","akitsu-saijo-soft-water-sake","oysters-taste-of-small-seas","rokko-natural-ice","takahachi-wind-cave-silkworms","awaji-onion-rice-field"]) assert.ok(homepage.includes('/book/'+slug+'/'),'Missing reading trail essay: '+slug);
 
 // Verify the static fallback, plus a pool of distinct published essays for browser rotation.
 const randomPool=homepage.includes('id="home-random-stories"') ? homepage : null;
