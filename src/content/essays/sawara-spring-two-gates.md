@@ -10,7 +10,7 @@ lead: "春の日生では、サワラの漁が始まると、豊漁を祝う「�
 researchLinks: [{"label":"料理写真・レシピ｜日生の「さわらのこうこずし」","href":"https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_7_okayama.html"},{"label":"漁師の解説と写真｜日生町漁協の「こうこ寿司」","href":"https://www.hinase.net/?p=645"},{"label":"春の味｜岡山県観光サイトのサワラ写真","href":"https://www.okayama-kanko.jp/spot/detail_12014.html"}]
 provisionalConclusion: "日生の『さわらのこうこずし』は産卵期に来遊する魚を祝いの食卓へ迎えた文化。瀬戸内海の東西の水道からの回遊、春の中層水温、播磨灘・備讃瀬戸・燧灘の産卵場、稚魚の餌環境、流し網の漁の時期をつなげて記述する。『春が旬』は必ずしも最大脂肪量の季節を意味しない。2026年資源評価は食文化維持の留意事項として一段落に限定する。"
 openQuestions: ["備讃瀬戸・播磨灘・燧灘の産卵場と季節水温を一枚の図にできるか。","岡山の卵・白子を食べる文化と各海域の漁期の対応を史料で確かめられるか。","2026年度資源評価に示された親魚量の回復と、産卵場ごとの環境条件の変化をどこまで結びつけられるか。"]
-sources: [{"id":1,"title":"サワラの紹介","publisher":"岡山県","url":"https://www.pref.okayama.jp/page/detail-22449.html"},{"id":2,"title":"サワラ瀬戸内海系群資源回復計画","publisher":"水産庁","url":"https://www.jfa.maff.go.jp/j/suisin/s_kouiki/setouti/pdf/s23-7.pdf"},{"id":3,"title":"主要対象生物の発育段階の生態的知見の収集・整理","publisher":"水産庁","url":"https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sub40-1.pdf"},{"id":4,"title":"令和8年度 サワラ瀬戸内海系群 資源評価（簡易版）","publisher":"水産研究・教育機構","url":"https://www.fra.go.jp/shigen/fisheries_resources/meeting/stock_assessment_meeting/2026/files/sa2026-sc04/k2026_59.pdf"},{"id":5,"title":"さわらのこうこずし 岡山県","publisher":"農林水産省「うちの郷土料理」","url":"https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_7_okayama.html"},{"id":6,"title":"郷土料理〜さわらのこうこ寿司〜","publisher":"日生町漁業協同組合","url":"https://www.hinase.net/?p=645"},{"id":7,"title":"大阪産（もん）魚介類の紹介：サワラ","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120130/suisan/fish/f01.html"},{"id":8,"title":"サワラの特徴・生活史","publisher":"Honda 釣り倶楽部","url":"https://www.honda.co.jp/fishing/picture-book/sawara/"},{"id":9,"title":"おかやまの農林水産物ハンドブック","publisher":"岡山県","url":"https://www.pref.okayama.jp/uploaded/life/552263_4396483_misc.pdf"}]
+sources: [{"id":1,"title":"サワラの紹介","publisher":"岡山県","url":"https://www.pref.okayama.jp/page/detail-22449.html"},{"id":2,"title":"サワラ瀬戸内海系群資源回復計画","publisher":"水産庁","url":"https://www.jfa.maff.go.jp/j/suisin/s_kouiki/setouti/pdf/s23-7.pdf"},{"id":3,"title":"主要対象生物の発育段階の生態的知見の収集・整理","publisher":"水産庁","url":"https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/attach/pdf/sub40-1.pdf"},{"id":4,"title":"令和8年度 サワラ瀬戸内海系群 資源評価（簡易版）","publisher":"水産研究・教育機構","url":"https://www.fra.go.jp/shigen/fisheries_resources/meeting/stock_assessment_meeting/2026/files/sa2026-sc04/k2026_59.pdf"},{"id":5,"title":"さわらのこうこずし 岡山県","publisher":"農林水産省「うちの郷土料理」","url":"https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_7_okayama.html"},{"id":6,"title":"郷土料理〜さわらのこうこ寿司〜","publisher":"日生町漁業協同組合","url":"https://www.hinase.net/?p=645"},{"id":7,"title":"大阪産（もん）魚介類の紹介：サワラ","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120130/suisan/fish/f01.html"},{"id":8,"title":"サワラの特徴・生活史","publisher":"Honda 釣り倶楽部","url":"https://www.honda.co.jp/fishing/picture-book/sawara/"},{"id":9,"title":"おかやまの農林水産物ハンドブック","publisher":"岡山県","url":"https://www.pref.okayama.jp/uploaded/life/552263_4396483_misc.pdf"},{"id":10,"title":"小路淳（2005）サワラの生活史初期における摂食戦略と資源加入機構に関する研究","publisher":"日本水産学会誌71巻4号515–518頁","url":"https://doi.org/10.2331/suisan.71.515"},{"id":11,"title":"山崎英樹ほか（2007）瀬戸内海東部海域におけるサワラの種苗放流効果","publisher":"日本水産学会誌73巻2号210–219頁","url":"https://doi.org/10.2331/suisan.73.210"}]
 migration: {"status":"generated-copy","publicUrl":"/book/sawara-spring-two-gates/"}
 ---
 ## 日生の春は、こうこずしから始まる
@@ -33,6 +33,16 @@ migration: {"status":"generated-copy","publicUrl":"/book/sawara-spring-two-gates
 
 中層水温が十四度前後になる時期は年や海域で違う。サワラの来遊も同じ日付にはそろわず、漁師が待つ春の漁期も、その年の海況に左右される。 [2](#source-2) [7](#source-7)
 
+## 生まれる季節が、餌の季節と重なる
+
+京都大学の小路淳氏は2005年の総説で、瀬戸内海での採集調査と飼育実験をもとに、サワラの成長と生き残り方を考察している。多くの魚とは異なり、サワラは餌を食べ始める段階からほかの魚の仔魚を食べる。実験でも魚の仔魚を選んで捕食した。 [10](#source-10)
+
+小路氏によれば、瀬戸内海中央部でサワラの産卵が盛んになる五月は、餌となる魚類プランクトンが最も多く現れる時期でもある。ただし、この二つの季節は毎年同じように重なるとは限らない。
+
+1997年にはサワラの仔魚が多く発生しても餌が少なく、資源への加入量は少なかった。一方、1995年と1999年には餌が豊富で、仔魚の成長が良く、加入量も多かったという。小路氏は、餌と捕食者が現れる時期の一致・不一致（マッチ・ミスマッチ仮説）が、サワラ資源の変動を説明する有力な手掛かりになると考えている。 [10](#source-10)
+
+春の瀬戸内海には、サワラだけでなく、サワラを育てる魚の季節もある。もっとも、この研究は親魚が回遊先を選ぶ直接の理由を解明したものではない。
+
 ## サワラの回遊を利用する流し網漁
 
 サワラを獲る漁の一つが「さわら流し網」だ。大阪湾では夜、浮きをつけた長い網を海に流し、通りかかるサワラを絡め取る。大阪府の紹介では、その網は長さ約三キロにもなる。潮と魚の通る時期を読むことが、漁の仕事になる。 [7](#source-7)
@@ -42,5 +52,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/sawara-spring-two-gates
 ## 春の魚が、来年も戻ってくるために
 
 瀬戸内海のサワラは、かつて獲りすぎなどで大きく減った。1987年に約六千トンあった漁獲量は、1998年に約二百トンまで落ち込んだ。その後、休漁や網目の規制、稚魚の放流などが行われ、2025年の漁獲量は約二千三百トンになった。ただし、2026年の資源評価では親魚の量は目標水準案より少ない。 [4](#source-4) [7](#source-7)
+
+では、放流した魚はどれだけ漁獲に結びつくのだろう。山崎英樹氏らは2002年と2003年、耳石に目印を付けた全長40ミリと100ミリのサワラを播磨灘と備讃瀬戸に放流し、市場で水揚げされた魚を調べた。2007年の論文では、100ミリまで育てて放流した群は1歳までの漁獲金額と放流費用の比較で経済効率が1を超えたと報告している。ただし、その結果は当時の放流条件と漁況に基づくもので、資源回復全体を放流だけで説明することはできない。 [11](#source-11)
 
 春の日生でこうこずしを食べる。酢で締めたサワラの身と古漬けのたくあんには、冬の外海から魚が戻り、産卵を迎える季節が重なっている。来春の漁を左右するのは、東西の水道を行き来する親魚と、その子が育つ灘の海だ。 [1](#source-1) [4](#source-4) [5](#source-5)
