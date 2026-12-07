@@ -172,6 +172,10 @@ for(const legacyPage of ['methodology','editorial-methodology','research-workflo
   assert.ok(!sitemapUrls.some(url=>url.includes('/'+legacyPage+'/')), `Retired research/editorial page still in sitemap: ${legacyPage}`);
 }
 const regionIndex=assertPage('places');
+assert.ok(regionIndex.includes('id="place-cover-pool"') && regionIndex.includes('data-place-hero-image') && regionIndex.includes('data-place-hero-link'),'Places cover rotation hooks missing');
+assert.equal((regionIndex.match(/data-place-side(?:="")?(?=\s|>)/g)||[]).length,2,'Two rotating side places should remain available');
+const coverPool=JSON.parse(regionIndex.match(/<script[^>]*id="place-cover-pool"[^>]*>([\s\S]*?)<\/script>/)?.[1]||'[]');
+assert.ok(coverPool.length>=3 && new Set(coverPool.map(item=>item.id)).size===coverPool.length && new Set(coverPool.map(item=>item.src)).size>=3,'Places cover pool must contain distinct places and photographs');
 for(const id of ["awaji","tatsuno","kojima","kojima-bay","hiroshima","hinase-islands","naoshima","ikuchijima","omishima","iwagijima","hakatajima","miyajima","suo-oshima","ibukijima","mutsukijima","manno","mitoyo","futami","karihama","uwajima"]){
   assert.ok(regionIndex.includes('/places/'+id+'/'),'New region missing from directory: '+id);
   const page=assertPage('places/'+id);

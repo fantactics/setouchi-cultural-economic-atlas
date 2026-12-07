@@ -5,6 +5,8 @@ import { regionalPlaces, regionGroups, regionPhotoFor } from '../../data/regionD
 import { photoEvidence } from '../../data/photoEvidence.js';
 const photoById=Object.fromEntries(photoEvidence.map(p=>[p.id,p]));
 const leadPhoto=photoById['photo-onomichi-panorama'];
+const coverCandidates=regionalPlaces.map(place=>({id:place.id,name:place.name,photo:regionPhotoFor(place)})).filter(item=>item.photo?.imageUrl).map(item=>({id:item.id,name:item.name,src:item.photo.imageUrl,alt:item.photo.alt||item.name}));
+const coverPayload=JSON.stringify(coverCandidates).replace(/</g,'\\u003c');
 const groups=regionGroups;
 const regionCount=regionalPlaces.length;
 const coverPhotoFor=regionPhotoFor;
@@ -13,22 +15,50 @@ const coverPhotoFor=regionPhotoFor;
 <BaseLayout title="地名から | SETOUCHI ATLAS" description="港町、島、城下町。写真と地名から、気になる瀬戸内へ。自然と人の物語に出会う地域ガイド。">
   <section class="places-index-cover">
     <div class="places-index-cover-grid">
-      <div class="places-index-main-photo">
-        {leadPhoto && <img src={leadPhoto.imageUrl} alt={leadPhoto.alt} fetchpriority="high" />}
+      <div class="places-index-main-photo" data-place-hero>
+        {leadPhoto && <img src={leadPhoto.imageUrl} alt={leadPhoto.alt} fetchpriority="high" data-place-hero-image />}
         <div class="places-index-photo-scrim"></div>
         <div class="places-index-cover-copy">
           <span class="places-index-kicker">LET'S GO, SETOUCHI! <span aria-hidden="true">✳</span></span>
           <h1>次は、どの町へ？</h1>
           <p class="places-index-thesis">港の路地も、島の坂道も。</p>
           <p>気になる地名を見つけて、瀬戸内をひとめぐり。</p>
-          <a href="#place-directory">町と島を見つける ↓</a>
+          <a href="/setouchi-cultural-economic-atlas/places/onomichi/" data-place-hero-link>尾道をのぞく ↗</a> <a href="#place-directory">町と島を見つける ↓</a>
         </div>
       </div>
       <div class="places-index-side-photos">
-        {[{id:'imabari',photo:photoById['photo-imabari-kurushima']},{id:'niihama',photo:photoById['photo-niihama-tonaru']}].filter((item)=>item.photo).map((item)=><a class="places-index-side-link" href={`/setouchi-cultural-economic-atlas/places/${item.id}/`}><img src={item.photo.imageUrl} alt={item.photo.alt} loading="lazy"/><span>{item.id==='imabari'?'今治':'新居浜'} <b aria-hidden="true">↗</b></span></a>)}
+        {[{id:'imabari',photo:photoById['photo-imabari-kurushima']},{id:'niihama',photo:photoById['photo-niihama-tonaru']}].filter((item)=>item.photo).map((item)=><a class="places-index-side-link" data-place-side href={`/setouchi-cultural-economic-atlas/places/${item.id}/`}><img src={item.photo.imageUrl} alt={item.photo.alt} loading="lazy"/><span><i data-place-side-name style="font-style:normal">{item.id==='imabari'?'今治':'新居浜'}</i> <b aria-hidden="true">↗</b></span></a>)}
       </div>
     </div>
+    <script is:inline type="application/json" id="place-cover-pool" set:html={coverPayload}></script>
   </section>
+  <script is:inline>
+    (() => {
+      const poolNode=document.getElementById('place-cover-pool');
+      const hero=document.querySelector('[data-place-hero-image]');
+      const heroLink=document.querySelector('[data-place-hero-link]');
+      const sides=[...document.querySelectorAll('[data-place-side]')];
+      if(!poolNode || !hero || !heroLink || sides.length!==2) return;
+      const pool=JSON.parse(poolNode.textContent);
+      function rotate(){
+        let previous='';
+        try { previous=sessionStorage.getItem('setouchi-places-last-hero')||''; } catch (_) {}
+        const shuffled=[...pool];
+        for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}
+        const first=shuffled.find(item=>item.id!==previous);
+        if(!first) return;
+        const chosen=[first];
+        for(const item of shuffled){if(chosen.some(x=>x.id===item.id||x.src===item.src))continue;chosen.push(item);if(chosen.length===3)break;}
+        if(chosen.length!==3)return;
+        const base=heroLink.getAttribute('href').replace(/[^/]+\/$/,'');
+        hero.src=first.src;hero.alt=first.alt;heroLink.href=base+first.id+'/';heroLink.textContent=first.name+'をのぞく ↗';
+        sides.forEach((card,i)=>{const item=chosen[i+1],img=card.querySelector('img');card.href=base+item.id+'/';img.src=item.src;img.alt=item.alt;card.querySelector('[data-place-side-name]').textContent=item.name;});
+        try {sessionStorage.setItem('setouchi-places-last-hero',first.id);} catch (_) {}
+      }
+      rotate();
+      window.addEventListener('pageshow',event=>{if(event.persisted)rotate();});
+    })();
+  </script>
 
   <section class="section place-index-story region-directory" id="place-directory">
     <div class="place-index-intro">
