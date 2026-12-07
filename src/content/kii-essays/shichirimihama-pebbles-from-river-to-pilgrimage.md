@@ -9,7 +9,7 @@ cultureTags: ["熊野古道", "石材利用", "海岸保全"]
 imageUrl: "https://i0.wp.com/quageo.kyotrad.com/wp-content/uploads/2024/12/462566118_1103207334681291_7730153178812392267_n.jpg?resize=760%2C570&ssl=1"
 alt: "七里御浜を埋める丸い玉砂利と、水平線に光が差す熊野灘。手前には撮影者が置いた小さな恐竜の模型"
 photoCredit: "写真：クアトロのジオ紀行（恐竜の模型は自分で持参）"
-sources: [{"label":"原研究ノート｜砂礫のビーチ、七里御浜海岸の玉砂利はどこから来た（クアトロのジオ紀行）","url":"https://quageo.kyotrad.com/?p=2239"},{"label":"七里御浜海岸｜熊野市","url":"https://www.city.kumano.lg.jp/tourism/?content=271"},{"label":"熊野参詣道 七里御浜｜三重県文化財情報","url":"https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000428"},{"label":"七里御浜の侵食と流砂系｜国土交通省近畿地方整備局","url":"https://www.kkr.mlit.go.jp/kinan/river/kumano_kondan/PDF/arikata/090519.pdf"},{"label":"三重県文化財情報｜熊野参詣道 七里御浜・紀宝町地区","url":"https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000420"},{"label":"三重県熊野古道伊勢路｜浜街道（南）・巡礼路は浜沿い／山側の高台／熊野川の渡し","url":"https://www.kodo.pref.mie.lg.jp/course/24.html"},{"label":"御浜町公式PRサイト「青を編む」｜七里御浜海岸（みはま小石、許可された拾い子、白那智）","url":"https://mihama-mie-townpromotion.jp/visit/1757/"},{"label":"観光三重｜熊野古道・浜街道（みはま小石の許可制採取・庭園の敷石）","url":"https://www.kankomie.or.jp/report/1910"},{"label":"林野庁｜七里御浜風致探勝林（海岸林・防風林・海風・アカウミガメ）","url":"https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/shichiri.html"},{"label":"環境省・自然環境保全基礎調査「平成22年度沿岸域自然環境情報整備等業務報告書」七里御浜ゾーン（北向き沿岸漂砂・鵜殿港による阻害）","url":"https://www.biodic.go.jp/engan/h22engan_report.pdf"},{"label":"国土交通省・三重県「総合土砂管理の取り組み」（2013年、熊野川の供給減・防波堤・人工リーフ・養浜・トンネル掘削土砂再利用）","url":"https://www.mlit.go.jp/river/shinngikai_blog/kaigankanrinoarikata/dai03kai/dai03kai_siryou2.pdf"},{"label":"三重県「令和9年度 国への提言・提案」令和8年4月（井田地区の昭和22年比100m汀線後退、総合土砂管理の必要性）","url":"https://www.pref.mie.lg.jp/common/content/001255042.pdf"},{"label":"三重県議会 2022年9月28日会議録（南側侵食と北側木本港付近の堆積の違い）","url":"https://www.pref.mie.lg.jp/common/content/001059899.pdf"},{"label":"NPO井田海岸再生プロジェクト｜海岸の変化と鵜殿港防波堤に関する住民の記録","url":"https://idakaigannpo.wixsite.com/website"},{"label":"国土交通省近畿地方整備局 2026年の熊野川河道維持管理・掘削土砂を七里御浜の養浜材に再利用する方針","url":"https://www.kkr.mlit.go.jp/kinan/river/kumano_kondan/PDF/kk14/06shiryou3.pdf"}]
+sources: [{"label":"原研究ノート｜砂礫のビーチ、七里御浜海岸の玉砂利はどこから来た（クアトロのジオ紀行）","url":"https://quageo.kyotrad.com/?p=2239"},{"label":"七里御浜海岸｜熊野市","url":"https://www.city.kumano.lg.jp/tourism/?content=271"},{"label":"熊野参詣道 七里御浜｜三重県文化財情報","url":"https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000428"},{"label":"七里御浜の侵食と流砂系｜国土交通省近畿地方整備局","url":"https://www.kkr.mlit.go.jp/kinan/river/kumano_kondan/PDF/arikata/090519.pdf"},{"label":"三重県文化財情報｜熊野参詣道 七里御浜・紀宝町地区","url":"https://www.bunka.pref.mie.lg.jp/Miebunka/detail?cls=cult_col01&pkey=0000000420"},{"label":"三重県熊野古道伊勢路｜浜街道（南）・巡礼路は浜沿い／山側の高台／熊野川の渡し","url":"https://www.kodo.pref.mie.lg.jp/course/24.html"},{"label":"御浜町公式PRサイト「青を編む」｜七里御浜海岸（みはま小石、許可された拾い子、白那智）","url":"https://mihama-mie-townpromotion.jp/visit/1757/"},{"label":"観光三重｜熊野古道・浜街道（みはま小石の許可制採取・庭園の敷石）","url":"https://www.kankomie.or.jp/report/1910"},{"label":"林野庁｜七里御浜風致探勝林（海岸林・防風林・海風・アカウミガメ）","url":"https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/shichiri.html"},{"label":"環境省・自然環境保全基礎調査「平成22年度沿岸域自然環境情報整備等業務報告書」七里御浜ゾーン（北向き沿岸漂砂・鵜殿港による阻害）","url":"https://www.biodic.go.jp/engan/h22engan_report.pdf"},{"label":"国土交通省・三重県「総合土砂管理の取り組み」（2013年、熊野川の供給減・防波堤・人工リーフ・養浜・トンネル掘削土砂再利用）","url":"https://www.mlit.go.jp/river/shinngikai_blog/kaigankanrinoarikata/dai03kai/dai03kai_siryou2.pdf"},{"label":"三重県「令和9年度 国への提言・提案」令和8年4月（井田地区の昭和22年比100m汀線後退、総合土砂管理の必要性）","url":"https://www.pref.mie.lg.jp/common/content/001255042.pdf"},{"label":"三重県議会 2022年9月28日会議録（南側侵食と北側木本港付近の堆積の違い）","url":"https://www.pref.mie.lg.jp/common/content/001059899.pdf"},{"label":"NPO井田海岸再生プロジェクト｜海岸の変化と鵜殿港防波堤に関する住民の記録","url":"https://idakaigannpo.wixsite.com/website"},{"label":"国土交通省近畿地方整備局 2026年の熊野川河道維持管理・掘削土砂を七里御浜の養浜材に再利用する方針","url":"https://www.kkr.mlit.go.jp/kinan/river/kumano_kondan/PDF/kk14/06shiryou3.pdf"},{"label":"菊雅美・向田有杜・中村友昭・水谷法美（2024）礫浜への礫粒径推定モデルGRAINetの適用と礫粒径の変化に関する研究｜土木学会論文集","url":"https://doi.org/10.2208/jscejj.24-18162"}]
 ---
 
 ## 砂ではなく、石を踏む浜
@@ -54,13 +54,23 @@ sources: [{"label":"原研究ノート｜砂礫のビーチ、七里御浜海岸
 
 けれども、この長い海岸の石が、いつも同じように補充されるとは限らない。
 
-熊野川の上流にはダムがつくられ、川底の砂利も採取されてきた。川から海へ届く土砂の量は減った。さらに河口近くの鵜殿港に防波堤が整備されると、石を北へ送る沿岸の移動が妨げられた。
+熊野川の上流にはダムがつくられ、川底の砂利も採取されてきた。国土交通省と三重県の総合土砂管理資料では、熊野川から海への土砂供給の減少や、鵜殿港の防波堤による北向きの沿岸漂砂の阻害が、海岸侵食の要因として挙げられている。[10][11]
 
 その結果、七里御浜の一部では侵食が進んだ。ただし、浜全体が同じように削られているわけではない。三重県の説明では、南の井田地区は侵食が著しい一方、北の木本港付近には土砂の堆積も見られる。波は石を動かし続けているが、その量と行き先が変わってしまったのだ。
 
 三重県が二〇二六年に国へ示した資料によると、井田地区の汀線は一九四七年と比べて**約百メートル後退**したという。二十二キロメートルの浜の一部分で起きた変化とはいえ、小さな石が長い時間をかけてつくった風景の輪郭が、数十年の間に大きく動いたことになる。
 
 浜がやせれば、高波がその奥の堤防や道路、住まいに迫る。石が動くのを止めて安全を守ろうとする港やダムの整備が、別の場所では石の不足という問題を生んだ。海岸の風景は、山から海までの人の仕事とも切り離せない。
+
+## 空から、石の大きさを測る
+
+海岸がどのように変わったかを知るには、波打ち際の位置だけでなく、石の大きさの分布も調べたい。石の大きさが変われば、波による動き方も変わるからだ。
+
+岐阜工業高等専門学校の菊雅美氏らは2024年、七里御浜の井田海岸を対象に、ドローンの空撮画像から石の粒径を推定する機械学習モデルを構築した。石を一つずつ拾って測る代わりに、広い範囲の石の大きさを地図にし、その変化を追う試みである。
+
+もっとも、画像から推定した値が正しいかは、現地で石を採取し、ふるいにかけて粒径を測った結果と照合する必要がある。菊氏らはその重要性も指摘している。[16]
+
+海岸の侵食は、浜の幅を測るだけでは解き明かせない。石の大きさとその分布を追うことも、浜を守るための手掛かりになる。
 
 ## 人が、石を海へ運び直している
 
