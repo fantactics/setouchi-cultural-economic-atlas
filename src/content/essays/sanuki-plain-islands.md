@@ -11,7 +11,7 @@ lead: "田園に浮かぶ讃岐富士と、海に浮かぶ大槌島。似た山�
 narrativeMode: "sketch"
 provisionalConclusion: "火山活動と差別侵食による残丘が、平野と沈水した低地に異なる風景として残った。"
 openQuestions: ["個々の残丘の地下構造と形成時期"]
-sources: [{"id":1,"title":"香川をつくった1億年の歴史","publisher":"産業技術総合研究所","url":"https://www.aist.go.jp/aist_j/press_release/pr2017/pr20170724/pr20170724.html"},{"id":2,"title":"長谷川修一「屋島のメサはどのようにしてできたのか？」（2013年、特に1・10–11頁）","publisher":"高松市・香川大学","url":"https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/kako/kako.files/20736_L87_2-1.pdf"},{"id":3,"title":"安山岩（大槌島の溶岩残丘）","publisher":"倉敷市立自然史博物館","url":"https://www2.city.kurashiki.okayama.jp/musnat/geology/rock/igneousrock/andesite.html"},{"id":4,"title":"愛媛県史 地誌I・瀬戸内海の地形","publisher":"愛媛県生涯学習センター","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:2/31/view/4261"},{"id":5,"title":"瀬戸内海の生い立ち","publisher":"国土交通省・観光庁","url":"https://www.mlit.go.jp/tagengo-db/R2-00817.html"},{"id":6,"title":"海の作用による地形","publisher":"国土地理院","url":"https://www.gsi.go.jp/kikaku/tenkei_umi.html"}]
+sources: [{"id":1,"title":"香川をつくった1億年の歴史","publisher":"産業技術総合研究所","url":"https://www.aist.go.jp/aist_j/press_release/pr2017/pr20170724/pr20170724.html"},{"id":2,"title":"長谷川修一「屋島のメサはどのようにしてできたのか？」（2013年、特に1・10–11頁）","publisher":"高松市・香川大学","url":"https://www.city.takamatsu.kagawa.jp/kurashi/kosodate/bunka/bunkazai/kako/kako.files/20736_L87_2-1.pdf"},{"id":3,"title":"安山岩（大槌島の溶岩残丘）","publisher":"倉敷市立自然史博物館","url":"https://www2.city.kurashiki.okayama.jp/musnat/geology/rock/igneousrock/andesite.html"},{"id":4,"title":"愛媛県史 地誌I・瀬戸内海の地形","publisher":"愛媛県生涯学習センター","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:2/31/view/4261"},{"id":5,"title":"瀬戸内海の生い立ち","publisher":"国土交通省・観光庁","url":"https://www.mlit.go.jp/tagengo-db/R2-00817.html"},{"id":6,"title":"海の作用による地形","publisher":"国土地理院","url":"https://www.gsi.go.jp/kikaku/tenkei_umi.html"},{"id":7,"title":"長谷川修一・鶴田聖子・三野愛香・山中稔「讃岐七富士になる山とならない山」（2005年）","publisher":"日本応用地質学会中国四国支部","url":"https://www.jseg.or.jp/chushikoku/wp-jseg/wp-content/uploads/2023/02/1715.pdf"},{"id":8,"title":"上田夏生学長と地質博士 長谷川修一特任教授の特別対談（2025年）","publisher":"香川大学","url":"https://www.kagawa-u.ac.jp/information/public/kagaado/33448/33405/"}]
 researchLinks: [{"label":"連作 第2篇｜崩れることで、美しい形を保つ山がある","href":"/setouchi-cultural-economic-atlas/book/sanuki-fuji-erosion/"},{"label":"サヌカイトの音風景","href":"/setouchi-cultural-economic-atlas/book/sanukite-stone-soundscape/"},{"label":"讃岐のため池","href":"/setouchi-cultural-economic-atlas/book/sanuki-store-the-rain/"}]
 migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/"}
 ---
@@ -72,17 +72,19 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-plain-islands/
 
 本家の富士山は、噴火によって放出された溶岩や火山噴出物が積み重なり、巨大な円錐形の山となった。
 
-ところが、讃岐富士はその逆である。
+ところが、讃岐富士については、積み上がった火山がそのまま残ったのではなく、周囲が削られて山の形が生まれたという説明がある。
 
 香川大学の長谷川修一氏は、飯野山を、かつてマグマが通った火道に硬い安山岩が残った地形と説明している。
 
-その周囲を取り囲んでいた岩石が、風雨によって少しずつ削られていった。
+長谷川氏のモデルでは、その周囲を取り囲んでいた岩石が、風雨や山崩れによって少しずつ削られていったことになる。
 
 花崗岩は風化すると真砂と呼ばれる砂状の土になる。一方、硬い安山岩は侵食に抵抗し、周囲よりも高い場所に残った。
 
 こうした岩石の性質の違いによって生じる侵食を、差別侵食という。
 
-讃岐平野に点在する孤立峰の多くは、太古の火山活動と、その後1300万年以上にわたって続いた侵食の産物なのである。 [2](#source-2)
+ただし、飯野山についても長谷川氏らの2005年の調査では、安山岩が花崗岩を覆う構造が推定されていた。後年の火道の解釈とは異なる。似た形の山が必ず同じ地下構造を持つわけでもない。 [2](#source-2) [7](#source-7) [8](#source-8)
+
+[関連編｜讃岐富士にはなぜ谷が少ないのか](/setouchi-cultural-economic-atlas/book/sanuki-fuji-erosion/)
 
 ## 河川の侵食と讃岐平野の形成
 

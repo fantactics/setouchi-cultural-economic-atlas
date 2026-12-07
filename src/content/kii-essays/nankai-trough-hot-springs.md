@@ -9,7 +9,7 @@ cultureTags: ["温泉文化","温泉観光"]
 imageUrl: "https://i0.wp.com/quageo.kyotrad.com/wp-content/uploads/2023/08/%E7%99%BD%E8%89%AF%E6%B5%9C.jpg?resize=760%2C570&ssl=1"
 alt: "白良浜の砂浜と海に沈む夕日、手前に護岸の構造物が見える"
 photoCredit: "写真：クアトロのジオ紀行（原著者撮影）"
-sources: [{"label":"東京大学地震火山史料連携研究機構｜『天変諸事記』安政三年二月・四月の湯崎温泉","url":"https://materials.utkozisin.org/articles/detail?id=J3000957"},{"label":"大阪管区気象台｜昭和南海地震の調査報告、34頁「温泉、地下水の異変」","url":"https://www.data.jma.go.jp/osaka/jishinkazan/pdf/8_syo_jishin.pdf#page=34"},{"label":"南紀熊野ジオパーク｜温泉","url":"https://nankikumanogeo.jp/geo_theme/onsen/"},{"label":"南紀熊野ジオパーク｜白浜温泉","url":"https://nankikumanogeo.jp/geosite/shirahamaonsen/"},{"label":"日本地震学会｜地震による地下水や温泉水の変化","url":"https://zisin.jp/faq/faq04_08.html"},{"label":"日本地下水学会｜地震と温泉水との関係（和歌山県・白浜温泉）","url":"https://jagh.jp/archive/side_story/%E5%9C%B0%E9%9C%87%E3%81%A8%E6%B8%A9%E6%B3%89%E6%B0%B4%E3%81%A8%E3%81%AE%E9%96%A2%E4%BF%82%EF%BC%88%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E3%83%BB%E7%99%BD%E6%B5%9C%E6%B8%A9%E6%B3%89%EF%BC%89/"},{"label":"南紀熊野ジオパーク｜大海原が目の前に広がる絶景温泉（白浜温泉 崎の湯）","url":"https://nankikumanogeo.jp/travel_tips/travel_tips-5412/"}]
+sources: [{"label":"東京大学地震火山史料連携研究機構｜『天変諸事記』安政三年二月・四月の湯崎温泉","url":"https://materials.utkozisin.org/articles/detail?id=J3000957"},{"label":"大阪管区気象台｜昭和南海地震の調査報告、34頁「温泉、地下水の異変」","url":"https://www.data.jma.go.jp/osaka/jishinkazan/pdf/8_syo_jishin.pdf#page=34"},{"label":"南紀熊野ジオパーク｜温泉","url":"https://nankikumanogeo.jp/geo_theme/onsen/"},{"label":"南紀熊野ジオパーク｜白浜温泉","url":"https://nankikumanogeo.jp/geosite/shirahamaonsen/"},{"label":"日本地震学会｜地震による地下水や温泉水の変化","url":"https://zisin.jp/faq/faq04_08.html"},{"label":"日本地下水学会｜地震と温泉水との関係（和歌山県・白浜温泉）","url":"https://jagh.jp/archive/side_story/%E5%9C%B0%E9%9C%87%E3%81%A8%E6%B8%A9%E6%B3%89%E6%B0%B4%E3%81%A8%E3%81%AE%E9%96%A2%E4%BF%82%EF%BC%88%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E3%83%BB%E7%99%BD%E6%B5%9C%E6%B8%A9%E6%B3%89%EF%BC%89/"},{"label":"南紀熊野ジオパーク｜大海原が目の前に広がる絶景温泉（白浜温泉 崎の湯）","url":"https://nankikumanogeo.jp/travel_tips/travel_tips-5412/"},{"label":"日本水文科学会誌｜紀伊半島の中央構造線付近に見られる深部流体と地質・地質構造（2013年）","url":"https://www.jstage.jst.go.jp/article/jahs/43/4/43_137/_article/-char/ja/"}]
 datePublished: "2026-11-29"
 ---
 
@@ -39,7 +39,9 @@ datePublished: "2026-11-29"
 
 かつては約1500万年前の火山活動でできた岩体の残熱も考えられた。近年、注目されているのは南海トラフから沈み込むフィリピン海プレートである。
 
-沈み込むプレートを構成する岩石には、水分を含んだ鉱物がある。地下深くまで運ばれた鉱物は高温・高圧の環境で変化し、水分を放出する。こうして生じる高温の流体が岩盤の割れ目を上り、地下水や海水と混ざって湧き出すという説がある。紀伊半島の温泉の成因は今も研究されている。[3][4]
+沈み込むプレートを構成する岩石には、水分を含んだ鉱物がある。地下深くまで運ばれた鉱物は高温・高圧の環境で変化し、水分を放出する。こうして生じる流体が岩盤の割れ目を上り、温泉の形成に関わるという説を、南紀熊野ジオパークは紹介している。[3][4]
+
+地下深くの水を直接見られない研究者は、湧き出した水の化学成分や同位体の比率を手掛かりにする。2013年の紀伊半島の中央構造線付近の研究では、水質や水素・酸素・ヘリウムの同位体比から、沈み込むプレートに由来する熱水が混ざっている可能性を検討し、岩石の露頭も調べて流体の上昇経路を考察した。[8] ただしこれは中央構造線付近の調査であり、白浜や勝浦の一つ一つの源泉の熱源や水の経路が確定したわけではない。
 
 <figure class="atlas-explanatory-diagram"><a href="/setouchi-cultural-economic-atlas/kii/diagrams/?diagram=kii-nankai-hot-spring-origin#kii-nankai-hot-spring-origin" aria-label="図を拡大してPNG保存・共有する"><img src="/setouchi-cultural-economic-atlas/kii/images/editorial/kii-nankai-hot-spring-origin.svg" alt="左に紀伊半島、右に太平洋。フィリピン海プレートが南東の海側から北西の陸側の地下へ沈み込み、深部流体が上昇する模式図" width="760" height="455" loading="lazy" decoding="async" /></a><figcaption>図1　南海トラフと紀伊半島の温泉の成因（北西―南東方向の模式断面）。海側のプレートが陸側の下に沈み込み、地下深部から上昇する流体が温泉の形成に関わるという説を示す。温泉地の正確な位置や地下構造を示すものではない。 <a href="/setouchi-cultural-economic-atlas/kii/diagrams/?diagram=kii-nankai-hot-spring-origin#kii-nankai-hot-spring-origin">図を拡大・PNG保存・共有 ↗</a></figcaption></figure>
 

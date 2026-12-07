@@ -56,11 +56,9 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 また、安山岩に由来する礫を含んだ土砂が、流水による侵食に弱い花崗岩の風化土を覆う。 [1](#source-1)
 
-谷ができないのではない。
+長谷川氏のモデルでは、谷ができないのではない。
 
-谷が成長する過程で、上から新たな岩塊や土砂が供給されるのである。
-
-山を崩す作用が、山の形を守る作用にもなっている。
+谷が成長する過程で、上から新たな岩塊や土砂が供給される。山を崩す作用が、山の形を守る作用にもなっているというわけだ。
 
 <figure class="atlas-explanatory-diagram"><img src="/setouchi-cultural-economic-atlas/images/editorial/sanuki-valley-infill.svg" alt="谷の下刻と岩塊・土砂による埋積の比較" width="1120" height="600" loading="lazy" decoding="async" /><figcaption>長谷川氏の地形形成モデルを参考にした谷の横断模式図。実測断面ではない。 <span class="atlas-credit-note"><strong>SETOUCHI ATLAS独自の模式図。</strong> 出典：<a href="#source-1">[1]</a>。</span></figcaption></figure>
 
@@ -76,7 +74,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 一方、讃岐富士には、長谷川氏の解釈によれば、山の内部を縦に貫く硬い岩体がある。
 
-かつてマグマが通った火道である。
+長谷川氏はこれを、かつてマグマが通った火道の跡と解釈している。
 
 鉛筆の芯を思い浮かべるとわかりやすい。
 
@@ -144,7 +142,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/sanuki-fuji-erosion/"
 
 ## 石を運ぶ人々
 
-讃岐富士は、上から崩れ落ちる岩塊によって、谷が深くなるのを妨げてきたと考えられる。
+長谷川氏の説では、讃岐富士は上から崩れ落ちる岩塊によって、谷が深くなるのを妨げてきたことになる。
 
 その山に造られた登山道では、人々が下から石を運び、雨水によって削られた場所を補っている。
 
