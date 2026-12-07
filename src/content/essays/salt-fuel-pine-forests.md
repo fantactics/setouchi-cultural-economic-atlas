@@ -11,7 +11,7 @@ narrativeMode: "sketch"
 provisionalConclusion: "製塩燃料としてのマツの枝葉の需要は、枝打ちや天然下種更新などによるアカマツ二次林の維持を経済的に支えた。弓削島の塩木山と松永の植生・建材の研究を区別して扱い、森林荒廃の原因を製塩だけに求めない。"
 openQuestions: ["個々の塩木山における伐採周期と樹種選択の直接史料","燃料転換後の塩木山の植生変化と土地利用履歴"]
 researchLinks: [{"label":"竹原｜塩辛い土地が、竹原の白壁をつくった","href":"/setouchi-cultural-economic-atlas/book/takehara-salt-capital-to-townscape/"},{"label":"赤穂｜塩田と製塩業のその後","href":"/setouchi-cultural-economic-atlas/book/ako-after-salt-fields/"}]
-sources: [{"id":1,"title":"植生遷移――アカマツ型二次林","publisher":"岡山理科大学 生物地球学部 植物生態研究室","url":"https://www1.ous.ac.jp/garden/hada/gakunai/vegetation/succession/succession3.htm"},{"id":2,"title":"愛媛県史 近世 下 五 塩田経営の推移","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:2/63/view/7893"},{"id":3,"title":"史跡弓削島荘遺跡保存活用計画","publisher":"上島町","url":"https://www.town.kamijima.lg.jp/uploaded/life/25530_98046_misc.pdf"},{"id":4,"title":"昭和前期に建てられた木造住宅の使用木材種：広島県福山市松永町の民家の事例（2022）","publisher":"田中捺貴ほか『景観生態学』27巻57–64頁","url":"https://doi.org/10.5738/jale.27.57"},{"id":5,"title":"千葉徳爾『はげ山の研究』の解説","publisher":"森林循環経済研究所","url":"https://forestcircularity.jp/2025/05/num-016/"},{"id":6,"title":"弓削島荘遺跡","publisher":"文化庁 国指定文化財等データベース","url":"https://kunishitei.bunka.go.jp/bsys/maindetails/401/00004147"}]
+sources: [{"id":1,"title":"植生遷移――アカマツ型二次林","publisher":"岡山理科大学 生物地球学部 植物生態研究室","url":"https://www1.ous.ac.jp/garden/hada/gakunai/vegetation/succession/succession3.htm"},{"id":2,"title":"愛媛県史 近世 下 五 塩田経営の推移","publisher":"愛媛県生涯学習センター「えひめの記憶」","url":"https://www.i-manabi.jp/system/regionals/regionals/ecode:2/63/view/7893"},{"id":3,"title":"史跡弓削島荘遺跡保存活用計画","publisher":"上島町","url":"https://www.town.kamijima.lg.jp/uploaded/life/25530_98046_misc.pdf"},{"id":4,"title":"昭和前期に建てられた木造住宅の使用木材種：広島県福山市松永町の民家の事例（2022）","publisher":"田中捺貴・阿部伶奈・土本俊和・井田秀行『景観生態学』27巻57–64頁","url":"https://doi.org/10.5738/jale.27.57"},{"id":5,"title":"千葉徳爾『はげ山の研究』の解説","publisher":"森林循環経済研究所","url":"https://forestcircularity.jp/2025/05/num-016/"},{"id":6,"title":"弓削島荘遺跡","publisher":"文化庁 国指定文化財等データベース","url":"https://kunishitei.bunka.go.jp/bsys/maindetails/401/00004147"}]
 migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forests/"}
 ---
 
@@ -25,7 +25,9 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
 
 では、なぜ瀬戸内にはこれほどアカマツ林が広がったのだろう。
 
-その理由の一つを、かつて海辺に広がっていた塩田に求めることができる。
+岡山理科大学の植物生態研究室は、アカマツ型二次林が広がった背景に、森林の過剰利用とマツの有用性の両方を挙げている。瀬戸内の製塩燃料も、その用途の一つだった。 [1](#source-1)
+
+ただし、どの島のマツ林がどれほど製塩業の影響で生まれたかは、個々の山の利用史を調べなければわからない。
 
 ## 製塩燃料となったマツの幹・枝・葉
 
@@ -80,13 +82,11 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
 
 広島県福山市の松永も、かつて大きな塩田が広がっていた町である。
 
-2022年、学術誌『景観生態学』に、松永で1939年に建てられた木造民家の建材を調べた研究が発表された。
+2022年、信州大学の田中捺貴氏、阿部伶奈氏、土本俊和氏、井田秀行氏は、松永で1939年に建てられた木造民家一棟の建材について研究を発表した。
 
-研究者は木材の組織を顕微鏡で観察し、使用されている樹種を調べた。梁や桁などにはマツ類が、柱などにはスギが使われていた。
+研究チームは建材316部材のうち239部材の木材組織を顕微鏡で観察し、樹種を判定した。梁や桁などにはマツ類（アカマツまたはクロマツ）が、柱にはスギが多く使われていたという。
 
-当時の松永周辺には、塩木山としての利用を経て成立したアカマツ林が広がっていたという。
-
-民家に使われたマツの産地は分かっていない。しかし研究者は、こうした周辺の森林から供給された木材が使われた可能性を指摘している。 [4](#source-4)
+田中氏らは当時の松永周辺に塩木山としての利用後に成立したアカマツ林が広がり、スギの植林も普及していたことから、周辺の森林が建材の供給源だった可能性を指摘している。木材の実際の流通・入手経路は不明であり、この民家のマツが塩木山から来たと確認されたわけではない。 [4](#source-4)
 
 塩田の燃料を供給してきた山が、次の時代には家を建てるための木材を供給したのかもしれない。
 
@@ -100,6 +100,6 @@ migration: {"status":"native-editorial","publicUrl":"/book/salt-fuel-pine-forest
 
 林床には再び落葉が積もり、広葉樹が育つ。光を必要とするアカマツの若木には、以前ほど好都合な環境ではない。さらにマツ枯れによって、アカマツ林は各地で姿を変えていった。 [1](#source-1)
 
-瀬戸内にアカマツ林が広がったのは、気候や地質がアカマツの生育に適していたからだけではない。人々がマツを必要とし、育ててきたからでもあった。
+瀬戸内のアカマツ林には、気候や地質だけでなく、人が森林を使い、育ててきた歴史も重なっている。どのような産業がそれぞれの山の姿に影響したのか。田中氏らのように、建物に残る木材からその歴史をたどる方法もある。
 
 海辺から塩田が消えたあと、山では森林の変化が続いている。
