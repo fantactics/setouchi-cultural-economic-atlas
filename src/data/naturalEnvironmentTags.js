@@ -25,7 +25,7 @@ export const naturalConditionRules = [
   {tag:'軟水', pattern:/軟水|鉄分.*少な.*水|ミネラル.*少な.*水/},
   {tag:'少雨', pattern:/少雨|雨量が少な|雨が少な|降水量が少な|降水量は少な|水不足が続|乾燥した気候/},
   {tag:'雨陰', pattern:/雨陰|山地が雨雲を|山が雨を遮|雨雲を遮|湿った風を遮|山で雨を降らせ/},
-  {tag:'急流', pattern:/急流|急潮|速い潮|潮が速|潮流が速|激しい潮流|速い流れ|川は短く.*急|急な川|川.{0,14}勾配が急/},
+  {tag:'急流', pattern:/急流|河川の急流|川は短く.*急|急な川|川.{0,14}勾配が急/},
   {tag:'波浪', pattern:/波浪|波の強さ|打ち寄せる波|波を受け|波が荒い|波の影響/},
   {tag:'潮汐', pattern:/潮汐|干満|満潮|干潮|満ち潮|引き潮|潮の満ち引き|潮位|潮待ち|潮が引く|潮が満ちる/},
   {tag:'西風', pattern:/西風|西から吹く風|強い西風/},
@@ -58,8 +58,9 @@ export const naturalConditionRules = [
   {tag:'塩分', pattern:/塩分|塩分濃度|汽水|汽水域/},
   {tag:'津波', pattern:/津波|津波浸水|津波被害|津波リスク/},
   {tag:'台風', pattern:/台風|暴風雨|高潮/},
-  {tag:'砂州', pattern:/砂州|州が伸び|砂が堆積/},
-  {tag:'砂嘴', pattern:/砂嘴|海へ伸びた砂の土地|細長い砂の土地/},
+  {tag:'砂州・砂嘴', pattern:/砂州|砂嘴|砂の堆積で海岸に伸びる|細長い砂の土地/},
+  {tag:'潟湖', pattern:/潟湖|ラグーン|砂州.{0,20}囲.{0,10}水域/},
+  {tag:'陸繋島', pattern:/陸繋島|トンボロ|陸続き.{0,12}島/},
   {tag:'花崗岩',pattern:/花崗岩/},
   {tag:'真砂土',pattern:/真砂土|マサ土|まさ土/},
   {tag:'土石流',pattern:/土石流/},
@@ -102,7 +103,7 @@ export const naturalConditionAnchors = {
   'sanuki-store-the-rain':['少雨','急流','雨陰'],
   'kojima-from-cotton-to-jeans':['干潟','少雨'],
   'ports-that-needed-waiting':['潮汐','季節風'],
-  'imabari-why-shipbuilding':['急流','入り江'],
+  'imabari-why-shipbuilding':['潮流','入り江'],
   'niihama-after-copper':['鉱床','斜面'],
   'shodoshima-open-island':['多島海'],
   'shodoshima-somen-to-sesame-oil':['少雨','季節風','日照'],
@@ -113,12 +114,12 @@ export const naturalConditionAnchors = {
   'mitarai-economy-of-waiting':['潮汐','季節風'],
   'yanai-trade-profit-to-whitewalls':['河口'],
   'mihara-castle-to-multimodal-city':['河口','斜面'],
-  'matsuyama-three-centers-one-city':['砂嘴','遠浅','西風'],
-  'hiketa-castle-port-town':['岬','入り江','潮汐'],
+  'matsuyama-three-centers-one-city':['砂州・砂嘴','遠浅','西風'],
+  'hiketa-castle-port-town':['砂州・砂嘴','陸繋島','潟湖'],
   'ako-after-salt-fields':['日照','干潟','潮汐'],
-  'takamatsu-sea-castle-to-gateway':['河口','砂州','遠浅'],
-  'tai-meshi-two-seas':['急流','黒潮','リアス海岸'],
-  'shimotsui-tako-meshi':['急流','岩礁'],
+  'takamatsu-sea-castle-to-gateway':['河口','砂州・砂嘴','遠浅'],
+  'tai-meshi-two-seas':['潮流','黒潮','リアス海岸'],
+  'shimotsui-tako-meshi':['潮流','岩礁'],
   'shimonoseki-resource-made-by-market':['砂礫底','潮流','海峡'],
   'oysters-taste-of-small-seas':['河口','栄養塩','海水交換'],
   'hijiki-tidal-time':['潮汐','岩礁'],
@@ -133,9 +134,9 @@ export const naturalConditionAnchors = {
   'sakaide-salt-fields-to-industry':['干潟','潮汐'],
   'ako-salt-fields-to-city':['干潟','潮汐'],
   'sawara-spring-two-gates':['水温','海峡'],
-  'kada-sea-bream-one-line':['急流','海峡'],
-  'kitan-strait-tai-to-shirasu':['急流','海峡'],
-  'kada-sea-bream-distribution-ecosystem':['急流','海峡'],
+  'kada-sea-bream-one-line':['潮流','海峡'],
+  'kitan-strait-tai-to-shirasu':['潮流','海峡'],
+  'kada-sea-bream-distribution-ecosystem':['潮流','海峡'],
   'kada-steel-data-center-transition':['津波','河口'],
   'shimotsui-hijiki-peperoncino':['潮流','波浪','岩礁'],
   'tomo-two-act-tidal-port':['潮汐','季節風'],
@@ -152,7 +153,7 @@ export const naturalConditionAnchors = {
   'kojima-island-cycling-without-consumption':['多島海'],
   'kojima-island-bubble-villas-second-life':['多島海']
 };
-// Older essays occasionally use 潮流 instead of 急流 (both are natural conditions).
+// 潮流 (seawater) and 急流 (river) are distinct physical conditions.
 naturalConditionRules.push({tag:'潮流',pattern:/潮流|潮の流れ|海流|流れの速い海|激しい潮/});
 naturalConditionVocabulary.push('潮流');
 
@@ -163,6 +164,20 @@ const excludedBySlug={
   'soy-sauce-lees-to-chomeiso':['塩分'],
   'fish-waste-to-feed-and-citrus':['海峡'],
   'kojima-jeans-circular-economy':['少雨']
+};
+
+
+// Reader-facing taxonomy: broad tags are used for discovery, not to mirror
+// every specialized geomorphological term. Keep scientific terms as search aliases.
+// 砂州・砂嘴 groups related depositional landforms; 陸繋島 and 潟湖 describe distinct
+// resulting landforms, and 砂浜/干潟 remain separate environments.
+// More-specific tags take precedence over redundant generic labels.
+const subordinateTags={
+  '花崗岩':['地質'],
+  '火山':['地質'],
+  'アカマツ林':['植生'],
+  '植生遷移':['植生'],
+  '砂礫底':['砂底'],
 };
 
 const articleParts = (article) => ({
@@ -189,7 +204,9 @@ export const getNaturalConditionTags=(article, limit=3)=>{
     return {tag,score,index};
   }).filter((x)=>x.score>=4 && !anchors.includes(x.tag) && !excluded.has(x.tag))
     .sort((a,b)=>b.score-a.score||a.index-b.index);
-  return [...anchors,...candidates.map((x)=>x.tag)].slice(0,Math.max(0,limit));
+  const selected=[...new Set([...anchors,...candidates.map((x)=>x.tag)])];
+  const redundant=new Set(selected.flatMap(tag=>subordinateTags[tag]||[]));
+  return selected.filter(tag=>!redundant.has(tag)).slice(0,Math.max(0,limit));
 };
 
 export const naturalConditionTagIndex=(articles)=>{
