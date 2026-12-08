@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'okayama-igusa-fields-to-hanagoza':['agriculture','industry'],
   'setouchi-beach-sand-budget':['sea','tourism'],
   'setouchi-tidal-power':['sea','industry','ports'],
   'setouchi-tidal-ai-data-centers':['industry','sea'],
