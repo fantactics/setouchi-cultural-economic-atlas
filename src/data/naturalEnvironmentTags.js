@@ -76,7 +76,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
-  'okayama-igusa-fields-to-hanagoza':['少雨','土壌','河口'],
+  'okayama-igusa-fields-to-hanagoza':['少雨','土壌'],
   'kurushima-tides-and-navigation':['潮流','海峡','潮汐'],
   'setouchi-tidal-power':['潮流','海峡','潮汐'],
   'setouchi-tidal-ai-data-centers':['潮流','海峡'],
