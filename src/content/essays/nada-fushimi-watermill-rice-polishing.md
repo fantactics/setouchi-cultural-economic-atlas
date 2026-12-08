@@ -11,7 +11,7 @@ lead: "急勾配の住吉川と、酒蔵のそばをゆっくり流れる伏見�
 narrativeMode: "sketch"
 provisionalConclusion: "灘では六甲山地の隆起がもたらした急流が水車精米を支え、伏見では近代の人工水路が水力利用を広げた。電力によって精米動力の地理的制約が弱まっても酒造業の集積は残っている。"
 openQuestions: ["江戸時代の伏見の水車精米の実態","1911年の四つの精米所の酒造用・食用米の内訳"]
-sources: [{"id":1,"title":"六甲・淡路島断層帯","publisher":"地震調査研究推進本部","url":"https://www.jishin.go.jp/regional_seismicity/rs_katsudanso/rs_kat_rokko_awajishima/"},{"id":2,"title":"瀬戸内海国立公園（六甲地域）の概況","publisher":"環境省","url":"https://www.env.go.jp/park/content/000085295.pdf"},{"id":3,"title":"水車精米","publisher":"灘酒研究会・灘の酒用語集","url":"https://www.nada-ken.com/main/jp/index_su/555.html"},{"id":4,"title":"日本酒図書館 第7巻 日本酒の歴史（後）","publisher":"菊正宗酒造","url":"https://www.kikumasamune.co.jp/toshokan/07/07_04.html"},{"id":5,"title":"灘目の水車","publisher":"神戸市東灘区","url":"https://www.city.kobe.lg.jp/b07715/kuyakusho/higashinadaku/shoukai/townmap/bunka/gm_09.html"},{"id":6,"title":"灘の酒造用具","publisher":"文化庁・日本遺産ポータルサイト","url":"https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5210/"},{"id":7,"title":"琵琶湖疏水と産業の展開","publisher":"京都市・文化的景観調査報告書","url":"https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/01/okazaki_05.pdf"},{"id":8,"title":"伏見の近代産業への飛躍","publisher":"京都市伏見区","url":"https://www.city.kyoto.lg.jp/fushimi/page/0000013327.html"},{"id":9,"title":"灘百選・史跡／遺構②（水車新田）","publisher":"神戸市灘区","url":"https://www.city.kobe.lg.jp/c63604/kuyakusho/nadaku/shokai/miryoku/hyakusen/hyakusennokaiiseki2.html"},{"id":10,"title":"住吉川の写真（CC BY-SA 4.0）","publisher":"Wikimedia Commons／桂鷺淵","url":"https://commons.wikimedia.org/wiki/File:Sumiyoshi_river_from_Shin-tantaka_bridge_2018_a.jpg"},{"id":11,"title":"伏見の月桂冠の写真（CC BY 2.5）","publisher":"Wikimedia Commons／663highland","url":"https://commons.wikimedia.org/wiki/File:Gekkeikan_Sake_Brewing01st3200.jpg"}]
+sources: [{"id":1,"title":"六甲・淡路島断層帯","publisher":"地震調査研究推進本部","url":"https://www.jishin.go.jp/regional_seismicity/rs_katsudanso/rs_kat_rokko_awajishima/"},{"id":2,"title":"瀬戸内海国立公園（六甲地域）の概況","publisher":"環境省","url":"https://www.env.go.jp/park/content/000085295.pdf"},{"id":3,"title":"水車精米","publisher":"灘酒研究会・灘の酒用語集","url":"https://www.nada-ken.com/main/jp/index_su/555.html"},{"id":4,"title":"日本酒図書館 第7巻 日本酒の歴史（後）","publisher":"菊正宗酒造","url":"https://www.kikumasamune.co.jp/toshokan/07/07_04.html"},{"id":5,"title":"灘目の水車","publisher":"神戸市東灘区","url":"https://www.city.kobe.lg.jp/b07715/kuyakusho/higashinadaku/shoukai/townmap/bunka/gm_09.html"},{"id":6,"title":"灘の酒造用具","publisher":"文化庁・日本遺産ポータルサイト","url":"https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5210/"},{"id":7,"title":"琵琶湖疏水と産業の展開","publisher":"京都市・文化的景観調査報告書","url":"https://kyoto-bunkaisan.city.kyoto.lg.jp/report/pdf/tyousa/01/okazaki_05.pdf"},{"id":8,"title":"伏見の近代産業への飛躍","publisher":"京都市伏見区","url":"https://www.city.kyoto.lg.jp/fushimi/page/0000013327.html"},{"id":9,"title":"灘百選・史跡／遺構②（水車新田）","publisher":"神戸市灘区","url":"https://www.city.kobe.lg.jp/c63604/kuyakusho/nadaku/shokai/miryoku/hyakusen/hyakusennokaiiseki2.html"},{"id":10,"title":"住吉川の写真（CC BY-SA 4.0）","publisher":"Wikimedia Commons／桂鷺淵","url":"https://commons.wikimedia.org/wiki/File:Sumiyoshi_river_from_Shin-tantaka_bridge_2018_a.jpg"},{"id":11,"title":"伏見の月桂冠の写真（CC BY 2.5）","publisher":"Wikimedia Commons／663highland","url":"https://commons.wikimedia.org/wiki/File:Gekkeikan_Sake_Brewing01st3200.jpg"},{"id":12,"title":"兵庫県の酒造習俗","publisher":"文化庁・日本遺産ポータルサイト","url":"https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/5199/"}]
 researchLinks: []
 migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermill-rice-polishing/"}
 ---
@@ -35,6 +35,8 @@ migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermil
 この大きな高低差を、住吉川、芦屋川、石屋川、都賀川などの河川が一気に流れ下る。
 
 江戸時代、人々はこの急流を動力として利用した。川沿いに水車小屋が建ち並び、菜種油の搾油や小麦の製粉、そして酒米の精米が行われるようになった。 [3](#source-3) [5](#source-5)
+
+都賀川上流の水車新田では、当初、灯油にする菜種油の生産に水車が使われた。神戸市灘区の解説によると、19世紀初め以降、幕府の統制による菜種の入荷減少や他地域の水車業の発達などを背景に、酒米の精米へと転換したという。急流の動力は、酒造業のためだけに使われてきたわけではなかった。 [9](#source-9)
 
 ## 灘の酒造業を育てた水車精米
 
@@ -71,7 +73,9 @@ migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermil
 
 疏水は舟運だけでなく、水車を動かして工業を振興することも目的としていた。
 
-京都市の調査報告書によれば、1911年には伏見町の四つの精米所が疏水の水車動力を利用していた。 [7](#source-7) [8](#source-8)
+京都市の文化的景観調査報告書によれば、1911年には伏見町の四つの精米所が疏水の水車動力を利用していた。同じ報告書の1919年の記録では、水車動力を使う伏見の事業所に酒造場二戸が挙げられている一方、精米所は挙げられていない。酒米の精米などには電力の利用も広がっていたという。 [7](#source-7) [8](#source-8)
+
+ただし、この記録は疏水の利用についてのものであり、明治以前の伏見に水車精米が一切なかったことを証明するものではない。
 
 酒造りのための良質な地下水は、もともと足元にあった。大量の米を磨くための新たな動力は、遠く琵琶湖から引いてきた水がもたらしたのである。
 
@@ -90,7 +94,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/nada-fushimi-watermil
 
 精米機を動かすために、酒蔵の近くに急流がある必要はなくなった。
 
-それでも、灘と伏見には大規模な酒造業が残っている。
+それでも、灘と伏見には大規模な酒造業が残っている。もっとも、水力だけで酒造業の成立や発展を説明できるわけではない。文化庁の解説では、灘の酒造業の発展を支えた条件として、酒米や水、港湾、丹波杜氏の技術も挙げられている。 [12](#source-12)
 
 灘では、百万年にわたる地殻変動がつくった高低差を、人々が動力として利用した。
 
