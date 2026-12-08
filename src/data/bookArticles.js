@@ -1,4 +1,70 @@
 export const bookArticles = [
+{
+  "slug": "setouchi-beach-sand-budget",
+  "part": "海辺の景色は、誰がつくるのか",
+  "title": "白砂青松の風景は、あと何年残るのか",
+  "subtitle": "砂の収支から瀬戸内の砂浜の寿命をラフに試算する",
+  "cities": [
+    "観音寺",
+    "三豊",
+    "さぬき",
+    "玉野",
+    "有明浜",
+    "父母ヶ浜",
+    "津田の松原",
+    "渋川海岸"
+  ],
+  "keywords": [
+    "砂浜",
+    "海岸侵食",
+    "漂砂",
+    "砂の収支",
+    "流砂系",
+    "養浜",
+    "ダム",
+    "白砂青松"
+  ],
+  "lead": "瀬戸内の白砂青松は、あと何年残るのか。砂浜は海底・干潟・海岸の間で砂が行き来する動的な風景。山のダムから養浜まで、砂の収支と地域の景観を考える。",
+  "sections": [],
+  "sources": [
+    {
+      "id": 1,
+      "title": "地形図の判読による全国の砂礫浜における汀線変化の把握",
+      "publisher": "土木学会論文集B2",
+      "url": "https://www.jstage.jst.go.jp/article/kaigan/78/2/78_I_571/_article/-char/ja"
+    },
+    {
+      "id": 2,
+      "title": "海岸研究室・海浜過程",
+      "publisher": "国土技術政策総合研究所",
+      "url": "https://wwwdisaster.nilim.go.jp/lab/fcg/labo/01_06.html"
+    },
+    {
+      "id": 3,
+      "title": "侵食対策事業",
+      "publisher": "香川県",
+      "url": "https://www.pref.kagawa.lg.jp/kowan/jigyo/job02-3.html"
+    },
+    {
+      "id": 4,
+      "title": "渋川海岸高潮事業",
+      "publisher": "岡山県",
+      "url": "https://www.pref.okayama.jp/page/409934.html"
+    },
+    {
+      "id": 5,
+      "title": "河川砂防技術研究開発 海岸技術分野",
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/river/gijutsu/tiiki_kaigan/theme.html"
+    },
+    {
+      "id": 6,
+      "title": "総合的な土砂管理",
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/mizukokudo/sabo/dosyakanri.html"
+    }
+  ]
+},
   {
     "slug": "oyster-shells-where-they-go",
     "part": "捨てずに循環させる取り組み",
@@ -11691,7 +11757,7 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+export const storyOrder = ["setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
