@@ -9,7 +9,7 @@ cultureTags: ["みかん栽培", "石積み"]
 imageUrl: "https://i0.wp.com/quageo.kyotrad.com/wp-content/uploads/2022/05/279711722_405172511411334_8156135131445673413_n.jpg?ssl=1&w=775"
 alt: "有田川を挟んで望む、山腹の斜面に不揃いな緑の模様を描くみかんの段々畑"
 photoCredit: "写真：クアトロのジオ紀行（2022年5月撮影）"
-sources: [{"label":"原研究ノート｜斜面がすごいことになってる 有田町だんだんミカン畑の山アート（クアトロのジオ紀行）","url":"https://quageo.kyotrad.com/?p=775"},{"label":"有田・下津地域の石積み階段園みかんシステム｜農林水産省","url":"https://www.maff.go.jp/j/nousin/kantai/giahs_arida_shimotsu.html"},{"label":"有田・下津地域の世界農業遺産認定｜農林水産省（2025年8月27日）","url":"https://www.maff.go.jp/j/press/nousin/kantai/250827.html"},{"label":"有田地域農業遺産申請資料｜陽地・陰地、平地の少なさと石積みの技術","url":"https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-1.pdf"},{"label":"有田地域農業遺産申請資料｜山頂の雑木林と川の役割","url":"https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-6.pdf"},{"label":"有田みかん産地の表層地質と土壌保水性｜和歌山県2010年","url":"https://www.pref.wakayama.lg.jp/prefg/070100/070109/kanko/3_1_3_11_kenpo_senter11_d/fil/11_kenhou_05.pdf"},{"label":"和歌山県｜みかんのテロワール（傾斜地と石垣）","url":"https://www.pref.wakayama.lg.jp/prefg/071700/kokunai/brandshien/R2/d00205865.html"},{"label":"有田川町｜景観の成立と山地・平地のみかん畑","url":"https://www.town.aridagawa.lg.jp/material/files/group/30/1_1_outline.pdf"},{"label":"早和果樹園｜ハウスにビニールをはりました（2023年9月5日）","url":"https://www.sowakajuen.co.jp/blog/agriculture/p19320/"},{"label":"早和果樹園｜高品質栽培マルドリ方式","url":"https://www.sowakajuen.co.jp/industry_1/marudori/"},{"label":"早和果樹園｜みかん栽培日記・マルチシート被覆","url":"https://www.sowakajuen.co.jp/news/p8418/"},{"label":"早和果樹園｜有田みかんの品種と気候・栽培","url":"https://sowakajuen.com/f/faq"},{"label":"蜂久農園｜品種別の収穫時期とマルチシート","url":"https://www.tamuramikan89.com/smartphone/mikan.html"}]
+sources: [{"label":"原研究ノート｜斜面がすごいことになってる 有田町だんだんミカン畑の山アート（クアトロのジオ紀行）","url":"https://quageo.kyotrad.com/?p=775"},{"label":"有田・下津地域の石積み階段園みかんシステム｜農林水産省","url":"https://www.maff.go.jp/j/nousin/kantai/giahs_arida_shimotsu.html"},{"label":"有田・下津地域の世界農業遺産認定｜農林水産省（2025年8月27日）","url":"https://www.maff.go.jp/j/press/nousin/kantai/250827.html"},{"label":"有田地域農業遺産申請資料｜陽地・陰地、平地の少なさと石積みの技術","url":"https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-1.pdf"},{"label":"有田地域農業遺産申請資料｜山頂の雑木林と川の役割","url":"https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_arida-6.pdf"},{"label":"宮本久美・前田隆昭（2010）有田ミカン産地の表層地質による地帯区分と土壌保水性｜和歌山県農林水産総合技術センター研究報告11号、35–43頁","url":"https://www.pref.wakayama.lg.jp/prefg/070100/070109/gaiyou/002/seika/kenkyuseika_d/fil/11_kenhou_05.pdf"},{"label":"和歌山県｜みかんのテロワール（傾斜地と石垣）","url":"https://www.pref.wakayama.lg.jp/prefg/071700/kokunai/brandshien/R2/d00205865.html"},{"label":"有田川町｜景観の成立と山地・平地のみかん畑","url":"https://www.town.aridagawa.lg.jp/material/files/group/30/1_1_outline.pdf"},{"label":"早和果樹園｜ハウスにビニールをはりました（2023年9月5日）","url":"https://www.sowakajuen.co.jp/blog/agriculture/p19320/"},{"label":"早和果樹園｜高品質栽培マルドリ方式","url":"https://www.sowakajuen.co.jp/industry_1/marudori/"},{"label":"早和果樹園｜みかん栽培日記・マルチシート被覆","url":"https://www.sowakajuen.co.jp/news/p8418/"},{"label":"早和果樹園｜有田みかんの品種と気候・栽培","url":"https://sowakajuen.com/f/faq"},{"label":"蜂久農園｜品種別の収穫時期とマルチシート","url":"https://www.tamuramikan89.com/smartphone/mikan.html"}]
 ---
 
 ## 川の向こうに、つぎはぎの山がある
@@ -29,6 +29,18 @@ sources: [{"label":"原研究ノート｜斜面がすごいことになってる
 しかし、木を植えるだけでは、斜面の土は流れてしまう。山を切り開いて出た石を積み、場所によっては河原の丸石も使い、細長い段を築いた。石垣は土を留め、水を逃がし、日差しを受ける。山に引かれた幾筋もの線は、人が何世代もかけてつくった畑の輪郭だ。
 
 開墾は一度に進んだのではない。江戸時代から石積みの畑が増え、みかんの需要が伸びた1960年代には、さらに高い斜面へ園地が広がった。上のほうに残る雑木林は、雨で土が流れるのを抑え、風を和らげる役割も果たす。どこまで畑にし、どこを森に残すか。その選択もまた山肌に刻まれている。
+
+## 地質図から、水の与え方を考える
+
+水はけがよい土地はみかんに向くといわれる。けれども、どの程度乾くのかは、斜面の向きだけではわからない。
+
+和歌山県果樹試験場の宮本久美氏と前田隆昭氏は、干ばつや多雨による収量・品質の不安定さに着目し、有田の77園地で土壌を調べた。2010年の論文では、地表付近の地質をもとに産地を五つの地帯に分け、根の分布や土壌の保水性を比較している。
+
+調査した園地の約半数では根域が30センチ以下で、細根が分布する層が20センチ以下の園地も64％あった。両氏は、根の下の土層が緻密で硬いことが、根を浅くする要因の一つと考察している。
+
+保水性にも地帯ごとの傾向があった。堆積岩を母材とする土壌には乾きやすい園地が多く、第四紀の堆積層や変成岩地帯の棚田には水を蓄えやすい園地も多かった。ただし、同じ地帯の中でも園地ごとの違いは大きい。両氏は地質による区分を灌水情報に活用する可能性を示しているが、地質だけで個々の畑の適切な水量が決まるわけではない。
+
+地質図は、何千万年も前の大地の歴史だけを伝えるものではない。今日みかんの木にどれだけ水を与えるかを考える手掛かりにもなる。
 
 ## 十年の時間――木が育ち、畑が変わる
 
