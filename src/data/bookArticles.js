@@ -25,6 +25,7 @@ export const bookArticles = [
     "白砂青松"
   ],
   "lead": "瀬戸内の白砂青松は、あと何年残るのか。砂浜は海底・干潟・海岸の間で砂が行き来する動的な風景。山のダムから養浜まで、砂の収支と地域の景観を考える。",
+  "heroPhoto": {"imageUrl":"https://commons.wikimedia.org/wiki/Special:FilePath/Ariakehama.jpg?width=1400","title":"観音寺市・有明浜","alt":"香川県観音寺市の有明浜の砂浜","caption":"有明浜（2015年撮影）","kind":"photo","author":"Dokudami","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","sourcePage":"https://commons.wikimedia.org/wiki/File:Ariakehama.jpg"},
   "sections": [],
   "sources": [
     {
