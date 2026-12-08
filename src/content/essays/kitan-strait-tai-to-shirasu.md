@@ -10,7 +10,7 @@ lead: "加太の港から友ヶ島を眺めると、島々の間を抜けて大�
 provisionalConclusion: "加太の一本釣りと大阪湾の船びき網は、魚の成長段階・漁法・鮮度保持の違いを示す。春の大阪湾シラスは主に紀伊水道など外海で発生し流入する一方、初夏から秋には湾内生まれも漁獲対象になる。友ヶ島周辺の海流構造は外海と湾をつなぐが、来遊を単一の流れだけで説明できない。2017年の岸和田共同荷捌き場は水揚げから落札まで約5分に短縮し、泉州の加工業者は釜揚げや乾燥で商品価値をつくる。海峡から漁法、集荷、加工までが一つの食文化を支える。"
 openQuestions: ["季節ごとの紀伊水道から大阪湾への仔魚加入量と友ヶ島反流の関係を観測データで確かめられるか","岸和田の共同荷捌き場による鮮度・魚価改善はいつどの程度発現したか","泉州沿岸の小規模加工業者と共同荷捌き場の商流はどのようにつながっているか"]
 researchLinks: [{"label":"加太で真鯛を釣る漁師の指先","href":"/setouchi-cultural-economic-atlas/book/kada-sea-bream-one-line/"},{"label":"大阪湾・紀伊水道の魚の季節をたどる","href":"/setouchi-cultural-economic-atlas/book/sawara-spring-two-gates/"}]
-sources: [{"id":1,"title":"和歌山の海の恵み――加太の真鯛","publisher":"和歌山県","url":"https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/w54/04_05/index.html"},{"id":2,"title":"真鯛――加太の真鯛","publisher":"和歌山市","url":"https://www.city.wakayama.wakayama.jp/kurashi/sangyo_koyo_roudou/nougyou/1067323.html"},{"id":3,"title":"大阪産（もん）魚介類・いわししらす","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120130/suisan/fish/f01.html"},{"id":4,"title":"大阪湾での漁法（船びき網）","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120130/suisan/o-gyogyou/gyoho.html"},{"id":5,"title":"釣り場・乗合船","publisher":"岬町","url":"https://www.town.misaki.osaka.jp/soshiki/toshi_seibi/sangyo/kannkou/leisure/fishing/181.html"},{"id":6,"title":"まちのあゆみと現況","publisher":"岬町","url":"https://www.town.misaki.osaka.jp/chousei/gaiyou/1758.html"},{"id":7,"title":"大阪湾の潮流と友ヶ島反流","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120070/kankyohozen/osaka-wan/wrackdisposalplan.html"},{"id":8,"title":"漁法紹介・船曳網漁","publisher":"大阪府漁業協同組合連合会","url":"https://www.osakagyoren.or.jp/osakabay/fishing/"},{"id":9,"title":"シラス情報（大阪湾・紀伊水道）","publisher":"兵庫県立農林水産技術総合センター","url":"https://www.hyogo-suigi.jp/ki/so/"},{"id":10,"title":"西鳥取漁港","publisher":"阪南市観光協会","url":"https://hannan-tb.jp/spot/detail.php?archive=4&pkId=59"},{"id":11,"title":"横田水産の釜揚げしらす","publisher":"阪南市観光協会","url":"https://hannan-tb.jp/spot/detail.php?archive=4&pkId=124"}]
+sources: [{"id":1,"title":"和歌山の海の恵み――加太の真鯛","publisher":"和歌山県","url":"https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/w54/04_05/index.html"},{"id":2,"title":"真鯛――加太の真鯛","publisher":"和歌山市","url":"https://www.city.wakayama.wakayama.jp/kurashi/sangyo_koyo_roudou/nougyou/1067323.html"},{"id":3,"title":"大阪産（もん）魚介類・いわししらす","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120130/suisan/fish/f01.html"},{"id":4,"title":"大阪湾での漁法（船びき網）","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120130/suisan/o-gyogyou/gyoho.html"},{"id":5,"title":"釣り場・乗合船","publisher":"岬町","url":"https://www.town.misaki.osaka.jp/soshiki/toshi_seibi/sangyo/kannkou/leisure/fishing/181.html"},{"id":6,"title":"まちのあゆみと現況","publisher":"岬町","url":"https://www.town.misaki.osaka.jp/chousei/gaiyou/1758.html"},{"id":7,"title":"大阪湾の潮流と友ヶ島反流","publisher":"大阪府","url":"https://www.pref.osaka.lg.jp/o120070/kankyohozen/osaka-wan/wrackdisposalplan.html"},{"id":8,"title":"漁法紹介・船曳網漁","publisher":"大阪府漁業協同組合連合会","url":"https://www.osakagyoren.or.jp/osakabay/fishing/"},{"id":9,"title":"シラス情報（大阪湾・紀伊水道）","publisher":"兵庫県立農林水産技術総合センター","url":"https://www.hyogo-suigi.jp/ki/so/"},{"id":10,"title":"西鳥取漁港","publisher":"阪南市観光協会","url":"https://hannan-tb.jp/spot/detail.php?archive=4&pkId=59"},{"id":11,"title":"横田水産の釜揚げしらす","publisher":"阪南市観光協会","url":"https://hannan-tb.jp/spot/detail.php?archive=4&pkId=124"},{"id":12,"title":"笠毛健生・白木喜章・柴木秀之・柳哲雄（2016）大阪湾に流入する春季カタクチシラスのモデル化","publisher":"土木学会論文集B2（海岸工学）72巻2号 I_1381–I_1386","url":"https://doi.org/10.2208/kaigan.72.I_1381"},{"id":13,"title":"安江尚孝（2010）紀伊水道東部海域におけるカタクチイワシシラスの生態と漁業管理に関する研究","publisher":"東京大学 学位論文要旨","url":"https://gakui.dl.itc.u-tokyo.ac.jp/cgi-bin/gazo.cgi?no=217307"},{"id":14,"title":"山本圭吾ほか（2018）大阪湾におけるカタクチイワシ シラス期の成長と環境の関係","publisher":"大阪府立環境農林水産総合研究所／Fisheries Science 84, 373–383","url":"https://www.knsk-osaka.jp/ronbun/2017/no03.html"}]
 migration: {"status":"generated-copy","publicUrl":"/book/kitan-strait-tai-to-shirasu/"}
 editorialPhotoPlacements:
   - afterHeading: "春のしらすは、遠い海で生まれた"
@@ -33,9 +33,21 @@ editorialPhotoPlacements:
 
 友ヶ島の北側には「友ヶ島反流」と呼ばれる流れもある。海峡から入った水がそのまま北へ一直線に進むのではなく、湾内の別の流れと交わり、回り込む場所もあるという。シラスの来遊も、潮と季節、外海での産卵状況に左右される。 [7](#source-7) [9](#source-9)
 
-春に泉州沖へ来るシラスには、紀伊水道などで生まれ、友ヶ島周辺を通る水に運ばれてきたものがいる。同じ湾の秋のシラスとは、育ち始めた海が違うこともある。 [3](#source-3) [9](#source-9)
+春に泉州沖へ来るシラスには、紀伊水道やさらに南の外海で生まれ、紀淡海峡を通る水に運ばれてきたものがいる。同じ湾の秋のシラスとは、育ち始めた海が違うこともある。 [3](#source-3) [9](#source-9)
 
 
+
+## 湾の外で生まれ、湾の中で育つ
+
+では、大阪湾の春のシラスの生産を左右するのは、湾内の栄養物質なのか、それとも湾外から入ってくる魚の数なのか。
+
+笠毛健生氏、白木喜章氏、柴木秀之氏、柳哲雄氏は2016年、海水の流動、栄養物質からプランクトンに至る生態系、シラスの移動を組み合わせた数値モデルを構築した。湾内への栄養物質の負荷量と湾外からのシラス加入量をそれぞれ変えて比較し、春のシラスの生産性は後者により強く依存する可能性を示した。これはモデルの条件下での結果であり、湾内の餌や水質が重要でないという意味ではない。 [12](#source-12)
+
+安江尚孝氏も2010年の学位論文で、紀伊水道東部の1991〜2004年の漁獲統計と卵密度の関係を分析している。日ノ御埼より北の海域では春の漁獲量が外域の卵密度と、夏の漁獲量が内域の卵密度と関係していた。安江氏は、春には外域、夏から秋には内域の産卵が主な供給源だと考察している。個々の魚の出生地を直接追跡した研究ではないが、海域を越えて資源がつながることを考える手掛かりになる。 [13](#source-13)
+
+大阪湾に入った魚はどのように育つのか。山本圭吾氏らは2018年、カタクチイワシの仔魚の耳石に一日ごとに刻まれる輪紋を調べた。2008年の大阪湾の試料では、水温23℃付近で日間成長率が最も高く、それ以上の水温での成長停滞には餌不足や溶存酸素の低下も関係する可能性があると考察している。 [14](#source-14)
+
+魚の生まれる海と育つ海、そして漁獲される海。春のしらす丼の向こうには、県境だけでなく湾の境界も越える生態系がある。
 
 ## しらす漁の二艘曳き網
 

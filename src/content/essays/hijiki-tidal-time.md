@@ -10,7 +10,7 @@ lead: "山口県の周防大島から南へ、沖家室大橋を渡った先に�
 researchLinks: [{"label":"現地写真｜沖家室島の夜の磯とひじきの干し場","href":"https://www.hijiki.online/process"},{"label":"現地写真｜沖家室島の磯とひじきの生産者","href":"https://happiness-yamaguchi.pref.yamaguchi.lg.jp/kiralink/202210/syokurepo/index.html"}]
 provisionalConclusion: "沖家室島は山口県周防大島の南に橋でつながる約1平方キロメートルの小島。ヒジキは潮間帯下部の岩に付着し、分布する地盤高と帯の広さは岩場の勾配・干満差に左右される。伊勢志摩の遠浅岩礁という一般例は沖家室島の実測地形と区別する。同島の生産者には一晩数トンの生ヒジキを運ぶ場合もあるが、ブランド商品は初期の新芽から一日分程度を厳選している。大量生産の断定を避け、採集量・加工・販売量の段階を区別する。"
 openQuestions: ["瀬戸内各地のヒジキ漁期と大潮周期の関係を比較できるか","天然採集・増殖・養殖の比率は地域ごとにどう違うか","ヒジキ加工法の地域差は食感や流通距離とどう結びついているか"]
-sources: [{"id":1,"title":"ヒジキ養殖マニュアル","publisher":"愛媛県農林水産研究所 水産研究センター","url":"https://www.pref.ehime.jp/uploaded/attachment/98525.pdf"},{"id":2,"title":"食レポ!!やまぐち 周防大島町編 沖家室ひじき","publisher":"山口県","url":"https://happiness-yamaguchi.pref.yamaguchi.lg.jp/kiralink/202210/syokurepo/index.html"},{"id":3,"title":"沖家室ひじきの生産過程","publisher":"沖家室ひじき（生産者）","url":"https://www.hijiki.online/process"},{"id":4,"title":"丹後の海の生き物（ヒジキ）","publisher":"京都府農林水産技術センター海洋センター","url":"https://www.pref.kyoto.jp/kaiyo/hijiki.html"},{"id":5,"title":"沖家室ひじき","publisher":"周防大島観光協会","url":"https://suo-oshima-kanko.net/spot/okikamuro-hijiki"},{"id":6,"title":"ひじきの産地・生息環境","publisher":"日本ひじき協議会","url":"https://www.hijiki.org/trivia-origin/"},{"id":7,"title":"伊勢ひじき（遠浅の岩場と海水の混合）","publisher":"農林水産省「にっぽん伝統食図鑑」","url":"https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/ise_hiziki.html"},{"id":8,"title":"ヒジキ資源手引き（潮間帯の生育高さと群落密度）","publisher":"大分県","url":"https://www.pref.oita.jp/uploaded/attachment/2099130.pdf"}]
+sources: [{"id":1,"title":"ヒジキ養殖マニュアル","publisher":"愛媛県農林水産研究所 水産研究センター","url":"https://www.pref.ehime.jp/uploaded/attachment/98525.pdf"},{"id":2,"title":"食レポ!!やまぐち 周防大島町編 沖家室ひじき","publisher":"山口県","url":"https://happiness-yamaguchi.pref.yamaguchi.lg.jp/kiralink/202210/syokurepo/index.html"},{"id":3,"title":"沖家室ひじきの生産過程","publisher":"沖家室ひじき（生産者）","url":"https://www.hijiki.online/process"},{"id":4,"title":"丹後の海の生き物（ヒジキ）","publisher":"京都府農林水産技術センター海洋センター","url":"https://www.pref.kyoto.jp/kaiyo/hijiki.html"},{"id":5,"title":"沖家室ひじき","publisher":"周防大島観光協会","url":"https://suo-oshima-kanko.net/spot/okikamuro-hijiki"},{"id":6,"title":"ひじきの産地・生息環境","publisher":"日本ひじき協議会","url":"https://www.hijiki.org/trivia-origin/"},{"id":7,"title":"伊勢ひじき（遠浅の岩場と海水の混合）","publisher":"農林水産省「にっぽん伝統食図鑑」","url":"https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/ise_hiziki.html"},{"id":8,"title":"ヒジキ資源手引き（潮間帯の生育高さと群落密度）","publisher":"大分県","url":"https://www.pref.oita.jp/uploaded/attachment/2099130.pdf"},{"id":9,"title":"ヒジキ資源管理・増殖手法の開発（平成25年度）","publisher":"大分県 水産研究部 浅海・内水面グループ","url":"https://www.pref.oita.jp/uploaded/attachment/186187.pdf"},{"id":10,"title":"伊藤龍星・寺脇利信・サトイト シリル グレン・北村等（2008）天然藻体のロープへの挟み込み法によるヒジキ養殖","publisher":"水産増殖 56巻1号 97–103頁","url":"https://doi.org/10.11233/aquaculturesci.56.97"}]
 migration: {"status":"generated-copy","publicUrl":"/book/hijiki-tidal-time/"}
 ---
 ## 周防大島の南、沖家室島の冬の磯
@@ -34,6 +34,16 @@ migration: {"status":"generated-copy","publicUrl":"/book/hijiki-tidal-time/"}
 国内のひじきの主な産地には、房総半島、伊勢志摩、紀伊半島、四国、九州などがある。農林水産省は伊勢志摩について、岩場の多い遠浅の海と、陸から届く栄養を含む海水と外海の水が混ざる環境を、産地の背景として紹介している。海藻が一株だけ生える岩と、まとまった群落が続く磯では、採れる量も仕事の規模も違う。 [6](#source-6) [7](#source-7)
 
 沖家室島の磯は、伊勢志摩の遠浅の岩礁と同じ形だと確認されているわけではない。実際に生産者は、波打ち際の凹凸ある岩場を歩き、船も寄れない場所で手刈りしている。それでも多いときには一晩で数トンの生のひじきを運ぶという。一方、商品化する「沖家室ひじき」は漁期の初めの新芽から厳選し、ほぼ一日分の収穫量に絞っている。豊かな磯を、量だけでなく品質と手仕事で価値に変える小さな産業だ。 [2](#source-2) [3](#source-3) [5](#source-5)
+
+## ひじきの畑は、人の手で増やせるか
+
+大分県の水産研究部では、ひじきの乱獲による資源の減少を防ぐため、岩場に新しい群落をつくる方法を研究してきた。2013年度の調査では、国東市で幼体が多く見られる高さが、海図の基準面（DL）から20〜50センチの範囲に集中していた。また、成熟の盛期は県南で5月頃、県北で7月頃と、同じ県内でも違っていたという。
+
+研究チームはこうした観測をもとに、卵が付着する建材ブロックを適した時期と高さに置き、育ったひじきをブロックごと移植する方法を試みた。 [9](#source-9)
+
+さらに伊藤龍星氏、寺脇利信氏、サトイト・シリル・グレン氏、北村等氏は、国東市で2000年11月から翌年5月にかけ、天然のひじきをロープに挟んで養殖する試験を行った。2008年の論文によると、春に急速に成長し、4月下旬から5月上旬にはロープ1メートルあたり約10キログラム（生重量）の生産が見込まれた。一方、収穫が遅くなると他の海藻や動物の付着が増えたという。 [10](#source-10)
+
+これらは国東での試験であって、沖家室島で同じ時期・高さ・収量が得られるとは限らない。沖家室の生産者は漁期初めの新芽を選んでいるから、量を増やす試験だけではその商品の価値を説明できない。自然の磯を利用する仕事と、ひじきの生育場所を人の手でつくる仕事を比べると、何を守り、何を増やすべきかという問いが生まれる。
 
 ## 引き潮で刈り、満ち潮で船に積む
 
