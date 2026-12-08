@@ -30,7 +30,8 @@ export const naturalConditionRules = [
   {tag:'潮汐', pattern:/潮汐|干満|満潮|干潮|満ち潮|引き潮|潮の満ち引き|潮位|潮待ち|潮が引く|潮が満ちる/},
   {tag:'西風', pattern:/西風|西から吹く風|強い西風/},
   {tag:'季節風', pattern:/季節風|冬の風|北西風|偏西風|風待ち|季節による風/},
-  {tag:'砂浜', pattern:/砂浜|海浜侵食|海岸侵食|浜幅|養浜|漂砂/},
+  {tag:'砂浜', pattern:/砂浜|海浜侵食|海岸侵食|浜幅|養浜/},
+  {tag:'漂砂', pattern:/漂砂|沿岸漂砂|沿岸方向.{0,10}砂.{0,8}移動|砂の収支/},
   {tag:'干潟', pattern:/干潟|干出する砂泥|砂泥の浅瀬|干潮時の砂浜/},
   {tag:'遠浅', pattern:/遠浅|浅瀬|浅い海|浅い砂底|浅い磯/},
   {tag:'砂底', pattern:/砂底|砂地|砂泥底|海底の砂/},
@@ -75,19 +76,30 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
-  'setouchi-beach-sand-budget':['砂浜','波浪','河口'],
+  'kurushima-tides-and-navigation':['潮流','海峡','潮汐'],
+  'setouchi-tidal-power':['潮流','海峡','潮汐'],
+  'setouchi-tidal-ai-data-centers':['潮流','海峡'],
+  'naoshima-water-across-sea':['少雨'],
+  'akitsu-saijo-soft-water-sake':['軟水'],
+  'miyajima-visitor-tax':[],
+  'oyster-shells-after-the-meal':[],
+  'oyster-shells-where-they-go':[],
+  'tadano-shido-industrial-ecosystem':[],
+  'miura-matsuyama-small-boiler-revolution':[],
+  'after-the-solar-farm':['洪水'],
+  'setouchi-beach-sand-budget':['砂浜','漂砂','河口'],
   'izumi-sanuki-mountain-chain':['地質','断層','海峡','海底地形'],
   'takahachi-wind-cave-silkworms':['風穴','気温差'],
   'rokko-natural-ice':['気温差','結氷'],
  'sanuki-plain-islands':['火山','隆起','多島海'],
- 'sanuki-fuji-erosion':['地質','花崗岩','火山'],
+ 'sanuki-fuji-erosion':['花崗岩','火山','斜面'],
   'ritsurin-garden-hydrology':['地下水','少雨','洪水'],
   'granite-soils-peach-olive':['花崗岩','真砂土','土石流'],
   'setouchi-250-submarine-caldrons':['海底地形','潮流','海峡'],
   'kashino-sunken-pension-village':['地下水','潮汐','洪水'],
   'salt-fields-fuel-supply-landscape':['少雨','日照','土壌'],
   'salt-fuel-pine-forests':['アカマツ林','植生遷移','植生'],
-  'nada-fushimi-watermill-rice-polishing':['断層','隆起','急流'],
+  'nada-fushimi-watermill-rice-polishing':['隆起','急流','河口'],
   'busshozan-onsen-buried-volcano':['火山','温泉','地下水'],
   'dogo-onsen-earthquakes-and-yukito':['温泉','断層','地殻変動'],
   'sanukite-stone-soundscape':['火山','地質'],
@@ -95,7 +107,7 @@ export const naturalConditionAnchors = {
   'setouchi-sea-gods-and-power':['多島海'],
   'iwagi-salt-pans-to-shrimp-ponds':['塩分','潮汐','日照'],
   'ushimado-nagahama-kinkai-two-reclaimed-landscapes':['塩分','干潟','土壌'],
-  'chichibugahama-sky-in-tide':['潮汐','遠浅','日照'],
+  'chichibugahama-sky-in-tide':['砂浜','潮汐','遠浅'],
   'ogushi-theatron-sea-as-stage':['岬','少雨','多島海'],
   'tatsuno-water-castle-and-soy-sauce':['軟水','斜面'],
   'tatara-bridge-citrus-seasons':['少雨','日照','斜面'],
@@ -105,7 +117,7 @@ export const naturalConditionAnchors = {
   'ports-that-needed-waiting':['潮汐','季節風'],
   'imabari-why-shipbuilding':['潮流','入り江'],
   'niihama-after-copper':['鉱床','斜面'],
-  'shodoshima-open-island':['多島海'],
+  'shodoshima-open-island':[],
   'shodoshima-somen-to-sesame-oil':['少雨','季節風','日照'],
   'faith-as-transport-map':['潮汐','季節風'],
   'iwakuni-river-city':['洪水','急流'],
@@ -196,7 +208,11 @@ export const getNaturalConditionTags=(article, limit=3)=>{
   const parts=articleParts(article);
   const vocabulary=new Set(naturalConditionVocabulary);
   const excluded=new Set(excludedBySlug[article.slug]||[]);
+  const curated=Object.hasOwn(naturalConditionAnchors,article.slug);
   const anchors=(naturalConditionAnchors[article.slug]||[]).filter((t)=>vocabulary.has(t)&&!excluded.has(t));
+  // A reviewed selection is authoritative, including an intentional empty list:
+  // mentioning a place or natural phenomenon does not make it a causal condition.
+  if(curated) return [...new Set(anchors)].slice(0,Math.max(0,limit));
   const candidates=naturalConditionRules.map(({tag,pattern},index)=>{
     const headingMatches=parts.headings.filter((x)=>pattern.test(x)).length;
     const paragraphMatches=parts.paragraphs.filter((x)=>pattern.test(x)).length;
