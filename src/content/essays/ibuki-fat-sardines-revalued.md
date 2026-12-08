@@ -9,7 +9,7 @@ heroPhotoId: "photo-ibuki-island"
 lead: "讃岐うどんの出汁を支える伊吹島のいりこ。ところが脂の多いカタクチイワシは、干すと品質が落ちやすく、畑の肥やしに回ることもあった。あえて干さず、釜揚げのまま急速冷凍する。島の人々と事業者の工夫で、扱いにくかった魚が食卓のごちそうに変わった。"
 provisionalConclusion: "伊吹島では、燧灘の漁場と島内の釜が近いことを生かして、カタクチイワシをすばやく加工してきた。脂の多い魚は乾燥した出汁用いりこに向かない場合があるが、島内で食べるほか、釜揚げ後に冷凍する道も選ばれるようになった。魚の価値は自然の性質だけでは決まらず、食べ方と加工方法によって変わる。海と加工場の近さが、その選択を支える。"
 openQuestions: ["漁獲量のうち脂イワシが占める割合は長期的にどう変化しているか","新商品化によって従来の肥料利用・島内消費からどれだけ高付加価値用途へ移行したか","脂肪量・水温・餌環境の関係を長期データで検証できるか"]
-sources: [{"id":1,"title":"かんおんじの「伊吹いりこ」","publisher":"観音寺市","url":"https://www.city.kanonji.kagawa.jp/soshiki/21/13865.html"},{"id":2,"title":"“伊吹いりこ”","publisher":"伊吹漁業協同組合","url":"https://www.kaibuki.jf-net.ne.jp/company1.html"},{"id":3,"title":"持続可能な漁業をめざす伊吹島プロジェクト「伊吹いりこ」脂イワシを有効活用！","publisher":"豊洲市場ドットコム","url":"https://www.tsukijiichiba.com/user/collection/1737"},{"id":4,"title":"「釜揚げいりこ」とは","publisher":"伊吹島プロジェクト","url":"https://ibukijima.com/kamaage/"},{"id":5,"title":"伊吹島プロジェクトとは","publisher":"伊吹島プロジェクト","url":"https://ibukijima.com/ibukijima/"},{"id":6,"title":"Café＆Meal MUJIで味わう伊吹島「釜揚げいりこ」の新たな魅力","publisher":"Café＆Meal MUJI","url":"https://cafemeal.muji.com/jp/effort/13"},{"id":7,"title":"伊吹島・釜揚げいりこ開発と急速冷凍技術","publisher":"かがわ産業支援財団","url":"https://www.kagawa-isf.jp/exam/test-2-2-16/"}]
+sources: [{"id":1,"title":"かんおんじの「伊吹いりこ」","publisher":"観音寺市","url":"https://www.city.kanonji.kagawa.jp/soshiki/21/13865.html"},{"id":2,"title":"“伊吹いりこ”","publisher":"伊吹漁業協同組合","url":"https://www.kaibuki.jf-net.ne.jp/company1.html"},{"id":3,"title":"持続可能な漁業をめざす伊吹島プロジェクト「伊吹いりこ」脂イワシを有効活用！","publisher":"豊洲市場ドットコム","url":"https://www.tsukijiichiba.com/user/collection/1737"},{"id":4,"title":"「釜揚げいりこ」とは","publisher":"伊吹島プロジェクト","url":"https://ibukijima.com/kamaage/"},{"id":5,"title":"伊吹島プロジェクトとは","publisher":"伊吹島プロジェクト","url":"https://ibukijima.com/ibukijima/"},{"id":6,"title":"Café＆Meal MUJIで味わう伊吹島「釜揚げいりこ」の新たな魅力","publisher":"Café＆Meal MUJI","url":"https://cafemeal.muji.com/jp/effort/13"},{"id":7,"title":"伊吹島・釜揚げいりこ開発と急速冷凍技術","publisher":"かがわ産業支援財団","url":"https://www.kagawa-isf.jp/exam/test-2-2-16/"},{"id":8,"title":"滝口明秀（1986）脂質含量の異なる煮干しいわしの脂質酸化の相違について","publisher":"日本水産学会誌 52巻6号 1029–1034頁","url":"https://doi.org/10.2331/suisan.52.1029"},{"id":9,"title":"久保加織・丹羽知佐子・堀越昌子・的場輝佳（2000）煮干し脂質の性状とその酸化がだし汁の風味に及ぼす影響","publisher":"日本調理科学会誌 33巻2号 192–197頁","url":"https://doi.org/10.11402/cookeryscience1995.33.2_192"}]
 migration: {"status":"generated-copy","publicUrl":"/book/ibuki-fat-sardines-revalued/"}
 editorialPhotoPlacements:
   - afterHeading: "うどんの出汁は、瀬戸内の小さな島から"
@@ -36,6 +36,14 @@ editorialPhotoPlacements:
 普通、魚は脂がのっていれば喜ばれる。
 
 ところが、出汁用のいりこでは事情が違う。脂が多いカタクチイワシは、干す過程で酸化しやすく、黄ばみやにおいが出たり、身が崩れやすくなったりする。身が締まり、脂の少ない魚の方が、良質な干しいりこに向いている。 [3](#source-3) [7](#source-7)
+
+なぜ、脂が多いと乾燥中に品質が変わるのだろう。
+
+千葉県水産試験場の滝口明秀氏は1986年、脂質含量の異なるカタクチイワシを25℃で乾燥させ、脂質の組成と組織内での分布を比較した。脂の多い魚では、乾燥初期に貯蔵脂肪が筋肉の内部へ移動する様子が顕微鏡で確認された。滝口氏は、体表付近で酸化した脂質が内部に移動し、そこにある別の脂質の酸化にも関わると考察している。脂の少ない魚では、この脂肪の移動は観察されなかった。 [8](#source-8)
+
+では、それは出汁の味にも関係するのか。滋賀大学の久保加織氏らは2000年、市販の煮干しの脂質を分析し、出汁の風味の評価と比較した。酸化が進んだ試料ほど魚臭さが強く、味の評価も低い傾向があったという。 [9](#source-9)
+
+これらは伊吹島の製品だけを調べた実験ではない。また、急速冷凍でも酸化を完全に止められるわけではない。けれども、魚の脂を価値に変えるには、その加工や保存の過程を考える必要があることがわかる。
 
 島では脂の多い魚を「脂イワシ」と呼んだ。出汁用の商品にはしにくく、以前は島の人が釜揚げのまま食べたり、畑の肥やしに回したりすることもあった。 [3](#source-3) [4](#source-4)
 
