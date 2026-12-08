@@ -8,6 +8,7 @@ keywords: ["砂浜","海岸侵食","漂砂","砂の収支","流砂系","養浜",
 lead: "白砂青松の風景は、あと何年残るのだろう。砂浜は波に削られ、海底や干潟との間で砂をやり取りしながら存在する。全国の砂浜減少、山のダムと海の砂の収支、養浜という苦渋の選択をたどる。"
 sources: [{"id":1,"title":"地形図の判読による全国の砂礫浜における汀線変化の把握（2022年）","publisher":"土木学会論文集B2（海岸工学）","url":"https://www.jstage.jst.go.jp/article/kaigan/78/2/78_I_571/_article/-char/ja"},{"id":2,"title":"海岸研究室・海浜過程（修正Bruun則）","publisher":"国土交通省 国土技術政策総合研究所","url":"https://wwwdisaster.nilim.go.jp/lab/fcg/labo/01_06.html"},{"id":3,"title":"侵食対策事業・津田港海岸琴林地区","publisher":"香川県","url":"https://www.pref.kagawa.lg.jp/kowan/jigyo/job02-3.html"},{"id":4,"title":"渋川海岸 高潮事業","publisher":"岡山県","url":"https://www.pref.okayama.jp/page/409934.html"},{"id":5,"title":"等深線変化モデルとBruun則に基づく海浜地形予測手法の研究","publisher":"国土交通省","url":"https://www.mlit.go.jp/river/gijutsu/tiiki_kaigan/theme.html"},{"id":6,"title":"総合的な土砂管理","publisher":"国土交通省","url":"https://www.mlit.go.jp/mizukokudo/sabo/dosyakanri.html"}]
 migration: {"status":"native-editorial","publicUrl":"/book/setouchi-beach-sand-budget/"}
+heroPhoto: {"imageUrl":"https://commons.wikimedia.org/wiki/Special:FilePath/Ariakehama.jpg?width=1400","title":"観音寺市・有明浜","alt":"香川県観音寺市の有明浜の砂浜","caption":"有明浜（2015年撮影）","kind":"photo","author":"Dokudami","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","sourcePage":"https://commons.wikimedia.org/wiki/File:Ariakehama.jpg"}
 published: "2026-12-08"
 ---
 
