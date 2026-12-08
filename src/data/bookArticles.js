@@ -3,7 +3,7 @@ export const bookArticles = [
   "slug": "setouchi-beach-sand-budget",
   "part": "海辺の景色は、誰がつくるのか",
   "title": "白砂青松の風景は、あと何年残るのか",
-  "subtitle": "砂の収支から瀬戸内の砂浜の寿命をラフに試算する",
+  "subtitle": "砂の収支から瀬戸内の砂浜の寿命を考えてみる",
   "cities": [
     "観音寺",
     "三豊",
