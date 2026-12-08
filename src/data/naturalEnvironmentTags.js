@@ -30,6 +30,7 @@ export const naturalConditionRules = [
   {tag:'潮汐', pattern:/潮汐|干満|満潮|干潮|満ち潮|引き潮|潮の満ち引き|潮位|潮待ち|潮が引く|潮が満ちる/},
   {tag:'西風', pattern:/西風|西から吹く風|強い西風/},
   {tag:'季節風', pattern:/季節風|冬の風|北西風|偏西風|風待ち|季節による風/},
+  {tag:'砂浜', pattern:/砂浜|海浜侵食|海岸侵食|浜幅|養浜|漂砂/},
   {tag:'干潟', pattern:/干潟|干出する砂泥|砂泥の浅瀬|干潮時の砂浜/},
   {tag:'遠浅', pattern:/遠浅|浅瀬|浅い海|浅い砂底|浅い磯/},
   {tag:'砂底', pattern:/砂底|砂地|砂泥底|海底の砂/},
@@ -73,6 +74,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
+  'setouchi-beach-sand-budget':['砂浜','波浪','河口'],
   'izumi-sanuki-mountain-chain':['地質','断層','海峡','海底地形'],
   'takahachi-wind-cave-silkworms':['風穴','気温差'],
   'rokko-natural-ice':['気温差','結氷'],
