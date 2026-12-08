@@ -1,5 +1,104 @@
 export const bookArticles = [
 {
+  "slug": "okayama-igusa-fields-to-hanagoza",
+  "part": "土地の条件は、産業をどこに根づかせるのか",
+  "title": "岡山のイ草畑は、なぜ消えたのか",
+  "subtitle": "晴れの国の花ござ産業と、熊本へ移った日本一の産地",
+  "cities": [
+    "倉敷",
+    "西阿知",
+    "早島",
+    "茶屋町",
+    "水島",
+    "熊本・八代"
+  ],
+  "keywords": [
+    "イ草",
+    "花ござ",
+    "早島表",
+    "干拓地",
+    "少雨",
+    "磯崎眠亀",
+    "錦莞莚",
+    "産地移動"
+  ],
+  "lead": "五月の高梁川に広がる色鮮やかな花ござ。かつて日本一のイ草産地だった岡山の水田は、なぜ消えたのか。干拓地と少雨が育てた産業、デザインによる飛躍、水島の工業化、熊本への産地移動をたどる。",
+  "heroPhoto": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/11-hanamusiro.jpg",
+    "title": "大正期の岡山での花莚製織",
+    "alt": "1926年の岡山県案内写真帖に掲載された花莚を織る作業の記録写真",
+    "caption": "花莚織成の光景。『岡山県案内写真帖』（1926年）。現在の天日干し風景ではなく、岡山に根付いた製織技術の歴史写真。",
+    "kind": "photo",
+    "author": "岡山県庁『岡山県案内写真帖』（1926年）",
+    "license": "Public Domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:11-hanamusiro.jpg",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:11-hanamusiro.jpg"
+  },
+  "sections": [],
+  "sources": [
+    {
+      "id": 1,
+      "title": "い草のまち、早島",
+      "publisher": "早島町",
+      "url": "https://www.town.hayashima.lg.jp/gyosei_joho/gaiyo/2968.html"
+    },
+    {
+      "id": 2,
+      "title": "花ござの天日干し",
+      "publisher": "倉敷観光WEB",
+      "url": "https://www.kurashiki-tabi.jp/rm_see/rm-see215/"
+    },
+    {
+      "id": 3,
+      "title": "約600⇒1社のみに…120年続く伝統 花ござの天日干し（2022年5月18日）",
+      "publisher": "OHK岡山放送",
+      "url": "https://www.youtube.com/watch?v=4RsilUs2m8I"
+    },
+    {
+      "id": 4,
+      "title": "磯崎眠亀記念館 花ござ手織り体験",
+      "publisher": "倉敷観光WEB",
+      "url": "https://www.kurashiki-tabi.jp/rm_experience/rm-experience299/"
+    },
+    {
+      "id": 5,
+      "title": "The Domestic and International Competition between Producing Areas of Rush and Regional Economy (1989)",
+      "publisher": "地理科学 44巻2号",
+      "url": "https://www.jstage.jst.go.jp/article/chirikagaku/44/2/44_KJ00003719203/_article/-char/ja/"
+    },
+    {
+      "id": 6,
+      "title": "重化学コンビナート建設といぐさ生産地帯における村落の変質構造",
+      "publisher": "北海道大学学術成果コレクション",
+      "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/24250/9_P1-30.pdf"
+    },
+    {
+      "id": 7,
+      "title": "早島町歴史民俗資料館",
+      "publisher": "早島町",
+      "url": "https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/rekishi_bunkazai/4898.html"
+    },
+    {
+      "id": 8,
+      "title": "磯崎眠亀記念館",
+      "publisher": "倉敷観光WEB",
+      "url": "https://www.kurashiki-tabi.jp/art/artdb/artdb-158/"
+    },
+    {
+      "id": 9,
+      "title": "花莚織成の光景（岡山県案内写真帖、1926年）",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:11-hanamusiro.jpg"
+    },
+    {
+      "id": 10,
+      "title": "今吉商店（2023年取材）",
+      "publisher": "TSSテレビ新広島",
+      "url": "https://www.tss-tv.co.jp/soda/okayama/20230702_2.html"
+    }
+  ]
+},
+{
   "slug": "setouchi-beach-sand-budget",
   "part": "海辺の景色は、誰がつくるのか",
   "title": "白砂青松の風景は、あと何年残るのか",
@@ -11758,7 +11857,7 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+export const storyOrder = ["okayama-igusa-fields-to-hanagoza",setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
