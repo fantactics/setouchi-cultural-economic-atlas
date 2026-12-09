@@ -10,7 +10,7 @@ lead: "小豆島の内海湾沿岸には黒い板壁の醤油蔵が並ぶ。け�
 researchLinks: [{"label":"連作第2編｜四季を仕込む。","href":"/setouchi-cultural-economic-atlas/book/shodoshima-soy-sauce-seasons/"}]
 provisionalConclusion: "農地と水の制約を海運による原料調達で補い、製塩業の資源と物流網を醸造に活用した。"
 openQuestions: ["歴史的な原料調達量と航路の変遷","醸造用水の水質と使用量"]
-sources: [{"id":1,"title":"小豆地域の農業概要","publisher":"香川県","url":"https://www.pref.kagawa.lg.jp/shozu/nogyo/gaiyo.html"},{"id":2,"title":"小豆島醤油の歴史・特徴","publisher":"小豆島醤油協同組合","url":"https://shima-shoyu.com/"},{"id":3,"title":"ヤマサン醤油洗い場","publisher":"文化庁","url":"https://kunishitei.bunka.go.jp/bsys/maindetails/101/00002834"},{"id":4,"title":"小豆島における醤油醸造施設の推移と配置特性","publisher":"日本建築学会","url":"https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"}]
+sources: [{"id":1,"title":"小豆地域の農業概要","publisher":"香川県","url":"https://www.pref.kagawa.lg.jp/shozu/nogyo/gaiyo.html"},{"id":2,"title":"小豆島醤油の歴史・特徴","publisher":"小豆島醤油協同組合","url":"https://shima-shoyu.com/"},{"id":3,"title":"ヤマサン醤油洗い場","publisher":"文化庁","url":"https://kunishitei.bunka.go.jp/bsys/maindetails/101/00002834"},{"id":4,"title":"小豆島における醤油醸造施設の推移と配置特性","publisher":"日本建築学会","url":"https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"},{"id":5,"title":"小豆島町文化財保存活用地域計画 第2章 図2-10","publisher":"小豆島町","url":"https://www.town.shodoshima.lg.jp/material/files/group/26/02_gaiyou.pdf"},{"id":6,"title":"各地の話題 小豆島の観光","publisher":"財務省","url":"https://www.mof.go.jp/public_relations/finance/202509/202509p.html"}]
 migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-open-island/"}
 editorialPhotoPlacements:
   - afterHeading: "海の向こうの農地"
@@ -44,6 +44,15 @@ editorialPhotoPlacements:
 ## 四百戸の醸造家
 
 明治期の最盛期には約400軒の醸造所があったとされる。1905年には苗羽に醸造試験場が設立され、1948年には製麹の共同化、1972年には生醤油の共同生産が始まった。 [2](#source-2) [4](#source-4)
+
+400軒という数字を、人口と重ねてみる。1880年の小豆郡の人口は40,731人。およそ100人につき一軒の醸造家がいた計算になる。製塩、素麺、石材、漁業、廻船といった仕事もあった。小豆島町の文化財保存活用地域計画は、江戸時代の人口増加の背景に播州赤穂などからの製塩労働者の流入があったと推測している。 [5](#source-5)
+
+<figure class="atlas-explanatory-diagram">
+  <div class="atlas-diagram-scroll"><img src="/setouchi-cultural-economic-atlas/images/diagrams/shodoshima-population-history.svg" alt="小豆郡の人口は1880年40,731人、1947年62,664人、2020年26,745人" width="920" height="450" loading="lazy" /></div>
+  <figcaption>小豆郡の人口推移。小豆島町文化財保存活用地域計画の図2-10（池田町史・国勢調査）を基に作図。豊島などを含む。元和・寛文年間は代表年で表示。</figcaption>
+</figure>
+
+大正期には約5万人に達し、1947年には復員者や疎開者などの影響もあって62,664人を数えた。2020年には26,745人、2025年4月には二町合計で約2万4千人となっている。明治期の人口は現在の約1.7倍だった。農地に恵まれない島でも、海運と加工産業は、島外の食料を購入する所得を生み出し、多くの人々の暮らしを支えていた。 [5](#source-5) [6](#source-6)
 
 設備投資の負担を分かち合う仕組みが、小規模な醸造元の存続を支えた。現在の醤の郷は、伝統を守るだけでなく生産体制を変えてきた結果でもある。 [4](#source-4)
 
