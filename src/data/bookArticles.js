@@ -12092,7 +12092,251 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "shodoshima-industrial-crossroads",
+  "part": "産業が、土地を変える",
+  "title": "海の真ん中から、離島へ。",
+  "subtitle": "重化学工業の島にならなかった小豆島の産業史",
+  "cities": [
+    "小豆島"
+  ],
+  "keywords": [
+    "小豆島",
+    "醤油",
+    "海運",
+    "陸運",
+    "工業立地",
+    "香川用水",
+    "食品工業",
+    "産業景観"
+  ],
+  "heroPhotoId": "photo-shodoshima-hishio",
+  "lead": "小豆島そのものは動いていない。海が道だった時代から、自動車が貨物輸送の主役となる時代へ。交通技術と産業構造の変化は、島の立地価値をどう変えたのだろう。",
+  "sections": [
+    {
+      "heading": "海が道だった時代",
+      "paragraphs": [
+        {
+          "text": "小豆島は、昔から離島だったのだろうか。地理的にはもちろん島である。しかし、人や物資の移動を船に頼っていた時代には、瀬戸内海の中央部に位置することは、むしろ恵まれた立地条件だった。",
+          "refs": []
+        },
+        {
+          "text": "海の向こうから大豆や小麦を仕入れ、島で醤油を醸して大阪へ運ぶ。広大な農地を持たなくても、島外の生産力を利用することで、一大食品産地を形成することができた。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "明治時代には約400戸の醤油醸造家が存在した。製塩、製麺、採石、廻船、造船などの産業もあり、大正期には小豆郡の人口は約5万人に達した。海が道だった時代、小豆島は交通の末端ではなく、その途上にあった。",
+          "refs": [
+            1,
+            4
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "食品工業という近代化",
+      "paragraphs": [
+        {
+          "text": "明治時代、日本各地で近代工業が発達した。小豆島もその例外ではなかった。1905年、醸造試験場が設立され、1907年には島内の醸造家が資本を結集して丸金醤油株式会社を設立した。",
+          "refs": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "小豆島は近代工業化に乗り遅れたのではない。食品工業という方向に、すでに近代化を進めていたのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "同じ海に浮かぶ、異なる工業の島",
+      "paragraphs": [
+        {
+          "text": "瀬戸内海のほかの島々では、異なる近代化が進んでいた。因島では地元の造船会社を大阪鉄工所が買収し、大型鋼船の建造拠点へと発展させた。直島では1917年に三菱の銅製錬所が操業を始めた。",
+          "refs": [
+            8
+          ]
+        },
+        {
+          "text": "小豆島にも船大工の技術はあり、大企業の工場を受け入れた経験もある。1933年には土庄町の塩田跡地に東洋紡績の工場が建設され、2003年まで70年間操業した。しかし、島の産業構造を一変させるほどの大型造船所や製錬所は生まれなかった。なぜだろうか。",
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "塩田の跡地に、何をつくるか",
+      "paragraphs": [
+        {
+          "text": "1960年代、瀬戸内各地で塩田が姿を消し、新しい産業用地が生まれた。香川県の坂出では大規模な埋立事業が進み、番の州臨海工業団地が形成された。造船や石油化学などの企業が進出した。",
+          "refs": []
+        },
+        {
+          "text": "同じ頃、小豆島の土庄町でも塩田跡地が工場用地に転用された。そこに進出したのは、かどや製油だった。小豆島の素麺づくりには、ごま油が使われてきた。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "同じ製塩業の跡地でも、坂出では新しい産業を呼び込み、小豆島では既存の産業の系譜にある企業が生産を拡大した。それまでの産業の蓄積が、次の土地利用にも影響を与えていた。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海を越えられなかった水",
+      "paragraphs": [
+        {
+          "text": "香川県はもともと水資源に乏しい。高度経済成長期には四国山地の吉野川水系から水を引く香川用水が整備され、本土の農業、生活、工業を支えるようになった。しかし、その水は小豆島には届かなかった。",
+          "refs": [
+            6
+          ]
+        },
+        {
+          "text": "1985年には小豆島の水不足が国会でも議論されている。島では生活用水の確保にも苦慮し、海底送水管やダム、海水淡水化が検討されていた。一方、直島では1969年に岡山県玉野市からの海底導水管が完成していた。",
+          "refs": [
+            7
+          ]
+        },
+        {
+          "text": "江戸時代には、大豆や小麦を船で運ぶことで、栽培に必要な水を間接的に島外に求めることができた。しかし、工場で直接使用する大量の水は、同じ方法では調達できない。自然条件だけでなく、その制約を克服するためのインフラ投資の有無が、産業立地の違いを生んだ可能性がある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "島は動いていないのに",
+      "paragraphs": [
+        {
+          "text": "1977年、日本醸造協会雑誌に掲載された「小豆島は醤油の産地です」には、かつて有利だった船による輸送が、高度経済成長を経て逆に不利な条件になったことが記されている。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "自動車が貨物輸送の主役になり、高速道路が整備されると、島であることの意味は変わった。トラック輸送ではフェリーへの乗船という工程が加わる。もちろん、大型船による原材料輸送を必要とする重化学工業には海上立地の優位性が残った。しかし小豆島では、その優位性を活用する大規模な産業集積は形成されなかった。",
+          "refs": []
+        },
+        {
+          "text": "小豆島そのものは動いていない。動いたのは、日本の交通網と産業構造の方だった。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "残された風景",
+      "paragraphs": [
+        {
+          "text": "小豆島では、重化学工業が発達する以前から観光産業が育っていた。1898年には寒霞渓の景観を活用する神懸山保勝会が設立されている。醤油産業の近代化とほぼ同時期である。1908年にはオリーブの試験栽培が始まり、1934年には瀬戸内海国立公園が指定された。",
+          "refs": [
+            4,
+            9
+          ]
+        },
+        {
+          "text": "自然景観を経済資源とする産業と、土地の風土を利用した食品工業が、並行して発展してきたのである。重化学工業化しなかったことが人口減少にどの程度影響したのかは容易には判断できない。また、島が重化学工業の誘致を意識的に拒否したという史料は確認できていない。",
+          "refs": []
+        },
+        {
+          "text": "けれど、今日の小豆島を訪れる人々が眺めるオリーブ畑や、醤油の香りが漂う黒い板壁の町並みは、島が歩んできた産業発展の経路そのものでもある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "連作第1編｜農地は海の向こうに、醸造所は島に。",
+      "href": "/setouchi-cultural-economic-atlas/book/shodoshima-open-island/"
+    },
+    {
+      "label": "連作第2編｜四季を仕込む。",
+      "href": "/setouchi-cultural-economic-atlas/book/shodoshima-soy-sauce-seasons/"
+    },
+    {
+      "label": "関連作品｜直島の水",
+      "href": "/setouchi-cultural-economic-atlas/book/naoshima-water-across-sea/"
+    },
+    {
+      "label": "関連作品｜坂出の塩田跡",
+      "href": "/setouchi-cultural-economic-atlas/book/sakaide-salt-fields-to-industry/"
+    }
+  ],
+  "provisionalConclusion": "食品工業の蓄積、交通体系の変化と水資源開発の差が産業立地に影響した可能性がある。",
+  "openQuestions": [
+    "重化学工業の具体的誘致交渉の有無",
+    "島内資本の投資先の変遷"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "小豆島醤油の歴史",
+      "publisher": "小豆島醤油協同組合",
+      "url": "https://shima-shoyu.com/"
+    },
+    {
+      "id": 2,
+      "title": "小豆島における醤油醸造施設の推移と配置特性",
+      "publisher": "日本建築学会",
+      "url": "https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"
+    },
+    {
+      "id": 3,
+      "title": "小豆島は醤油の産地です（1977年）",
+      "publisher": "日本醸造協会雑誌",
+      "url": "https://www.jstage.jst.go.jp/article/jbrewsocjapan1915/72/8/72_8_562/_article/-char/ja"
+    },
+    {
+      "id": 4,
+      "title": "小豆島町文化財保存活用地域計画",
+      "publisher": "小豆島町",
+      "url": "https://www.town.shodoshima.lg.jp/"
+    },
+    {
+      "id": 5,
+      "title": "会社沿革",
+      "publisher": "かどや製油",
+      "url": "https://www.kadoya.com/"
+    },
+    {
+      "id": 6,
+      "title": "香川用水",
+      "publisher": "水資源機構",
+      "url": "https://www.water.go.jp/"
+    },
+    {
+      "id": 7,
+      "title": "第102回国会 衆議院建設委員会 1985年3月6日",
+      "publisher": "国立国会図書館 国会会議録検索システム",
+      "url": "https://kokkai.ndl.go.jp/"
+    },
+    {
+      "id": 8,
+      "title": "企業の歴史",
+      "publisher": "三菱マテリアル",
+      "url": "https://www.mmc.co.jp/"
+    },
+    {
+      "id": 9,
+      "title": "寒霞渓の歴史",
+      "publisher": "寒霞渓ロープウェイ",
+      "url": "https://www.kankakei.co.jp/"
+    }
+  ]
+});
+
+export const storyOrder = ["okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-industrial-crossroads","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
