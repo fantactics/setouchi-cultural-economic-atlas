@@ -969,7 +969,9 @@ export const bookArticles = [
     "湿度",
     "櫂入れ",
     "木桶",
-    "醸造蔵"
+    "醸造蔵",
+    "日本酒",
+    "製麹"
   ],
   "lead": "醤油蔵の巨大な木桶だけでなく、壁や天井、窓にも目を向けてみたい。そこには麹菌、乳酸菌、酵母の活動環境を整える技術が蓄積されている。",
   "sections": [
@@ -1033,6 +1035,35 @@ export const bookArticles = [
         {
           "text": "醸造家の仕事は一種類の微生物を育て続けることではない。塩分、温度、水分、酸素などの条件を整え、望ましい微生物の働きを引き出すことなのである。",
           "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "日本酒は冬を、醤油は四季を使う",
+      "paragraphs": [
+        {
+          "text": "同じ醸造でも、日本酒と比べると醤油の技術の特徴がよくわかる。酒麹では米のデンプンを糖に変えるアミラーゼが重要で、醤油麹では大豆のタンパク質を分解するプロテアーゼやペプチダーゼも重要になる。麹菌の種類や株、原料の水分、製麹温度を調整するのは、菌を増やすだけでなく、必要な酵素を得るためでもある。",
+          "refs": [
+            10,
+            11
+          ]
+        },
+        {
+          "text": "日本酒では酒母を乳酸で酸性にし、雑菌を抑えながら清酒酵母を増やす。もろみでは麹の酵素による糖化と酵母によるアルコール発酵が並行して進む。醤油では食塩水が微生物を選別する環境をつくり、耐塩性の乳酸菌や酵母が酸味や香りを生み出す。日本酒にもアミノ酸が、醤油にもアルコールが生じるが、醸造の目的と管理の重点が異なる。",
+          "refs": [
+            8,
+            9,
+            11
+          ]
+        },
+        {
+          "text": "伝統的な日本酒の寒造りでは、冬の低温を利用して発酵を制御し、数週間でもろみを搾る。一方、小豆島の冬仕込みの天然醸造醤油では、春の昇温を待ち、夏を越えて発酵・熟成が進む。日本酒にも通年醸造があり、醤油にも温度を人工的に管理する製法があるが、伝統的な製法では同じ四季を異なる方法で生産に取り込んできたのである。",
+          "refs": [
+            2,
+            3,
+            9
+          ]
         }
       ],
       "photoIds": []
@@ -1117,6 +1148,14 @@ export const bookArticles = [
     {
       "label": "連作第3編｜海の真ん中から、離島へ。",
       "href": "/setouchi-cultural-economic-atlas/book/shodoshima-industrial-crossroads/"
+    },
+    {
+      "label": "関連作品｜灘と伏見の酒造り",
+      "href": "/setouchi-cultural-economic-atlas/book/nada-fushimi-watermill-rice-polishing/"
+    },
+    {
+      "label": "関連作品｜安芸津・西条の軟水醸造",
+      "href": "/setouchi-cultural-economic-atlas/book/akitsu-saijo-soft-water-sake/"
     }
   ],
   "provisionalConclusion": "醤油醸造は微生物の活動環境を建築と技能によって整え、観察によって発酵を管理する技術である。",
@@ -1161,6 +1200,30 @@ export const bookArticles = [
       "title": "小豆島における醤油醸造施設の推移と配置特性",
       "publisher": "日本建築学会",
       "url": "https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"
+    },
+    {
+      "id": 8,
+      "title": "清酒に関するQ&A",
+      "publisher": "酒類総合研究所",
+      "url": "https://www.nrib.go.jp/sake/sakefaq02.html"
+    },
+    {
+      "id": 9,
+      "title": "日本酒の製造工程",
+      "publisher": "日本酒造組合中央会",
+      "url": "https://japansake.or.jp/sake/about-sake/sake-brewing-processes/"
+    },
+    {
+      "id": 10,
+      "title": "米麹の利用方法",
+      "publisher": "広島県",
+      "url": "https://www.pref.hiroshima.lg.jp/soshiki/26/foodfaq3-2.html"
+    },
+    {
+      "id": 11,
+      "title": "醤油の製造工程",
+      "publisher": "キッコーマン",
+      "url": "https://www.kikkoman.co.jp/enjoys/soysaucemuseum/making.html"
     }
   ]
 },
