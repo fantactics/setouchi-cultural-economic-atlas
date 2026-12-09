@@ -23,7 +23,7 @@ export const essayCardCopy = {
     "teaser": "山の銅を掘る仕事は、どうして海辺の工場へ姿を変えたのか。"
   },
   "shodoshima-open-island": {
-    "teaser": "黒い醤油蔵が並ぶ小豆島の町で、終戦直後、芋の葉柄を煮る仕事から佃煮産業が始まった。",
+    "teaser": "農地に乏しい小豆島が、海の向こうの農地を利用して一大醤油産地に。",
     "photoId": "photo-shodoshima-hishio-yamasan"
   },
   "faith-as-transport-map": {
