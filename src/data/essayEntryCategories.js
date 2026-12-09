@@ -96,6 +96,7 @@ export const essayEntryBySlug = {
     "food",
     "agriculture"
   ],
+  "shodoshima-soy-sauce-seasons": ["food", "industry", "townscape"],
   "shodoshima-somen-to-sesame-oil": [
     "food",
     "agriculture",
