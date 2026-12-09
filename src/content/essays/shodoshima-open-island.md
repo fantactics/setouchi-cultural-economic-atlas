@@ -7,7 +7,7 @@ title: "農地は海の向こうに、醸造所は島に。"
 subtitle: "瀬戸内の海運が育てた小豆島の醤油産業"
 keywords: ["小豆島","醤の郷","醤油","少雨","水資源","製塩","海運","仮想水","産業集積"]
 lead: "小豆島の内海湾沿岸には黒い板壁の醤油蔵が並ぶ。けれど、その周囲に大豆や小麦の広大な畑は見当たらない。醤油の一大産地でありながら、原料の一大産地ではないのである。島は農地を海の向こうに求めた。"
-researchLinks: [{"label":"連作第2編｜四季を仕込む。","href":"/setouchi-cultural-economic-atlas/book/shodoshima-soy-sauce-seasons/"}]
+researchLinks: [{"label":"連作第2編｜四季を仕込む。","href":"/setouchi-cultural-economic-atlas/book/shodoshima-soy-sauce-seasons/"},{"label":"連作第3編｜海の真ん中から、離島へ。","href":"/setouchi-cultural-economic-atlas/book/shodoshima-industrial-crossroads/"}]
 provisionalConclusion: "農地と水の制約を海運による原料調達で補い、製塩業の資源と物流網を醸造に活用した。"
 openQuestions: ["歴史的な原料調達量と航路の変遷","醸造用水の水質と使用量"]
 sources: [{"id":1,"title":"小豆地域の農業概要","publisher":"香川県","url":"https://www.pref.kagawa.lg.jp/shozu/nogyo/gaiyo.html"},{"id":2,"title":"小豆島醤油の歴史・特徴","publisher":"小豆島醤油協同組合","url":"https://shima-shoyu.com/"},{"id":3,"title":"ヤマサン醤油洗い場","publisher":"文化庁","url":"https://kunishitei.bunka.go.jp/bsys/maindetails/101/00002834"},{"id":4,"title":"小豆島における醤油醸造施設の推移と配置特性","publisher":"日本建築学会","url":"https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"},{"id":5,"title":"小豆島町文化財保存活用地域計画 第2章 図2-10","publisher":"小豆島町","url":"https://www.town.shodoshima.lg.jp/material/files/group/26/02_gaiyou.pdf"},{"id":6,"title":"各地の話題 小豆島の観光","publisher":"財務省","url":"https://www.mof.go.jp/public_relations/finance/202509/202509p.html"}]
