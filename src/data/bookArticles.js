@@ -800,80 +800,315 @@ export const bookArticles = [
       {id:20,title:'休廃止鉱山の坑廃水処理（別子鉱山）',publisher:'愛媛県',url:'https://www.pref.ehime.jp/page/8978.html'}
     ]
   },
-  {
-    slug:'shodoshima-open-island',
-    part:'食は、土地を語る',
-    title:'黒い醤油蔵の町に、佃煮工場が生まれた',
-    subtitle:'小豆島・醤の郷――1945年、芋の葉柄を醤油で煮る小さな仕事から',
-    cities:['小豆島'],
-    keywords:['小豆島','醤の郷','馬木','苗羽','醤油蔵','黒い板壁','佃煮','葉柄佃煮','サツマイモ','武部吉次','産業景観'],
-    heroPhotoId:'photo-shodoshima-hishio',
-    lead:'小豆島の南東、馬木から苗羽へ歩くと、黒い板壁の醤油蔵が道沿いに続く。瓦屋根の下からは、醤油ともろみの香りが漂う。古い蔵の町に見えるけれど、今は佃煮工場も並んでいる。醤油を醸す町が、なぜ昆布や海苔を甘辛く煮る町にもなったのだろう。その始まりをたどると、終戦直後の1945年9月、サツマイモの葉柄を醤油で煮た小さな仕事に行き着く。戦争で原料が乏しくなった時代、この島は既にあった醤油を使い、新しい産業を生み出した。',
-    sections:[
-      {
-        heading:'黒い板壁の向こうで、醤油が生きている',
-        paragraphs:[
-          {text:'馬木（うまき）から苗羽（のうま）へ続く「醤の郷」は、醤油蔵や佃煮工場のある小豆島の産業の町だ。道の脇には、黒く焼いた木の板壁、瓦屋根、漆喰壁の建物が続く。醤油の香りがふっと漂うのは、古い町並みが観光用の飾りではなく、今も働く場所だからだ。',refs:[1,3,5]},
-          {text:'島では約400年にわたって醤油がつくられ、明治時代の最盛期には約400軒もの醸造所があったと香川県観光協会は紹介している。現在の醤の郷にも明治期の蔵が残り、木桶でもろみを育てる仕事が続いている。',refs:[1,3]},
-          {text:'黒い壁のすべてが醤油の菌で黒くなったわけではない。焼杉の板壁もあり、醸造所の屋根や建物は長い年月をかけて色を変えた。大切なのは、同じ通りに長く働く建物が残ったことだ。',refs:[1,5]}
-        ],
-        photoIds:['photo-shodoshima-hishio-yamasan','photo-shodoshima-hishio']
-      },
-      {
-        heading:'原料を島で全部育てなくても、醤油はつくれた',
-        paragraphs:[
-          {text:'小豆島は広い田畑に恵まれた土地ではない。一方、海を渡れば原料を仕入れ、できあがった醤油を島の外へ運べる。もともと製塩が行われていた島では、江戸時代から醤油づくりが育った。閉じた自給の島ではなく、海の道を使って加工品を生み出す島だった。',refs:[1,2]},
-          {text:'醤の郷の蔵には、醸造のために水を扱った跡も残る。馬木のヤマサン醤油には、花崗岩で組んだ井戸と原料の洗い場がある。苗羽の石井家醤油蔵にも、井戸と洗い場が残る。蔵の仕事は、木桶だけでなく、水を確保して洗い、仕込む仕事でもあった。',refs:[7,8]},
-          {text:'小豆島の地盤には花崗岩が広く分布し、山腹には安山岩系の岩石が重なる。地下水の鉄分やカルシウムなどは、地中で通る岩石や地層の影響を受ける。蔵ごとの仕込み水も、岩石や地層の違いを映していたのだろうか。その硬さや鉄分はまだわからない。香川県の資料によれば、小豆島は雨が少なく川も短い。井戸の跡は、味を決める「良い水」がたまたまあった証拠というより、限られた水を探し、使いこなしてきた仕事の痕跡なのかもしれない。',refs:[9]},
-          {text:'醤油は大豆と小麦を麹にし、塩水と混ぜ、時間をかけて発酵・熟成させる。木桶や蔵に蓄積した微生物を生かして、同じ原料でも蔵ごとに違う味をつくる。海の向こうから運ばれた原料は、島で時間と手間をかけることで、島の名産品になった。',refs:[1,6]},
-          {text:'この醤油づくりの蓄積が、のちに別の食品を生む手がかりになる。けれど、新しい産業が生まれたのは、順調に醤油が売れていた時ではなかった。',refs:[1,2]}
-        ],
-        photoIds:['photo-shodoshima-hishio']
-      },
-      {
-        heading:'1945年、芋の葉柄を醤油で煮た',
-        paragraphs:[
-          {text:'太平洋戦争が終わったころ、小豆島の醤油業界は原料不足に直面していた。醤油だけをつくり続けるのでは、島の産業も働く場所も先細りしかねない。そこで醤油を別の商品づくりに使う人が現れる。',refs:[1,2]},
-          {text:'1945年9月26日、武部吉次はサツマイモの葉柄を島の醤油で煮た佃煮の製造に乗り出した。戦後の食糧難のなか、葉柄を甘辛く炊いて大阪へ出荷した。いまも小豆島の佃煮づくりを続けるタケサンフーズは、これを小豆島佃煮の出発点としている。',refs:[2,4]},
-          {text:'小豆島観光協会の産業史によれば、出発時の従業員はわずか5人。翌1946年には昆布や海苔なども手に入るようになり、つくる品物と事業者が増えていった。芋の葉柄から始まった仕事は、海産物を使う佃煮産業へ育っていく。',refs:[2]}
-        ],
-        photoIds:[]
-      },
-      {
-        heading:'醤油の産地だから、佃煮の産地になれた',
-        paragraphs:[
-          {text:'佃煮をつくるには、素材を仕入れ、醤油で味を調え、大きな釜で煮上げ、傷まないように商品として仕立てる必要がある。島には既に醤油という調味料と、それをつくり扱う事業者がいた。原料不足という危機に対し、持っていた技術と商品を別の使い道へ広げたのである。',refs:[1,2,4]},
-          {text:'だから「小豆島の佃煮は昔からあった名産」と思ってしまうと、この変化を見落とす。醤油の歴史は約400年。佃煮産業は戦後に本格的に育った。違う時代に生まれた二つの仕事が、今は同じ町の通りに並んでいる。',refs:[1,3]},
-          {text:'ただし、すべての醤油蔵がそのまま佃煮工場へ転業したわけではない。佃煮業の成立は、醤油を利用した新しい事業が加わったことを意味する。古い産業が消えたのではなく、そのそばに新しい産業が育った。',refs:[1,2,3]}
-        ],
-        photoIds:['photo-shodoshima-hishio-yamasan']
-      },
-      {
-        heading:'醤の郷を歩くと、二つの時代の仕事が見える',
-        paragraphs:[
-          {text:'醤の郷の馬木散策路から苗羽の醤油蔵通りを歩けば、明治から働く醤油蔵があり、その近くに佃煮工場がある。観光客が見る黒い板壁の風景は、醤油づくりが残ったことだけではなく、その技術を別の食べ物へ生かしてきた町の歴史でもある。',refs:[3,5]},
-          {text:'古い木桶を見たあと、佃煮を一口味わってみる。醤油を仕込む長い時間と、終戦後に新しい仕事を始めようとした人の選択が、一つの味でつながる。島の産業は、同じものを守り続けただけではない。もとからある仕事を使い、次の仕事をつくることで、町並みを育ててきた。',refs:[1,2,4]}
-        ],
-        photoIds:['photo-shodoshima-hishio']
-      }
-    ],
-    researchLinks:[
-      {label:'続けて読む｜小豆島の素麺が、ごま油の工場を生んだ',href:'/setouchi-cultural-economic-atlas/book/shodoshima-somen-to-sesame-oil/'}
-    ],
-    provisionalConclusion:'小豆島の醤の郷では、近世から続く醤油醸造の仕事が明治期の蔵や黒い板壁の景観を形成し、戦後の原料不足を契機に既存の醤油を利用した佃煮製造が始まった。1945年に武部吉次が芋の葉柄を醤油で煮た事業を始め、翌年には原料と事業者が増えた。景観は伝統技術の静的保存ではなく、新産業の追加によって生まれた。',
-    openQuestions:['醤の郷の歴史的井戸の仕込み水について、鉄・カルシウム・マグネシウム・硬度の分析記録を確認できるか','1945年の最初の葉柄佃煮を製造した工場の位置を特定できるか','戦前の醤油醸造所と戦後の佃煮工場を年代別に地図化できるか','素麺とごま油、オリーブ加工は別の地形・産業連鎖として独立した作品にできるか'],
-    sources:[
-      {id:1,title:'小豆島町の産業――醤油・佃煮',publisher:'小豆島町',url:'https://www.town.shodoshima.lg.jp/gyousei/kakuka/shokokanko/sangyo/2395.html'},
-      {id:2,title:'小豆島の産業――戦後の葉柄佃煮の始まり',publisher:'小豆島観光協会',url:'https://shodoshima.or.jp/what/industry/'},
-      {id:3,title:'醤の郷（ひしおのさと）を歩く',publisher:'香川県観光協会',url:'https://www.my-kagawa.jp/shodoshima/feature/shodoshima/beauty3'},
-      {id:4,title:'タケサンフーズ――創業と葉柄佃煮の記録',publisher:'厚生労働省・香川労働局',url:'https://jsite.mhlw.go.jp/kagawa-roudoukyoku/content/contents/002415724.pdf'},
-      {id:5,title:'醤の郷（馬木・苗羽の産業景観）',publisher:'小豆島町商工会',url:'https://shokokai-kagawa.or.jp/shoudoshima/sightseeing/'},
-      {id:6,title:'醤油蔵の発酵と黒い板壁',publisher:'KSB瀬戸内海放送・しまれび',url:'https://shimarebi.com/island/shodoshima/spot_02'},
-      {id:7,title:'ヤマサン醤油洗い場――花崗岩の井戸と洗い場',publisher:'文化庁 国指定文化財等データベース',url:'https://kunishitei.bunka.go.jp/bsys/maindetails/101/00002834'},
-      {id:8,title:'キッコ石石井家住宅醤油蔵――井戸と洗い場',publisher:'文化庁 文化遺産オンライン',url:'https://online.bunka.go.jp/heritages/detail/151265'},
-      {id:9,title:'小豆島の地質・降水・水資源',publisher:'香川県 小豆農業改良普及センター',url:'https://www.pref.kagawa.lg.jp/shozu/nogyo/gaiyo.html'}
-    ]
-  },
+{
+  "part": "食は、土地を語る",
+  "cities": [
+    "小豆島"
+  ],
+  "heroPhotoId": "photo-shodoshima-hishio",
+  "slug": "shodoshima-open-island",
+  "title": "農地は海の向こうに、醸造所は島に。",
+  "subtitle": "瀬戸内の海運が育てた小豆島の醤油産業",
+  "keywords": [
+    "小豆島",
+    "醤の郷",
+    "醤油",
+    "少雨",
+    "水資源",
+    "製塩",
+    "海運",
+    "仮想水",
+    "産業集積"
+  ],
+  "lead": "小豆島の内海湾沿岸には黒い板壁の醤油蔵が並ぶ。けれど、その周囲に大豆や小麦の広大な畑は見当たらない。醤油の一大産地でありながら、原料の一大産地ではないのである。島は農地を海の向こうに求めた。",
+  "sections": [
+    {
+      "heading": "海の向こうの農地",
+      "paragraphs": [
+        {
+          "text": "小豆島は山が多く、農地が限られている。雨も少なく、短い河川から水が海へ流れ出す。島内には約千ものため池が築かれてきた。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "島の人々は限られた農地で穀物生産を拡大するだけでなく、島外から原料を仕入れて加工し、製品を売る道を選んだ。",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "photoIds": [
+        "photo-shodoshima-hishio-yamasan"
+      ]
+    },
+    {
+      "heading": "塩を運んだ船",
+      "paragraphs": [
+        {
+          "text": "雨の少ない気候は農業にとって制約になる一方、海水を蒸発させる製塩には好都合だった。醤油産業以前から小豆島では製塩が盛んで、九州へ塩や素麺を運び、大豆や小麦を仕入れる交易が行われていた。",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "江戸時代後期に瀬戸内の塩の供給が過剰になると、塩を原料として使う醤油産業が発達したと小豆島醤油協同組合は説明する。島には塩があり、原料を運ぶ船があり、大阪の市場とのつながりもあった。製塩業が残したものは塩田だけではなかった。",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "水を運ばずに、水を調達する",
+      "paragraphs": [
+        {
+          "text": "現代にはバーチャルウォーター（仮想水）という考え方がある。農産物を買うことは、その栽培に必要な水を間接的に他地域に委ねることでもある。",
+          "refs": []
+        },
+        {
+          "text": "大豆や小麦を育てるには農地と数か月にわたる水が必要だが、収穫された穀物を買えば、その栽培用水を島内で確保する必要はない。醤油の仕込みや洗浄には島内の水が必要である。馬木のヤマサン醤油には花崗岩の井戸と洗い場が残る。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "水に乏しい島が水を使う食品産業を育てた背景には、海を介した地域間の分業があった。",
+          "refs": []
+        }
+      ],
+      "photoIds": [
+        "photo-shodoshima-hishio"
+      ]
+    },
+    {
+      "heading": "四百戸の醸造家",
+      "paragraphs": [
+        {
+          "text": "明治期の最盛期には約400軒の醸造所があったとされる。1905年には苗羽に醸造試験場が設立され、1948年には製麹の共同化、1972年には生醤油の共同生産が始まった。",
+          "refs": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "設備投資の負担を分かち合う仕組みが、小規模な醸造元の存続を支えた。現在の醤の郷は、伝統を守るだけでなく生産体制を変えてきた結果でもある。",
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "海に開かれた産地",
+      "paragraphs": [
+        {
+          "text": "内海湾の醤油蔵は島の中だけで完結した産業の風景ではない。海の向こうの農地までを含む、広いランドスケープの一部なのである。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "連作第2編｜四季を仕込む。",
+      "href": "/setouchi-cultural-economic-atlas/book/shodoshima-soy-sauce-seasons/"
+    }
+  ],
+  "provisionalConclusion": "農地と水の制約を海運による原料調達で補い、製塩業の資源と物流網を醸造に活用した。",
+  "openQuestions": [
+    "歴史的な原料調達量と航路の変遷",
+    "醸造用水の水質と使用量"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "小豆地域の農業概要",
+      "publisher": "香川県",
+      "url": "https://www.pref.kagawa.lg.jp/shozu/nogyo/gaiyo.html"
+    },
+    {
+      "id": 2,
+      "title": "小豆島醤油の歴史・特徴",
+      "publisher": "小豆島醤油協同組合",
+      "url": "https://shima-shoyu.com/"
+    },
+    {
+      "id": 3,
+      "title": "ヤマサン醤油洗い場",
+      "publisher": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/101/00002834"
+    },
+    {
+      "id": 4,
+      "title": "小豆島における醤油醸造施設の推移と配置特性",
+      "publisher": "日本建築学会",
+      "url": "https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"
+    }
+  ]
+},
+{
+  "part": "食は、土地を語る",
+  "cities": [
+    "小豆島"
+  ],
+  "heroPhotoId": "photo-shodoshima-hishio",
+  "slug": "shodoshima-soy-sauce-seasons",
+  "title": "四季を仕込む。",
+  "subtitle": "小豆島の醤油蔵は、気候をどう利用してきたのか",
+  "keywords": [
+    "小豆島",
+    "醤油",
+    "天然醸造",
+    "木桶",
+    "気温",
+    "季節変化",
+    "微生物",
+    "麹",
+    "醸造蔵"
+  ],
+  "lead": "冬に仕込んだ諸味は、寒い蔵の中で春を待つ。気温が上がるにつれて微生物が活動し、諸味の表面に泡が立つ。夏を越え、秋を迎える。天然醸造には一年という地球の時間が組み込まれている。",
+  "sections": [
+    {
+      "heading": "銚子より寒い冬、銚子より暑い夏",
+      "paragraphs": [
+        {
+          "text": "温暖といわれる小豆島だが、太平洋に面する銚子と比べると意外なことがわかる。気象庁の1991～2020年の平年値では、内海の1月平均気温は5.6℃、銚子は6.6℃。7月は内海26.1℃、銚子23.5℃である。",
+          "refs": [
+            1
+          ]
+        },
+        {
+          "text": "最暖月と最寒月の平均気温差は内海21.8℃、銚子18.9℃。小豆島では春の昇温が早く、夏が暑い。この季節変化を醸造蔵の微生物は経験する。",
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "発酵の最盛期は、夏ではない",
+      "paragraphs": [
+        {
+          "text": "正金醤油が2018年に公表した桶仕込みの記録では、冬に仕込んだ諸味は5月初旬に約16℃となり、酵母発酵が始まる桶もある。5～6月、20℃前後で発酵が活発になり、6月下旬に25℃に達する頃には発酵が弱まりつつある。8月には28～29℃となる。",
+          "refs": [
+            2
+          ]
+        },
+        {
+          "text": "発酵の最盛期と諸味の最高温度は一致しない。同社は発酵後の高温が香りの揮散や着色にもつながり得ると説明する。天然醸造は常に最適温度を提供する製法ではない。土地の気候に合わせ、どのように発酵させるかという技術が育ってきたのである。",
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "photoIds": [
+        "photo-shodoshima-hishio"
+      ]
+    },
+    {
+      "heading": "気候を受け入れる建築、気候を調節する建築",
+      "paragraphs": [
+        {
+          "text": "醤油づくりでは、麹菌が大豆や小麦の成分を分解する酵素をつくり、諸味では耐塩性の乳酸菌や酵母が働く。製麹時には菌の発熱を逃がすなど温湿度の調節が必要になる。",
+          "refs": [
+            3
+          ]
+        },
+        {
+          "text": "小豆島北部の大部にある大森醤油醸造所の麹庫は外周が二重壁で、天井には竹簀の子が用いられている。一方、仕込蔵には壁面上部に横連子窓がある。異なる工程のために異なる建築が用意されていた。",
+          "refs": [
+            4
+          ]
+        },
+        {
+          "text": "伝統的な醸造はすべてを自然任せにする仕事ではない。建築と人間の技能を介して微生物の活動環境を整える仕事でもある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "木桶の時間",
+      "paragraphs": [
+        {
+          "text": "木桶仕込みと天然醸造は同義ではない。木桶を用いて人工的に加温する温醸もある。キッコーマン国際食文化研究センターが紹介した小豆島の一醸造所では、約50年間に老朽化で使えなくなった木桶の割合は天然醸造蔵で約3％、温醸蔵で約12％だった。",
+          "refs": [
+            5
+          ]
+        },
+        {
+          "text": "同研究記事は加温や仕込み回数の増加を老朽化の要因として挙げる。単一事例であり一般化はできないが、醸造期間を短縮することと設備を長く使うことには、異なる時間軸がある。",
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "photoIds": []
+    },
+    {
+      "heading": "四季のある調味料",
+      "paragraphs": [
+        {
+          "text": "大豆も小麦も船で運べる。しかし小豆島の春の昇温や夏の暑さ、秋の気温低下は原料のようには運べない。木桶や蔵に定着した微生物も、醸造を担う人々の技能も、時間をかけて土地に蓄積されてきた。",
+          "refs": []
+        },
+        {
+          "text": "小豆島の醤油を味わうことは、海の向こうで育った穀物と、この島を巡った四季を、一緒に味わうことでもある。",
+          "refs": []
+        }
+      ],
+      "photoIds": []
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "連作第1編｜農地は海の向こうに、醸造所は島に。",
+      "href": "/setouchi-cultural-economic-atlas/book/shodoshima-open-island/"
+    }
+  ],
+  "provisionalConclusion": "天然醸造は気候の優位性だけでなく、季節変化に適応する技能と建築に支えられる。",
+  "openQuestions": [
+    "醸造蔵内の通年温湿度と諸味温度の比較",
+    "木桶の寿命に影響する条件の比較"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "気象観測平年値",
+      "publisher": "気象庁",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+    },
+    {
+      "id": 2,
+      "title": "小豆島、正金醤油の桶仕込み",
+      "publisher": "正金醤油",
+      "url": "https://shokinshoyu.jp/%E5%B0%8F%E8%B1%86%E5%B3%B6%E3%80%81%E6%AD%A3%E9%87%91%E9%86%A4%E6%B2%B9%E3%81%AE%E6%A1%B6%E4%BB%95%E8%BE%BC%E3%81%BF/"
+    },
+    {
+      "id": 3,
+      "title": "しょうゆの製造法",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/syouan/seisaku/c_propanol/soysauce.html"
+    },
+    {
+      "id": 4,
+      "title": "大森醤油醸造所の登録有形文化財",
+      "publisher": "文化庁",
+      "url": "https://kunishitei.bunka.go.jp/"
+    },
+    {
+      "id": 5,
+      "title": "FOOD CULTURE No.29",
+      "publisher": "キッコーマン国際食文化研究センター",
+      "url": "https://www.kikkoman.com/jp/kiifc/"
+    }
+  ]
+},
 
   {
     slug:'shodoshima-somen-to-sesame-oil',
@@ -11857,7 +12092,7 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+export const storyOrder = ["okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
