@@ -1,8 +1,8 @@
 ---
 slug: "shodoshima-industrial-crossroads"
 part: "産業が、土地を変える"
-title: "海の真ん中から、離島へ。"
-subtitle: "重化学工業の島にならなかった小豆島の産業史"
+title: "重化学工業の島にならなかった小豆島"
+subtitle: "海の真ん中から、離島へ。――交通技術が変えた島の立地価値"
 cities: ["小豆島"]
 keywords: ["小豆島","醤油","海運","陸運","工業立地","香川用水","食品工業","産業景観"]
 heroPhotoId: "photo-shodoshima-hishio"
