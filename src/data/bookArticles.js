@@ -1146,7 +1146,7 @@ export const bookArticles = [
       "href": "/setouchi-cultural-economic-atlas/book/shodoshima-open-island/"
     },
     {
-      "label": "連作第3編｜海の真ん中から、離島へ。",
+      "label": "連作第3編｜重化学工業の島にならなかった小豆島",
       "href": "/setouchi-cultural-economic-atlas/book/shodoshima-industrial-crossroads/"
     },
     {
@@ -12213,8 +12213,8 @@ bookArticles.push({
 bookArticles.push({
   "slug": "shodoshima-industrial-crossroads",
   "part": "産業が、土地を変える",
-  "title": "海の真ん中から、離島へ。",
-  "subtitle": "重化学工業の島にならなかった小豆島の産業史",
+  "title": "重化学工業の島にならなかった小豆島",
+  "subtitle": "海の真ん中から、離島へ。――交通技術が変えた島の立地価値",
   "cities": [
     "小豆島"
   ],
