@@ -5,7 +5,7 @@ export const atlasSites = {
     id: 'setouchi',
     name: 'SETOUCHI ATLAS',
     tagline: 'LANDSCAPE = (NATURE × CULTURE)^∞',
-    description: '港町の路地、島の食卓、海辺の工場をめぐる瀬戸内のエッセイ集。',
+    description: '瀬戸内の風景を入口に、自然科学・歴史・産業・文化・技術を横断して世界の仕組みを読み解く知的メディア。',
     basePath: '/setouchi-cultural-economic-atlas/',
     theme: 'sea',
     navigation: [
