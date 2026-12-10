@@ -7302,7 +7302,7 @@ bookArticles.push({
     "license": "政府標準利用規約（第2.0版）準拠",
     "licenseUrl": "https://gbank.gsj.jp/ld/app/image/help.html",
     "sourcePage": "https://gbank.gsj.jp/ld/resource/image/R57588/img1.html"
-  }
+  },
   "lead": "夏の青ノ山で、虫や鳥の声とともに録音された石の音。約1300万年前の火山活動が残したサヌカイトは、先史時代には石器に、現代には楽器に姿を変えた。",
   "narrativeMode": "sketch",
   "provisionalConclusion": "火山岩の鋭い割れ口と緻密な構造は、石器製作と楽器製作に異なる価値をもたらした。現代の演奏と定時放送は土地の音風景をつくり直している。",
