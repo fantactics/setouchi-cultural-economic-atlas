@@ -7592,7 +7592,7 @@ bookArticles.push({
   "slug": "nada-fushimi-watermill-rice-polishing",
   "part": "町は、何度でもつくり直される",
   "title": "六甲山が米を磨いた灘、琵琶湖の水が米を磨いた伏見",
-  "subtitle": "二つの酒どころを育てた、自然の急流と人工の水路",
+  "subtitle": "二つの酒どころの水車精米を支えた、自然の急流と人工の水路",
   "cities": [
     "灘",
     "神戸",
