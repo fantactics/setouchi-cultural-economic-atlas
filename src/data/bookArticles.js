@@ -7211,16 +7211,16 @@ bookArticles.push({
     "防災行政無線"
   ],
   "heroPhoto": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%9D%92%E3%83%8E%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%9C%E6%99%AF(%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B%E6%96%B9%E9%9D%A2).jpg?width=1400",
-    "title": "青ノ山展望台からの夜景",
-    "alt": "青ノ山から眺める瀬戸大橋方面の夜景",
-    "caption": "2025年10月11日の夕刻に青ノ山展望台から撮影。1986年の演奏時の写真ではない。",
+    "imageUrl": "https://gbank.gsj.jp/ld/resource/image/R57588/img1.jpg",
+    "title": "五色台産のサヌカイト（GSJ R57588）",
+    "alt": "香川県坂出市五色台産のサヌカイト岩石標本",
+    "caption": "香川県坂出市・五色台産のサヌカイト。地質標本館所蔵、標本番号 GSJ R57588。",
     "kind": "photo",
-    "author": "海翔だよー",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E3%83%8E%E5%B1%B1%E5%B1%95%E6%9C%9B%E5%8F%B0%E3%81%8B%E3%82%89%E3%81%AE%E5%A4%9C%E6%99%AF(%E7%80%AC%E6%88%B8%E5%A4%A7%E6%A9%8B%E6%96%B9%E9%9D%A2).jpg"
-  },
+    "author": "産業技術総合研究所 地質調査総合センター 地質標本館",
+    "license": "政府標準利用規約（第2.0版）準拠",
+    "licenseUrl": "https://gbank.gsj.jp/ld/app/image/help.html",
+    "sourcePage": "https://gbank.gsj.jp/ld/resource/image/R57588/img1.html"
+  }
   "lead": "夏の青ノ山で、虫や鳥の声とともに録音された石の音。約1300万年前の火山活動が残したサヌカイトは、先史時代には石器に、現代には楽器に姿を変えた。",
   "narrativeMode": "sketch",
   "provisionalConclusion": "火山岩の鋭い割れ口と緻密な構造は、石器製作と楽器製作に異なる価値をもたらした。現代の演奏と定時放送は土地の音風景をつくり直している。",
