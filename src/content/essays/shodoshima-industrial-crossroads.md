@@ -10,7 +10,7 @@ lead: "小豆島そのものは動いていない。海が道だった時代か�
 researchLinks: [{"label":"連作第1編｜農地は海の向こうに、醸造所は島に。","href":"/setouchi-cultural-economic-atlas/book/shodoshima-open-island/"},{"label":"連作第2編｜微生物を育てる建築。","href":"/setouchi-cultural-economic-atlas/book/shodoshima-soy-sauce-seasons/"},{"label":"関連作品｜直島の水","href":"/setouchi-cultural-economic-atlas/book/naoshima-water-across-sea/"},{"label":"関連作品｜坂出の塩田跡","href":"/setouchi-cultural-economic-atlas/book/sakaide-salt-fields-to-industry/"}]
 provisionalConclusion: "食品工業の蓄積、交通体系の変化と水資源開発の差が産業立地に影響した可能性がある。"
 openQuestions: ["重化学工業の具体的誘致交渉の有無","島内資本の投資先の変遷"]
-sources: [{"id":1,"title":"小豆島醤油の歴史","publisher":"小豆島醤油協同組合","url":"https://shima-shoyu.com/"},{"id":2,"title":"小豆島における醤油醸造施設の推移と配置特性","publisher":"日本建築学会","url":"https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"},{"id":3,"title":"小豆島は醤油の産地です（1977年）","publisher":"日本醸造協会雑誌","url":"https://www.jstage.jst.go.jp/article/jbrewsocjapan1915/72/8/72_8_562/_article/-char/ja"},{"id":4,"title":"小豆島町文化財保存活用地域計画","publisher":"小豆島町","url":"https://www.town.shodoshima.lg.jp/"},{"id":5,"title":"会社沿革","publisher":"かどや製油","url":"https://www.kadoya.com/"},{"id":6,"title":"香川用水","publisher":"水資源機構","url":"https://www.water.go.jp/"},{"id":7,"title":"第102回国会 衆議院建設委員会 1985年3月6日","publisher":"国立国会図書館 国会会議録検索システム","url":"https://kokkai.ndl.go.jp/"},{"id":8,"title":"企業の歴史","publisher":"三菱マテリアル","url":"https://www.mmc.co.jp/"},{"id":9,"title":"寒霞渓の歴史","publisher":"寒霞渓ロープウェイ","url":"https://www.kankakei.co.jp/"}]
+sources: [{"id":1,"title":"小豆島醤油の歴史","publisher":"小豆島醤油協同組合","url":"https://shima-shoyu.com/"},{"id":2,"title":"小豆島における醤油醸造施設の推移と配置特性","publisher":"日本建築学会","url":"https://www.jstage.jst.go.jp/article/aijt/28/68/28_476/_article/-char/ja"},{"id":3,"title":"小豆島は醤油の産地です（1977年）","publisher":"日本醸造協会雑誌","url":"https://www.jstage.jst.go.jp/article/jbrewsocjapan1915/72/8/72_8_562/_article/-char/ja"},{"id":4,"title":"小豆島町文化財保存活用地域計画","publisher":"小豆島町","url":"https://www.town.shodoshima.lg.jp/material/files/group/26/02_gaiyou.pdf"},{"id":5,"title":"会社沿革","publisher":"かどや製油","url":"https://www.kadoya.com/"},{"id":6,"title":"香川用水","publisher":"水資源機構","url":"https://www.water.go.jp/"},{"id":7,"title":"第102回国会 衆議院建設委員会 1985年3月6日","publisher":"国立国会図書館 国会会議録検索システム","url":"https://kokkai.ndl.go.jp/"},{"id":8,"title":"企業の歴史","publisher":"三菱マテリアル","url":"https://www.mmc.co.jp/"},{"id":9,"title":"寒霞渓の歴史","publisher":"寒霞渓ロープウェイ","url":"https://www.kankakei.co.jp/"},{"id":10,"title":"江戸時代全国国別人口表（統計FAQ）","publisher":"総務省統計局","url":"https://www.stat.go.jp/library/faq/faq02/faq02a19.htm"},{"id":11,"title":"土地をめぐる状況と土地政策の変遷 第2章 図表2-1-1","publisher":"国土交通省","url":"https://www.mlit.go.jp/common/001237700.pdf#page=13"},{"id":12,"title":"令和7年国勢調査 調査の結果","publisher":"総務省統計局","url":"https://www.stat.go.jp/data/kokusei/2025/kekka.html"}]
 migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-industrial-crossroads/"}
 ---
 
@@ -21,6 +21,12 @@ migration: {"status":"generated-copy","publicUrl":"/book/shodoshima-industrial-c
 海の向こうから大豆や小麦を仕入れ、島で醤油を醸して大阪へ運ぶ。広大な農地を持たなくても、島外の生産力を利用することで、一大食品産地を形成することができた。 [1](#source-1)
 
 明治時代には約400戸の醤油醸造家が存在した。製塩、製麺、採石、廻船、造船などの産業もあり、大正期には小豆郡の人口は約5万人に達した。海が道だった時代、小豆島は交通の末端ではなく、その途上にあった。 [1](#source-1) [4](#source-4)
+
+江戸時代後期、小豆郡には約3万4千人が暮らしていた。讃岐の人口の約12人に1人である。2025年の香川県では約38人に1人。日本全体に占める人口の比重で見ると、当時の約5〜6分の1にまで低下している。 [4](#source-4) [10](#source-10) [11](#source-11) [12](#source-12)
+
+仮に江戸時代後期の全国人口に占める比率を維持していたなら、現在の小豆郡には13万人前後が暮らしていることになる。現代の「離島」という言葉からは想像しにくいが、帆船時代の小豆島は、それほど大きな存在だったのである。 [4](#source-4) [11](#source-11) [12](#source-12)
+
+（人口比較は豊島などを含む小豆郡を対象とする。江戸後期は1838年頃の小豆郡人口、1840年の国別人口、全国人口の推計約3,100万〜3,300万人を使用。江戸時代と現代では集計対象が異なるため概算。） [4](#source-4) [10](#source-10) [11](#source-11) [12](#source-12)
 
 ## 食品工業という近代化
 
