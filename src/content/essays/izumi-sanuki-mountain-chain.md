@@ -5,7 +5,7 @@ title: "和泉山脈は、海に入っても終わらない"
 subtitle: "讃岐山脈・諭鶴羽山地・友ヶ島をつなぐ地質と、二つの海峡"
 cities: ["加太","友ヶ島","淡路島","鳴門","徳島","和歌山"]
 keywords: ["和泉山脈","讃岐山脈","諭鶴羽山地","友ヶ島","鳴門海峡","紀淡海峡","紀伊水道","紀の川","吉野川","中央構造線","和泉層群","砂岩","泥岩","差別侵食","海釜","渦潮"]
-heroPhotoId: "photo-kada-tomogashima-aerial"
+heroPhoto: {"imageUrl":"/setouchi-cultural-economic-atlas/images/editorial/izumi-mountain-chain.svg","title":"讃岐山脈から和泉山脈へ――陸海一体の地形断面","alt":"讃岐山脈、鳴門海峡、諭鶴羽山地、紀淡海峡、友ヶ島、和泉山脈を結ぶ地形断面図","caption":"GEBCO 2026 Gridを基にした測線沿いの標高・水深。垂直方向を強調した地形断面であり、地下の地層構造を示すものではない。","kind":"illustration","author":"SETOUCHI ATLAS","license":"GEBCO 2026 Grid に基づく作図","licenseUrl":"https://www.gebco.net/","sourcePage":"https://www.gebco.net/"}
 lead: "紀伊水道を挟んで向かい合う二つの山脈と二つの吉野川。海の中に山脈の続きを探すと、淡路島南部の諭鶴羽山地、友ヶ島、そして鳴門海峡の岩礁へとつながっていく。"
 narrativeMode: "sketch"
 provisionalConclusion: "讃岐山脈・諭鶴羽山地・和泉山脈は中央構造線北側に連なる山地で、和泉層群を主体とする。友ヶ島や鳴門海峡の岩礁も同じ地質帯に属するが、連続する海底尾根の存在を意味しない。差別侵食と潮流は海峡地形に影響し。"
