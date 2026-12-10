@@ -12260,6 +12260,32 @@ bookArticles.push({
             1,
             4
           ]
+        },
+        {
+          "text": "江戸時代後期、小豆郡には約3万4千人が暮らしていた。讃岐の人口の約12人に1人である。2025年の香川県では約38人に1人。日本全体に占める人口の比重で見ると、当時の約5〜6分の1にまで低下している。",
+          "refs": [
+            4,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "text": "仮に江戸時代後期の全国人口に占める比率を維持していたなら、現在の小豆郡には13万人前後が暮らしていることになる。現代の「離島」という言葉からは想像しにくいが、帆船時代の小豆島は、それほど大きな存在だったのである。",
+          "refs": [
+            4,
+            11,
+            12
+          ]
+        },
+        {
+          "text": "（人口比較は豊島などを含む小豆郡を対象とする。江戸後期は1838年頃の小豆郡人口、1840年の国別人口、全国人口の推計約3,100万〜3,300万人を使用。江戸時代と現代では集計対象が異なるため概算。）",
+          "refs": [
+            4,
+            10,
+            11,
+            12
+          ]
         }
       ],
       "photoIds": []
@@ -12429,7 +12455,7 @@ bookArticles.push({
       "id": 4,
       "title": "小豆島町文化財保存活用地域計画",
       "publisher": "小豆島町",
-      "url": "https://www.town.shodoshima.lg.jp/"
+      "url": "https://www.town.shodoshima.lg.jp/material/files/group/26/02_gaiyou.pdf"
     },
     {
       "id": 5,
@@ -12460,6 +12486,24 @@ bookArticles.push({
       "title": "寒霞渓の歴史",
       "publisher": "寒霞渓ロープウェイ",
       "url": "https://www.kankakei.co.jp/"
+    },
+    {
+      "id": 10,
+      "title": "江戸時代全国国別人口表（統計FAQ）",
+      "publisher": "総務省統計局",
+      "url": "https://www.stat.go.jp/library/faq/faq02/faq02a19.htm"
+    },
+    {
+      "id": 11,
+      "title": "土地をめぐる状況と土地政策の変遷 第2章 図表2-1-1",
+      "publisher": "国土交通省",
+      "url": "https://www.mlit.go.jp/common/001237700.pdf#page=13"
+    },
+    {
+      "id": 12,
+      "title": "令和7年国勢調査 調査の結果",
+      "publisher": "総務省統計局",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/kekka.html"
     }
   ]
 });
