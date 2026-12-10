@@ -1,6 +1,7 @@
 // Article map positions: explicit locations take precedence over a city-name fallback.
 // This metadata is about today's geography, not a reconstruction of historical coastlines.
 const essayMapOverrides = {
+  'shimanami-mountain-range': {query:'しまなみ海道',name:'芸予諸島・しまなみ海道',zoom:9,description:'尾道と今治の間に連なる島々と、その東西に広がる灘を見比べてください。'},
   'izumi-sanuki-mountain-chain': {query:'淡路島南部',name:'讃岐山脈から和泉山脈へ',zoom:8,description:'鳴門海峡、淡路島南部の諭鶴羽山地、紀淡海峡と友ヶ島、和泉山脈の位置関係を見比べてください。'},
   'naoshima-water-across-sea': {
     query: '直島 玉野市 岡山県',

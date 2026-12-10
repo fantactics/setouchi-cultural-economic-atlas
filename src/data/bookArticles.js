@@ -12619,7 +12619,7 @@ bookArticles.push({
     "架橋"
   ],
   "heroPhoto": {
-    "imageUrl": "/setouchi-cultural-economic-atlas/images/editorial/setouchi-west-east-section.webp",
+    "imageUrl": "/setouchi-cultural-economic-atlas/images/editorial/setouchi_west_east_section_atlas.png",
     "title": "瀬戸内海を横切る、四つの山並み",
     "alt": "GEBCO 2026 Gridから抽出した約381kmの直線地形断面。",
     "caption": "西を左、東を右に表示。垂直方向を強調。測線上の標高・水深であり、地下の地層構造ではない。",

@@ -8,7 +8,7 @@ export const diagramGroups = [
     "items": [
 {
   "id": "setouchi-uplift-belts",
-  "file": "editorial/setouchi-uplift-belts.webp",
+  "file": "editorial/setouchi_uplift_belts_atlas.png",
   "slug": "shimanami-mountain-range",
   "place": "瀬戸内海",
   "title": "瀬戸内海をつくる、四つの隆起帯",
@@ -25,7 +25,7 @@ export const diagramGroups = [
 },
 {
   "id": "setouchi-west-east-section",
-  "file": "editorial/setouchi-west-east-section.webp",
+  "file": "editorial/setouchi_west_east_section_atlas.png",
   "slug": "shimanami-mountain-range",
   "place": "瀬戸内海",
   "title": "瀬戸内海を横切る、四つの山並み",
@@ -40,7 +40,7 @@ export const diagramGroups = [
 },
 {
   "id": "shimanami-mountain-range",
-  "file": "editorial/shimanami-mountain-range.webp",
+  "file": "editorial/shimanami_mountain_range_sw_ne_atlas.png",
   "slug": "shimanami-mountain-range",
   "place": "芸予諸島・今治・尾道",
   "title": "しまなみ山脈",
