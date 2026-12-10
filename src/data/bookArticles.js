@@ -1,5 +1,87 @@
 export const bookArticles = [
 {
+  "slug": "sea-made-division-of-labor",
+  "part": "産業は、紡がれる",
+  "title": "海が分業を生んだ。",
+  "subtitle": "浮力と船舶物流から読み解く瀬戸内文明",
+  "cities": [
+    "小豆島",
+    "松永",
+    "児島",
+    "下津井",
+    "今治"
+  ],
+  "keywords": [
+    "瀬戸内文明",
+    "船舶物流",
+    "浮力",
+    "地域間分業",
+    "サプライチェーン",
+    "北前船",
+    "産業集積",
+    "比較優位"
+  ],
+  "heroPhotoId": "photo-imabari-kurushima",
+  "lead": "海は土地を隔てるものではなく、土地を結ぶものだった。浮力という物理現象から、地域間分業と瀬戸内の多様な産業景観が生まれる過程を考える。",
+  "researchLinks": [
+    {
+      "label": "農地は海の向こうに、醸造所は島に。",
+      "href": "/setouchi-cultural-economic-atlas/book/shodoshima-open-island/"
+    },
+    {
+      "label": "児島の綿花からジーンズへ",
+      "href": "/setouchi-cultural-economic-atlas/book/kojima-from-cotton-to-jeans/"
+    },
+    {
+      "label": "今治の造船業",
+      "href": "/setouchi-cultural-economic-atlas/book/imabari-why-shipbuilding/"
+    },
+    {
+      "label": "重化学工業の島にならなかった小豆島",
+      "href": "/setouchi-cultural-economic-atlas/book/shodoshima-industrial-crossroads/"
+    }
+  ],
+  "provisionalConclusion": "多様な自然条件と低コストの船舶物流が地域間分業を促し、産業集積と産業間の共進化を通じて瀬戸内の多様な景観を育てたという作業仮説。",
+  "openQuestions": [
+    "歴史的な海運・陸運の輸送費比較",
+    "松永の帰り荷と木材調達の史料確認",
+    "古代・中世の交易と他の内海との比較"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations, Book I, Chapter III",
+      "publisher": "Adam Smith (1776), Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3300"
+    },
+    {
+      "id": 2,
+      "title": "小豆島醤油の歴史・特徴",
+      "publisher": "小豆島醤油協同組合",
+      "url": "https://shima-shoyu.com/"
+    },
+    {
+      "id": 3,
+      "title": "一輪の綿花から始まる倉敷物語",
+      "publisher": "倉敷市",
+      "url": "https://www.city.kurashiki.okayama.jp/culture/tourism/1002215/1013347/1002267.html"
+    },
+    {
+      "id": 4,
+      "title": "下津井保存地区・北前船関連資料",
+      "publisher": "倉敷市",
+      "url": "https://www.city.kurashiki.okayama.jp/culture/art/1007596/1007818/1007890/1011524.html"
+    },
+    {
+      "id": 5,
+      "title": "今治の歴史 海事編",
+      "publisher": "今治市",
+      "url": "https://www.city.imabari.ehime.jp/kaiji/rekisi/"
+    }
+  ],
+  "sections": []
+},
+{
   "slug": "okayama-igusa-fields-to-hanagoza",
   "part": "土地の条件は、産業をどこに根づかせるのか",
   "title": "岡山のイ草畑は、なぜ消えたのか",
@@ -12508,7 +12590,7 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-industrial-crossroads","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+export const storyOrder = ["sea-made-division-of-labor","okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-industrial-crossroads","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
