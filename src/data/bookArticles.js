@@ -9574,8 +9574,8 @@ bookArticles.push({
 bookArticles.push({
   "slug": "ritsurin-garden-hydrology",
   "part": "土地は、何度でも使い直される",
-  "title": "川から水を引かずに、大名庭園をつくった",
-  "subtitle": "栗林公園の湧水から考える、大名庭園の水文学",
+  "title": "栗林公園は、川から水を引かずに六つの池を配した",
+  "subtitle": "湧水と微地形を生かした大名庭園の水利技術",
   "cities": [
     "高松",
     "栗林公園"
