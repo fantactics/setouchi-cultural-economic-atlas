@@ -2,7 +2,7 @@
 slug: "nada-fushimi-watermill-rice-polishing"
 part: "町は、何度でもつくり直される"
 title: "六甲山が米を磨いた灘、琵琶湖の水が米を磨いた伏見"
-subtitle: "二つの酒どころを育てた、自然の急流と人工の水路"
+subtitle: "二つの酒どころの水車精米を支えた、自然の急流と人工の水路"
 cities: ["灘","神戸","西宮","伏見","京都"]
 primaryPlaces: [{"id":"nada","name":"灘","prefecture":"兵庫県","group":"mainland","lat":34.715,"lon":135.268,"aliases":["神戸","西宮","灘五郷"],"subtitle":"六甲山の急流を精米の動力にした酒どころ。","photoEssay":"nada-fushimi-watermill-rice-polishing"}]
 keywords: ["六甲山","灘五郷","伏見","琵琶湖疏水","鴨川運河","水車精米","断層","隆起","急流","酒造","住吉川"]
