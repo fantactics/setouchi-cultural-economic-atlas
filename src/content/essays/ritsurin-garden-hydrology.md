@@ -1,8 +1,8 @@
 ---
 slug: "ritsurin-garden-hydrology"
 part: "土地は、何度でも使い直される"
-title: "栗林公園は、川から水を引かずにつくられた"
-subtitle: "湧水から考える、大名庭園の水文学"
+title: "栗林公園は、川から水を引かずに六つの池を配した"
+subtitle: "湧水と微地形を生かした大名庭園の水利技術"
 cities: ["高松","栗林公園"]
 primaryPlaces: ["takamatsu",{"id":"ritsurin","name":"栗林公園","prefecture":"香川県","group":"shikoku","lat":34.329,"lon":134.043,"aliases":["栗林"],"subtitle":"旧河道の湧水から生まれた大名庭園。","photoEssay":"ritsurin-garden-hydrology"}]
 keywords: ["栗林公園","大名庭園","水文学","湧水","地下水","伏流水","香東川","旧河道","ため池","農業用水","製紙業","庭園","辰巳用水","潮入り"]
