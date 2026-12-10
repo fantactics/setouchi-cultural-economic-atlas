@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'sea-made-division-of-labor':['ports','industry','sea'],
   'okayama-igusa-fields-to-hanagoza':['agriculture','industry'],
   'setouchi-beach-sand-budget':['sea','tourism'],
   'setouchi-tidal-power':['sea','industry','ports'],
