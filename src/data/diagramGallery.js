@@ -7,6 +7,53 @@ export const diagramGroups = [
     "intro": "海岸線の変化、地中の水、目に見えない地質構造。",
     "items": [
 {
+  "id": "setouchi-uplift-belts",
+  "file": "editorial/setouchi-uplift-belts.webp",
+  "slug": "shimanami-mountain-range",
+  "place": "瀬戸内海",
+  "title": "瀬戸内海をつくる、四つの隆起帯",
+  "description": "北東―南西方向の隆起域と、その間にある灘・湾の配列。",
+  "note": "隆起帯の線・幅は模式的な表示。断層や厳密な地質境界ではない。海岸線：GSHHG。",
+  "width": 2898,
+  "height": 1596,
+  "sourceRefs": [
+    1,
+    3,
+    9
+  ],
+  "sourceRelation": "出典・関連資料"
+},
+{
+  "id": "setouchi-west-east-section",
+  "file": "editorial/setouchi-west-east-section.webp",
+  "slug": "shimanami-mountain-range",
+  "place": "瀬戸内海",
+  "title": "瀬戸内海を横切る、四つの山並み",
+  "description": "GEBCO 2026 Gridから抽出した約381kmの直線地形断面。",
+  "note": "西を左、東を右に表示。垂直方向を強調。測線上の標高・水深であり、地下の地層構造ではない。",
+  "width": 3200,
+  "height": 2000,
+  "sourceRefs": [
+    5
+  ],
+  "sourceRelation": "出典"
+},
+{
+  "id": "shimanami-mountain-range",
+  "file": "editorial/shimanami-mountain-range.webp",
+  "slug": "shimanami-mountain-range",
+  "place": "芸予諸島・今治・尾道",
+  "title": "しまなみ山脈",
+  "description": "今治側から尾道側への約50kmの直線地形断面。海の下まで続く島々の起伏。",
+  "note": "GEBCO 2026 Gridに基づく。自転車道の縦断面ではない。大三島は測線外。狭い海峡は格子解像度の制約を受ける。",
+  "width": 3255,
+  "height": 1617,
+  "sourceRefs": [
+    5
+  ],
+  "sourceRelation": "出典"
+},
+{
   "id": "kii-shikoku-mirror",
   "file": "editorial/kii-shikoku-mirror.svg",
   "slug": "izumi-sanuki-mountain-chain",

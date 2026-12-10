@@ -1,7 +1,7 @@
 // Curated and incrementally updated findings for future SETOUCHI ATLAS essays.
 // A finding is a reading of the linked evidence, not a universally proved law.
 // Each new essay may add a new topic or revise an existing one.
-export const notebookUpdated = '2026-11-22';
+export const notebookUpdated = '2026-12-11';
 export const notebookPrinciples = [
   [
     "風景の疑問から始める",
@@ -21,6 +21,51 @@ export const notebookPrinciples = [
   ]
 ];
 export const notebookEntries = [
+{
+  "id": "setouchi-uplift-belts",
+  "title": "灘と瀬戸をつくる隆起域・沈降域",
+  "question": "瀬戸内海の島並みと灘が交互に現れるのはなぜか。",
+  "finding": "愛媛県史・佃栄吉氏の研究は北東―南西方向の隆起域と沈降域の配列を示す。GEBCOの広域横断面と芸予諸島の縦断面は現在の地形を可視化する。海面上昇や潮流による侵食・堆積も現在の海底に影響し、断面のみで変形の成因は証明できない。",
+  "next": [
+    "地域ごとの隆起・沈降の形成年代と変形過程を比較する。",
+    "三つの本四連絡ルートの選定史と地形条件を照合する。"
+  ],
+  "use": "瀬戸内海の景観・海峡・架橋を広域の地形構造と重ねて読む。",
+  "essays": [
+    [
+      "しまなみ海道は、しまなみ山脈だった",
+      "shimanami-mountain-range"
+    ],
+    [
+      "和泉山脈は、海に入っても終わらない",
+      "izumi-sanuki-mountain-chain"
+    ]
+  ],
+  "research": [
+    [
+      "地形・地理構造",
+      "geography"
+    ]
+  ],
+  "sources": [
+    [
+      "愛媛県史 地誌Ⅰ（1983年）瀬戸内海の分化",
+      "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/31/view/4261"
+    ],
+    [
+      "愛媛県史 地誌Ⅱ（1986年）芸予諸島・第一節 概説 自然",
+      "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4760"
+    ],
+    [
+      "佃栄吉（1992）西南日本弧のアクティブテクトニクス―前弧スリバーの西進運動にともなう変形像―、地質学論集40、235–250",
+      "https://ndlsearch.ndl.go.jp/books/R000000004-I3820904"
+    ],
+    [
+      "GEBCO Bathymetric Compilation Group (2026), GEBCO 2026 Grid",
+      "https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa"
+    ]
+  ]
+},
   {
     "id": "straits",
     "title": "海峡と、目に見えない海底",

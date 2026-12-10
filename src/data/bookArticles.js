@@ -12590,7 +12590,118 @@ bookArticles.push({
   ]
 });
 
-export const storyOrder = ["sea-made-division-of-labor","okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-industrial-crossroads","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "shimanami-mountain-range",
+  "part": "土地は、何度でも使い直される",
+  "title": "しまなみ海道は、しまなみ山脈だった",
+  "subtitle": "灘と瀬戸を生み出した、地球時間の巨大なシワ",
+  "cities": [
+    "尾道",
+    "今治",
+    "芸予諸島",
+    "瀬戸内海",
+    "淡路島",
+    "小豆島"
+  ],
+  "keywords": [
+    "しまなみ海道",
+    "しまなみ山脈",
+    "芸予諸島",
+    "隆起",
+    "沈降",
+    "地殻変動",
+    "中央構造線",
+    "海底地形",
+    "瀬戸",
+    "灘",
+    "海峡",
+    "GEBCO",
+    "架橋"
+  ],
+  "heroPhoto": {
+    "imageUrl": "/setouchi-cultural-economic-atlas/images/editorial/setouchi-west-east-section.webp",
+    "title": "瀬戸内海を横切る、四つの山並み",
+    "alt": "GEBCO 2026 Gridから抽出した約381kmの直線地形断面。",
+    "caption": "西を左、東を右に表示。垂直方向を強調。測線上の標高・水深であり、地下の地層構造ではない。",
+    "kind": "illustration",
+    "author": "SETOUCHI ATLAS",
+    "license": "GEBCO 2026 Grid に基づく作図",
+    "licenseUrl": "https://www.gebco.net/",
+    "sourcePage": "https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa"
+  },
+  "lead": "しまなみ海道を走るとき、私たちは島から島へと渡っていると思っている。海面の下まで地形を描いてみると、そこには一つの山並みが現れる。さらに瀬戸内海全体を眺めると、同じような山並みがいくつもあることに気づく。",
+  "narrativeMode": "sketch",
+  "provisionalConclusion": "芸予諸島は瀬戸内海に北東―南西方向に連なる相対的隆起域の一つ。地形断面は現在の起伏を可視化するものであり、成因は地質研究に基づく解釈。架橋ルートとの対応も地形が人の移動を支える一例である。",
+  "openQuestions": [
+    "隆起域と沈降域の形成年代・変形過程の地域差",
+    "各架橋ルートの選定と地形条件の関係"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "愛媛県史 地誌Ⅰ（1983年）瀬戸内海の分化",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/31/view/4261"
+    },
+    {
+      "id": 2,
+      "title": "愛媛県史 地誌Ⅱ（1986年）芸予諸島・第一節 概説 自然",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4760"
+    },
+    {
+      "id": 3,
+      "title": "佃栄吉（1992）西南日本弧のアクティブテクトニクス―前弧スリバーの西進運動にともなう変形像―、地質学論集40、235–250",
+      "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I3820904"
+    },
+    {
+      "id": 4,
+      "title": "巽好幸（2021）第４話：豊饒の海、瀬戸内海：プレート運動が造った巨大なシワ",
+      "url": "https://note.com/geolive_lab/n/n56e084b771aa"
+    },
+    {
+      "id": 5,
+      "title": "GEBCO Bathymetric Compilation Group (2026), GEBCO 2026 Grid",
+      "url": "https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa"
+    },
+    {
+      "id": 6,
+      "title": "岡山県 平原から海へ―瀬戸内海の形成",
+      "url": "https://www.pref.okayama.lg.jp/site/kodai/636874.html"
+    },
+    {
+      "id": 7,
+      "title": "菅浩伸ほか（2025）瀬戸内海西部・伯方瀬戸周辺の海底地形とその成り立ち",
+      "url": "https://www.jstage.jst.go.jp/article/ajg/2025a/0/2025a_142/_article/-char/ja/"
+    },
+    {
+      "id": 8,
+      "title": "八島邦夫（1994）瀬戸内海の海釜地形に関する研究、水路部研究報告30",
+      "url": "https://www1.kaiho.mlit.go.jp/kenkyu/report/rhr30/rhr30-08.pdf"
+    },
+    {
+      "id": 9,
+      "title": "GSHHG — Global Self-consistent, Hierarchical, High-resolution Geography Database",
+      "url": "https://www.soest.hawaii.edu/pwessel/gshhg/"
+    }
+  ],
+  "researchLinks": [
+    {
+      "label": "和泉山脈は、海に入っても終わらない",
+      "href": "/setouchi-cultural-economic-atlas/book/izumi-sanuki-mountain-chain/"
+    },
+    {
+      "label": "瀬戸内海の海釜",
+      "href": "/setouchi-cultural-economic-atlas/book/setouchi-250-submarine-caldrons/"
+    }
+  ],
+  "published": "2026-12-11",
+  "migration": {
+    "status": "native-editorial",
+    "publicUrl": "/book/shimanami-mountain-range/"
+  },
+  "sections": []
+});
+
+export const storyOrder = ["shimanami-mountain-range","sea-made-division-of-labor","okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-industrial-crossroads","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
