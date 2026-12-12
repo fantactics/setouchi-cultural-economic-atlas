@@ -18,6 +18,7 @@ export const atlasSites = {
     ],
     footer: [
       { label: 'このサイトについて', path: 'about/' },
+      { label: '編集主幹へのご連絡', path: 'contact/' },
       { label: 'アクセス解析について', path: 'about/#analytics-privacy' },
       { label: 'RSS購読', path: 'rss.xml' },
       { label: '図解で読み解く瀬戸内', path: 'diagrams/' },

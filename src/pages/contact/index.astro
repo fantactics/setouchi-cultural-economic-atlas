@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="編集主幹へのご連絡" description="SETOUCHI ATLASの編集主幹・藤崎壮滋への連絡フォーム。記事の感想、地域情報、研究・共同企画など、お気軽にご連絡ください。" image={null} disableAnalytics={true}>
+  <section class="atlas-contact" aria-labelledby="contact-title">
+    <p class="contact-kicker">SETOUCHI ATLAS / CONTACT</p>
+    <h1 id="contact-title">編集主幹へのご連絡</h1>
+    <p class="contact-intro">SETOUCHI ATLASに関心をお寄せいただき、ありがとうございます。エッセイへのご感想、地域にまつわる情報や資料のご提供、調査・研究・地域づくりに関するご相談など、お気軽にご連絡ください。</p>
+    <p class="contact-editor">編集主幹　藤崎壮滋</p>
+    <form class="contact-form" action="https://formspree.io/f/mqpbpwra" method="POST" accept-charset="UTF-8">
+      <div class="contact-field">
+        <label for="contact-name">お名前 <span class="contact-required">必須</span></label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="120" required />
+      </div>
+      <div class="contact-field">
+        <label for="contact-email">メールアドレス <span class="contact-required">必須</span></label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required />
+      </div>
+      <div class="contact-field">
+        <label for="contact-organization">ご所属 <span class="contact-optional">任意</span></label>
+        <input id="contact-organization" name="organization" type="text" autocomplete="organization" maxlength="180" placeholder="企業・団体・大学など" />
+      </div>
+      <fieldset class="contact-purpose">
+        <legend>ご連絡の趣旨 <span class="contact-optional">任意</span></legend>
+        {['エッセイへの感想・意見','地域情報・資料の提供','取材・調査・研究に関するご連絡','共同企画・地域づくりのご相談','その他'].map(purpose=><label><input type="radio" name="purpose" value={purpose} /> <span>{purpose}</span></label>)}
+      </fieldset>
+      <div class="contact-field">
+        <label for="contact-message">メッセージ <span class="contact-required">必須</span></label>
+        <textarea id="contact-message" name="message" rows="8" maxlength="10000" placeholder="ご自由にお書きください。" required></textarea>
+      </div>
+      <div class="contact-trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+      <input type="hidden" name="_subject" value="SETOUCHI ATLASへのご連絡" />
+      <div class="contact-privacy">
+        <p>ご入力いただいた個人情報は、ご連絡への対応および関連するやり取りのために使用します。フォームの送信には外部サービスFormspreeを利用し、入力内容は同サービスを通じて編集主幹に届けられます。</p>
+        <p><a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Formspreeのプライバシーポリシー</a>をご確認のうえ、送信してください。機密情報などの入力はお控えください。</p>
+      </div>
+      <button class="contact-submit" type="submit">送信する</button>
+      <p class="contact-hint">送信後はFormspreeの確認画面が表示されます。</p>
+    </form>
+  </section>
+</BaseLayout>
+<style>
+  .atlas-contact{max-width:760px;margin:0 auto;padding:clamp(36px,6vw,74px) 20px 80px;color:#294b41;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}
+  .contact-kicker{font-size:.76rem;font-weight:800;letter-spacing:.13em;color:#a8664e;margin:0 0 13px}
+  .atlas-contact h1{font-size:clamp(1.8rem,4vw,2.65rem);line-height:1.45;letter-spacing:-.035em;color:#274f44;margin:0 0 18px}
+  .contact-intro{font-size:1.04rem;line-height:1.95;color:#52685d;margin:0 0 14px}
+  .contact-editor{font-weight:700;color:#365c4e;margin:0 0 25px}
+  .contact-form{display:grid;gap:22px;background:#fffdf9;border:1px solid #dce7dd;border-radius:20px;padding:clamp(18px,4vw,36px)}
+  .contact-field{display:grid;gap:8px;min-width:0}
+  .contact-field label,.contact-purpose legend{font-size:.97rem;font-weight:750;color:#294b41}
+  .contact-required,.contact-optional{font-size:.73rem;font-weight:600;margin-left:.35rem;color:#9c5238}
+  .contact-optional{color:#62756b}
+  .contact-field input,.contact-field textarea{box-sizing:border-box;width:100%;min-width:0;border:1px solid #b9cbbf;background:#fff;border-radius:8px;padding:12px 14px;font:inherit;font-size:16px;line-height:1.6;color:#243c34}
+  .contact-field textarea{resize:vertical;min-height:160px}
+  .contact-field input:focus,.contact-field textarea:focus,.contact-purpose input:focus-visible,.contact-submit:focus-visible{outline:3px solid #a3c6b6;outline-offset:2px}
+  .contact-purpose{display:grid;gap:10px;border:0;padding:0;margin:0;min-width:0}
+  .contact-purpose legend{margin-bottom:10px}
+  .contact-purpose label{display:flex;align-items:flex-start;gap:8px;line-height:1.65;font-size:.94rem;cursor:pointer}
+  .contact-purpose input{accent-color:#286b59;width:18px;height:18px;flex:0 0 auto;margin:4px 0 0}
+  .contact-trap{display:none}
+  .contact-privacy{font-size:.85rem;line-height:1.8;color:#52685d;border-top:1px solid #dce7dd;padding-top:15px}
+  .contact-privacy p{margin:0 0 8px}
+  .contact-privacy a{color:#286b59;text-decoration:underline}
+  .contact-submit{border:0;border-radius:999px;background:#286b59;color:white;padding:13px 24px;font:inherit;font-weight:750;cursor:pointer}
+  .contact-submit:hover{background:#205244}
+  .contact-hint{font-size:.82rem;text-align:center;color:#62756b;margin:-12px 0 0}
+</style>
