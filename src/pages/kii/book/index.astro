@@ -1,4 +1,5 @@
 ---
+import AtlasFoundations from '../../../components/AtlasFoundations.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import AtlasEssaySearch from '../../../components/AtlasEssaySearch.astro';
 import { atlasSites } from '../../../config/atlasSites.js';
@@ -47,6 +48,8 @@ const categoryDescription={
       <div><p class="kii-magazine-eyebrow">STORIES FROM KII <span aria-hidden="true">✳</span></p><h1>今日は、どの紀伊半島へ？</h1></div>
       <p>山の色、川の流れ、海辺の岩。<br />気になる写真から、旅するように読んでみよう。</p>
     </header>
+
+    <AtlasFoundations siteKey="kii" />
 
     <section class="kii-magazine-opening" aria-labelledby="kii-magazine-opening-title">
       <div class="kii-magazine-feature-heading"><span>START HERE <span aria-hidden="true">✦</span></span><h2 id="kii-magazine-opening-title">まずは、この3篇。</h2></div>

@@ -1,4 +1,5 @@
 ---
+import AtlasFoundations from '../../components/AtlasFoundations.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AtlasEssayCards from '../../components/AtlasEssayCards.astro';
 import AtlasEssaySearch from '../../components/AtlasEssaySearch.astro';
@@ -17,6 +18,8 @@ const randomPickPool = stories.filter((s)=>s.imageUrl).map(({href,imageUrl,alt,t
 <BaseLayout siteKey="kii" title={site.name} description={site.description} image={featured[0]?.imageUrl || null} imageAlt={featured[0]?.alt || ''}>
   <div class="reader-home kii-home-simple">
     <h1 class="reader-home-screenreader">KII ATLAS のエッセイ</h1>
+
+    <AtlasFoundations siteKey="kii" />
 
     <section class="reader-home-featured" aria-labelledby="kii-feature-title">
       <p class="reader-home-feature-label" id="kii-feature-title">今日の3篇</p>

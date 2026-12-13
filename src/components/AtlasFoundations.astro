@@ -1,0 +1,22 @@
+---
+import { atlasSites } from '../config/atlasSites.js';
+import { foundationEssays } from '../data/foundationEssays.js';
+const { siteKey='setouchi' } = Astro.props;
+const base=atlasSites[siteKey].basePath;
+---
+<section class="atlas-foundations" aria-label="ATLAS総論">
+  <header><p>FOUNDATIONS</p><h2>ATLAS総論</h2><span>風景を読み解くための視点。</span></header>
+  {foundationEssays.map(essay=><a class="atlas-foundation-link" href={base+'book/'+essay.slug+'/'}>
+    <div><h3>{essay.title}</h3><p>{essay.subtitle}</p></div><span aria-hidden="true">↗</span>
+  </a>)}
+</section>
+<style>
+  .atlas-foundations{margin:1.5rem auto 2.25rem;padding:1.15rem 1.3rem;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 20%,transparent);border-radius:10px;max-width:100%;box-sizing:border-box}
+  header p{font-size:.72rem;letter-spacing:.13em;font-weight:700;margin:0 0 .25rem;opacity:.72}
+  header h2{font-size:1.15rem;margin:0 0 .15rem}
+  header span{font-size:.88rem;opacity:.82}
+  .atlas-foundation-link{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid color-mix(in srgb,currentColor 17%,transparent);margin-top:.8rem;padding-top:.85rem;color:inherit;text-decoration:none}
+  .atlas-foundation-link h3{font-size:1.05rem;line-height:1.55;margin:0 0 .25rem;font-weight:700}
+  .atlas-foundation-link p{font-size:.86rem;margin:0;opacity:.8}
+  .atlas-foundation-link:hover h3,.atlas-foundation-link:focus-visible h3{text-decoration:underline;text-underline-offset:3px}
+</style>

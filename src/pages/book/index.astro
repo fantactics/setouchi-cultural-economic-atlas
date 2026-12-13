@@ -1,4 +1,5 @@
 ---
+import AtlasFoundations from '../../components/AtlasFoundations.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SiteSearch from '../../components/SiteSearch.astro';
 import { essayEntryCategories, essayEntryBySlug, entryIdsForEssay, essaysForEntrance } from '../../data/essayEntryCategories.js';
@@ -117,6 +118,8 @@ const editorialPhotoCredits=[...new Map(
 <BaseLayout title="エッセイ | SETOUCHI ATLAS" description="瀬戸内の風景を入口に、自然科学・歴史・産業・文化・技術を横断して世界の仕組みを読み解く知的メディア。 地形、気候、生き物、食、信仰、技術、産業などのエッセイ一覧。">
   <main class="essay-magazine">
     <section class="essay-magazine-intro"><div><div class="eyebrow">STORIES FROM SETOUCHI <span aria-hidden="true">✳</span></div><h1>今日は、どの瀬戸内へ？</h1></div><p>海の色、町の路地、おいしいもの。<br />気になる写真から、旅するように読んでみよう。</p></section>
+
+    <AtlasFoundations siteKey="setouchi" />
 
     <div class="reader-feature-heading"><span>DISCOVER <span aria-hidden="true">✦</span></span><h2>偶然出会う、3篇。</h2></div>
 

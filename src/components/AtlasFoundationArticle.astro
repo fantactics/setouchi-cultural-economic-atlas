@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { atlasSites } from '../config/atlasSites.js';
+import { foundationEssays } from '../data/foundationEssays.js';
+import { Content } from '../foundations/friction-of-distance.md';
+const { siteKey='setouchi' } = Astro.props;
+const essay=foundationEssays[0];
+const base=atlasSites[siteKey].basePath;
+---
+<BaseLayout siteKey={siteKey} title={essay.title} description={essay.description} image={null}>
+  <article class="book-article foundation-article">
+    <div class="reader-book-back"><a href={base+'book/'}>← エッセイ一覧に戻る</a></div>
+    <header class="book-article-header">
+      <div class="book-article-series">ATLAS総論 ｜ FOUNDATIONS</div>
+      <h1>{essay.title}</h1>
+      <p class="book-article-subtitle">{essay.subtitle}</p>
+    </header>
+    <div class="book-reading-column foundation-reading"><Content />
+      <section class="foundation-related">
+        <h2>個別の風景から読み解く</h2>
+        <ul>{essay.related[siteKey].map(item=><li><a href={base+'book/'+item.slug+'/'}>{item.label} ↗</a></li>)}</ul>
+      </section>
+      <section class="foundation-related">
+        <h2>参考文献</h2>
+        <p>Jean-Paul Rodrigue, <a href="https://transportgeography.org/contents/chapter1/what-is-transport-geography/core-principles-transport-geography/" rel="noopener noreferrer">The Core Principles of Transport Geography</a></p>
+      </section>
+      <p><a href={siteKey==='kii'?'https://setouchi-atlas.pia2.org/':'https://kii-atlas.pia2.org/'}>{siteKey==='kii'?'SETOUCHI ATLAS':'KII ATLAS'} へ ↗</a></p>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+  .foundation-article{max-width:1080px;margin-inline:auto;padding-inline:clamp(1rem,4vw,2.5rem)}
+  .foundation-reading{max-width:720px;margin:2rem auto 4rem;line-height:1.95;font-size:1.05rem}
+  .foundation-reading :global(h2){font-size:1.38rem;line-height:1.55;margin:2.7rem 0 1rem}
+  .foundation-reading :global(p){margin:0 0 1.25rem}
+  .foundation-related{border-top:1px solid color-mix(in srgb,currentColor 20%,transparent);margin-top:2.5rem;padding-top:.4rem}
+  .foundation-related ul{padding-left:1.25rem}
+</style>

@@ -1,4 +1,5 @@
 ---
+import AtlasFoundations from '../components/AtlasFoundations.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteSearch from '../components/SiteSearch.astro';
 import AtlasRegionMap from '../components/AtlasRegionMap.astro';
@@ -105,6 +106,8 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
       <h1>その風景には、理由がある。</h1>
       <p>海、島、畑、町。景色の奥にある物語を、訪ねに行こう。</p>
     </header>
+
+    <AtlasFoundations siteKey="setouchi" />
 
     <section class="visual-home-featured" aria-labelledby="visual-home-feature-title">
       <div class="visual-home-heading visual-home-heading--small">
