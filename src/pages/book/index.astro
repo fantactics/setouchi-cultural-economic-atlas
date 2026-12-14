@@ -119,8 +119,6 @@ const editorialPhotoCredits=[...new Map(
   <main class="essay-magazine">
     <section class="essay-magazine-intro"><div><div class="eyebrow">STORIES FROM SETOUCHI <span aria-hidden="true">✳</span></div><h1>今日は、どの瀬戸内へ？</h1></div><p>海の色、町の路地、おいしいもの。<br />気になる写真から、旅するように読んでみよう。</p></section>
 
-    <AtlasFoundations siteKey="setouchi" />
-
     <div class="reader-feature-heading"><span>DISCOVER <span aria-hidden="true">✦</span></span><h2>偶然出会う、3篇。</h2></div>
 
     <section class="essay-magazine-cover" aria-label="今読みたいエッセイ" data-random-cover="essays" data-cover-stories={JSON.stringify(coverStories)}>
@@ -221,6 +219,8 @@ const editorialPhotoCredits=[...new Map(
         <ul>{primaryEssaysIn(entry).map((article)=><li><a href={`/setouchi-cultural-economic-atlas/book/${article.slug}/`}>{article.title}</a></li>)}</ul>
       </div>))}
     </section>
+
+    <AtlasFoundations siteKey="setouchi" />
 
     <details class="reader-cover-credits">
       <summary>写真の出典・撮影者・利用条件（{editorialPhotoCredits.length}点）</summary>

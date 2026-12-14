@@ -194,8 +194,8 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
     <main>
       <slot />
       {isEssayDetail && foundationEssays.some(essay=>essay.related[siteKey]?.some(item=>pathname.replace(/\/$/,'')===baseUrl+'book/'+item.slug)) && (
-        <aside aria-label="関連するATLAS総論" style="max-width:720px;margin:1.5rem auto 2rem;padding:1rem;border-top:1px solid currentColor">
-          <p style="font-size:.8rem;letter-spacing:.06em">ATLAS総論 ｜ FOUNDATIONS</p>
+        <aside aria-label="関連する風景を読み解く視点" style="max-width:720px;margin:1.5rem auto 2rem;padding:1rem;border-top:1px solid currentColor">
+          <p style="font-size:.8rem;letter-spacing:.06em">風景を読み解く視点 ｜ PERSPECTIVES</p>
           {foundationEssays.filter(essay=>essay.related[siteKey]?.some(item=>pathname.replace(/\/$/,'')===baseUrl+'book/'+item.slug)).map(essay=><p><a href={baseUrl+'book/'+essay.slug+'/'}>{essay.title} ↗</a></p>)}
         </aside>
       )}

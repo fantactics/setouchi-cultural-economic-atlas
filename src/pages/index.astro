@@ -107,8 +107,6 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
       <p>海、島、畑、町。景色の奥にある物語を、訪ねに行こう。</p>
     </header>
 
-    <AtlasFoundations siteKey="setouchi" />
-
     <section class="visual-home-featured" aria-labelledby="visual-home-feature-title">
       <div class="visual-home-heading visual-home-heading--small">
         <h2 id="visual-home-feature-title">偶然出会う、3篇。</h2>
@@ -225,6 +223,8 @@ if(featuredArticles.length!==3 || featuredArticles.some((article)=>!featuredPhot
         <span class="visual-home-explore-arrow" aria-hidden="true">↗</span>
       </a>
     </nav>
+
+    <AtlasFoundations siteKey="setouchi" />
 
     <section class="visual-home-search" aria-label="エッセイをキーワードで探す">
       <SiteSearch essaysOnly={true} quickTags={homeQuickTags} />

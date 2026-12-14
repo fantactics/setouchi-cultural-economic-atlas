@@ -4,8 +4,8 @@ import { foundationEssays } from '../data/foundationEssays.js';
 const { siteKey='setouchi' } = Astro.props;
 const base=atlasSites[siteKey].basePath;
 ---
-<section class="atlas-foundations" aria-label="ATLAS総論">
-  <header><p>FOUNDATIONS</p><h2>ATLAS総論</h2><span>風景を読み解くための視点。</span></header>
+<section class="atlas-foundations" aria-label="風景を読み解く視点">
+  <header><p>PERSPECTIVES</p><h2>風景を読み解く視点</h2><span>各地の風景を訪ねるなかで見えてきた、自然と文化をつなぐ共通の原理。</span></header>
   {foundationEssays.map(essay=><a class="atlas-foundation-link" href={base+'book/'+essay.slug+'/'}>
     <div><h3>{essay.title}</h3><p>{essay.subtitle}</p></div><span aria-hidden="true">↗</span>
   </a>)}

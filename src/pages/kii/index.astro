@@ -19,8 +19,6 @@ const randomPickPool = stories.filter((s)=>s.imageUrl).map(({href,imageUrl,alt,t
   <div class="reader-home kii-home-simple">
     <h1 class="reader-home-screenreader">KII ATLAS のエッセイ</h1>
 
-    <AtlasFoundations siteKey="kii" />
-
     <section class="reader-home-featured" aria-labelledby="kii-feature-title">
       <p class="reader-home-feature-label" id="kii-feature-title">今日の3篇</p>
       <div class="reader-home-feature-grid">
@@ -82,6 +80,8 @@ const randomPickPool = stories.filter((s)=>s.imageUrl).map(({href,imageUrl,alt,t
       })();
     </script>
 
+
+    <AtlasFoundations siteKey="kii" />
 
     <section class="reader-home-search" aria-labelledby="kii-search-title">
       <div class="reader-section-heading">
