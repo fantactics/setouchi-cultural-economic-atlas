@@ -345,6 +345,16 @@ export const notebookEntries = [
 ];
 export const notebookArchiveGroups = [
   {
+    "title": "地域経営の研究仮説",
+    "kind": "specialty",
+    "items": [
+      [
+        "生態学の知見を地域経営にどう生かすか",
+        "ecological-insights-regional-management"
+      ]
+    ]
+  },
+  {
     "title": "海・地形・水を調べる",
     "kind": "regional",
     "items": [
