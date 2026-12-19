@@ -92,6 +92,14 @@ KII ATLASには `KII_EDITORIAL_GUIDE.md` という固有の補足があります
 
 ## SEO・AIO共通メタデータ（SETOUCHI / KII）
 
+### SETOUCHI ATLASのmeta description
+
+- 日本語の説明文は80～120文字を目安とし、内容が明確であればこれより短くてもよい。文字数の水増しや検索語の羅列を避け、150～160文字を一律の必達基準にしない。
+- 各ページ固有の地名・対象・主題を前半で示す。トップは媒体の理念と提供する知見、地域ページは自然条件と地域形成、エッセイは記事固有の問いと分析視点、研究ノートは対象と比較方法・仮説、データページは対象・指標・統計期間を正確に伝える。
+- 研究上の仮説と確認済みの知見を区別する。新規公開・実質的改稿時には現在の本文との整合、重複、旧題や旧内容の残存を確認する。SEO用説明を変更するだけで本文・キャッチコピー・タイトルは変更しない。
+- エッセイの個別説明文は `src/data/essaySeo.js`、地域・分類・研究ノートなどの個別SEO説明文は `src/data/setouchiPageSeo.js` を確認する。meta description、OG description、Twitter descriptionと既定の構造化データの説明文を一致させ、ビルド後に公開HTMLを照合する。
+
+
 - 記事ページは共通の `src/data/articleMetadata.js` から Article JSON-LD を生成する。媒体名を publisher とし、本文の地域・自然条件・文化タグ・公開された参考文献を再利用する。媒体名を個人著者とみなさず、未確認の著者名や経歴は追記しない。
 - 新規公開時は実際の初回公開日を確認して `datePublished`（YYYY-MM-DD）を設定する。実質的な改稿時には `dateModified` を更新する。過去の公開日が不明な原稿は空欄とし、ビルド日やGitコミット日を初回公開日として一律に設定しない。日付を指定した場合は本文ヘッダーにも表示する。
 - 公開用の独自ドメインURLへの変換後に `scripts/check-aio-artifact.mjs` で canonical、OG URL、Article JSON-LD、サイトマップ、robots.txt を照合する。KIIは独立パッケージの検査と実サイトへの配信を区別する。

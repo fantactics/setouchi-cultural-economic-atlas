@@ -3,6 +3,7 @@ import { foundationEssays } from '../data/foundationEssays.js';
 import { enrichArticleSchema } from '../data/articleMetadata.js';
 import NaturalSystemEnhancer from '../components/NaturalSystemEnhancer.astro';
 import { atlasSites, atlasHref } from '../config/atlasSites.js';
+import { setouchiPageSeoDescription } from '../data/setouchiPageSeo.js';
 import AtlasAnalytics from '../components/AtlasAnalytics.astro';
 import EssayResearchSynthesis from '../components/EssayResearchSynthesis.astro';
 import ResearchRelatedData from '../components/ResearchRelatedData.astro';
@@ -43,6 +44,10 @@ if (!atlasSite) throw new Error(`Unknown ATLAS site: ${siteKey}`);
 const siteTitle = `${atlasSite.name}｜${atlasSite.tagline}`;
 const baseUrl = atlasSite.basePath;
 const pathname = Astro.url.pathname;
+// Keep visible narrative copy independent from search-facing descriptions.
+const searchDescription = siteKey === 'setouchi'
+  ? setouchiPageSeoDescription(pathname, baseUrl, description)
+  : description;
 const placePathMatch = pathname.match(/\/places\/([^/]+)\/?$/);
 const placeId = placePathMatch?.[1] || null;
 const naturalSystemProfile = placeId ? naturalSystemProfiles[placeId] : null;
@@ -111,7 +116,7 @@ const defaultStructuredData = schemaType === 'WebSite'
       name:atlasSite.name,
       alternateName:atlasSite.id === 'kii' ? ['紀伊アトラス','kii-atlas.pia2.org'] : ['瀬戸内アトラス','setouchi-atlas.pia2.org'],
       url:siteRoot,
-      description,
+      description:searchDescription,
       inLanguage:'ja'
     }
   : {
@@ -119,7 +124,7 @@ const defaultStructuredData = schemaType === 'WebSite'
       '@type':schemaType,
       headline:title,
       name:title,
-      description,
+      description:searchDescription,
       url:canonicalUrl,
       image:resolvedImage ? [resolvedImage] : undefined,
       inLanguage:'ja',
@@ -137,7 +142,7 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     {siteKey === 'setouchi' && <meta name="google-site-verification" content="frkR3ek-9wFn31mRAOozNREXhAZsgursMZcH6cGmurk" />}
-    <meta name="description" content={description} />
+    <meta name="description" content={searchDescription} />
     <meta name="robots" content={atlasSite.indexable === false ? "noindex,follow" : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href={sitemapUrl} />
@@ -147,14 +152,14 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
     <meta property="og:site_name" content={atlasSite.name} />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={searchDescription} />
     <meta property="og:url" content={canonicalUrl} />
     {resolvedImage && <meta property="og:image" content={resolvedImage} />}
     {resolvedImage && <meta property="og:image:alt" content={imageAlt} />}
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={searchDescription} />
     {resolvedImage && <meta name="twitter:image" content={resolvedImage} />}
     {resolvedImage && <meta name="twitter:image:alt" content={imageAlt} />}
 

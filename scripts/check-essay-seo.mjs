@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { essaySeoFocus } from '../src/data/essaySeo.js';
+import { setouchiPageSeoDescriptions, setouchiPageSeoDescription } from '../src/data/setouchiPageSeo.js';
 
 const essayRoot=path.resolve('src/content/essays');
 const builtRoot=path.resolve('dist/book');
@@ -75,3 +76,24 @@ for(const [slug, focus] of Object.entries(essaySeoFocus)){
 }
 
 console.log(`Essay SEO titles verified: ${checked} Markdown built pages and ${curatedChecked} curated essay pages. Unpublished Markdown files skipped: ${skipped.length}.`);
+
+// Verify separately curated non-essay page descriptions without affecting body copy.
+let pageDescriptionsChecked=0;
+const setouchiBase='/setouchi-cultural-economic-atlas/';
+for(const [route, description] of Object.entries(setouchiPageSeoDescriptions)){
+  const routePath=route.replace(/^\/+|\/+$/g,'');
+  const file=path.resolve('dist',routePath,'index.html');
+  assert.ok(existsSync(file),`Curated SETOUCHI page is missing from published build: ${route}`);
+  const html=readFileSync(file,'utf8');
+  assert.equal(getMeta(html,'name','description'),description,`Wrong page meta description: ${route}`);
+  assert.equal(getMeta(html,'property','og:description'),description,`Wrong page OG description: ${route}`);
+  assert.equal(getMeta(html,'name','twitter:description'),description,`Wrong page Twitter description: ${route}`);
+  const schemaRaw=html.match(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/)?.[1];
+  assert.ok(schemaRaw,`Missing page JSON-LD: ${route}`);
+  assert.equal(JSON.parse(schemaRaw).description,description,`Wrong page JSON-LD description: ${route}`);
+  assert.equal(setouchiPageSeoDescription(setouchiBase+routePath,setouchiBase,'fallback'),description);
+  pageDescriptionsChecked++;
+}
+assert.equal(setouchiPageSeoDescription(setouchiBase+'not-a-curated-page/',setouchiBase,'fallback'),'fallback');
+assert.equal(setouchiPageSeoDescription('/other-site/places/',setouchiBase,'fallback'),'fallback');
+console.log(`Non-essay SETOUCHI page SEO descriptions verified: ${pageDescriptionsChecked} pages.`);
