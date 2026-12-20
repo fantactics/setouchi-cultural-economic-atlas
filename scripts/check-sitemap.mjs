@@ -49,4 +49,18 @@ for(const oldPath of ['methodology','editorial-methodology','research-workflow',
 }
 assert.ok(robots.includes(`Sitemap: ${base}sitemap.xml`), 'robots.txt and sitemap entry point differ');
 
+// Search index cleanup: preserve the old URLs for existing links and bookmarks.
+for (const [oldRoute, targetRoute] of [
+  ['book/citrus-prunings-to-soil/','book/'],
+  ['book/farmland-or-solar/','chapters/farmland-solar-land-use-note/'],
+  ['book/setouchi-life-year/','chapters/setouchi-life-year/'],
+  ['book/miura-matsuyama-small-boiler-revolution/','chapters/miura-matsuyama-boiler-note/']
+]) {
+  assert.ok(!urls.includes(base+oldRoute),'Non-indexable URL still in sitemap: '+oldRoute);
+  assert.ok(urls.includes(base+targetRoute),'Replacement URL missing in sitemap: '+targetRoute);
+  const markup=read(oldRoute+'index.html');
+  assert.match(markup, /<meta\b[^>]*name="robots"[^>]*content="noindex,\s*follow"/, 'Archived URL must be noindex,follow: '+oldRoute);
+  assert.ok(markup.includes('/setouchi-cultural-economic-atlas/'+targetRoute), 'Archived URL must preserve the reader link: '+oldRoute);
+}
+
 console.log(`Sitemap verification passed: ${urls.length} URLs, correct GitHub Pages project path, both XML entry points.`);

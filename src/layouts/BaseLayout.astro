@@ -37,6 +37,7 @@ const {
   essayMeta = null,
   readerGuide = false,
   researchMeta = null,
+  noindex = false,
   disableAnalytics = false
 } = Astro.props;
 const atlasSite = atlasSites[siteKey];
@@ -143,7 +144,7 @@ const jsonLd = structuredData || enrichArticleSchema(defaultStructuredData, essa
     <meta name="viewport" content="width=device-width" />
     {siteKey === 'setouchi' && <meta name="google-site-verification" content="frkR3ek-9wFn31mRAOozNREXhAZsgursMZcH6cGmurk" />}
     <meta name="description" content={searchDescription} />
-    <meta name="robots" content={atlasSite.indexable === false ? "noindex,follow" : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"} />
+    <meta name="robots" content={noindex || atlasSite.indexable === false ? "noindex,follow" : "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"} />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href={sitemapUrl} />
     <link rel="alternate" type="application/rss+xml" title={`${atlasSite.name}｜新着・更新エッセイ`} href={`${baseUrl}rss.xml`} />

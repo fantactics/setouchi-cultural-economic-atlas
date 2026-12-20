@@ -71,6 +71,11 @@ for(const [slug, focus] of Object.entries(essaySeoFocus)){
  assert.ok(actualHeading,`Missing article H1: ${slug}`);
  assert.equal(sameSpacing(actualTitle),sameSpacing(actualHeading+'｜SETOUCHI ATLAS'),`Browser title differs from article H1: ${slug}`);
  assert.equal(sameSpacing(actualDescription),sameSpacing(focus.description),`Wrong SEO description for ${slug}`);
+ assert.equal(getMeta(html,'property','og:description'),focus.description,`Wrong essay OG description: ${slug}`);
+ assert.equal(getMeta(html,'name','twitter:description'),focus.description,`Wrong essay Twitter description: ${slug}`);
+ const schemaRaw=html.match(/<script\s+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/)?.[1];
+ assert.ok(schemaRaw,`Missing essay JSON-LD: ${slug}`);
+ assert.equal(JSON.parse(schemaRaw).description,focus.description,`Wrong essay JSON-LD description: ${slug}`);
  assert.ok(canonical.endsWith('/book/'+slug+'/'),`Wrong canonical for curated essay ${slug}`);
  curatedChecked++;
 }

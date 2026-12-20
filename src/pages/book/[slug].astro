@@ -218,7 +218,7 @@ const foodPhotos=gastronomyPhotos.filter((photo)=>{
 // The gallery component deduplicates and displays at most four images.
 const unifiedPhotoEssayPhotos=[...supplementaryPhotos,...appendixPhotos,...foodPhotos];
 ---
-<BaseLayout title={article.title} seoTitle={seo.title} description={seo.description} image={hero?.imageUrl || null} imageAlt={hero?.alt || article.title} essayMeta={essayMeta}>
+<BaseLayout title={article.title} seoTitle={seo.title} description={seo.description} image={hero?.imageUrl || null} imageAlt={hero?.alt || article.title} essayMeta={essayMeta} noindex={article.slug === 'miura-matsuyama-small-boiler-revolution'}>
   <article class="book-article">
     {archivedResearchHref && <section class="book-open-questions">
       <div class="kicker">資料保存版</div>
