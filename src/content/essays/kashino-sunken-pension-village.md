@@ -10,7 +10,7 @@ lead: "牛窓の海辺。静かな水面から、丸みを帯びた屋根がい�
 researchLinks: [{"label":"現地空撮・浸水の変遷を確認｜文春オンライン（写真）","href":"https://bunshun.jp/articles/-/54692?page=4"},{"label":"現況を確認｜FNN（2026年11月取材映像）","href":"https://www.fnn.jp/articles/-/1145282"},{"label":"対照編｜錦海塩田はなぜ太陽光発電所になったのか","href":"/setouchi-cultural-economic-atlas/book/kinkai-salt-field-to-solar/"},{"label":"自然条件編｜長浜・錦海の二つの堤防","href":"/setouchi-cultural-economic-atlas/book/ushimado-nagahama-kinkai-two-reclaimed-landscapes/"}]
 openQuestions: ["鹿忍塩田の区画と現在の水没区域を過去の航空写真で正確に重ねられるか","施設の開業・閉鎖と排水ポンプの停止時期を一次資料で特定できるか","水質、維持管理費用、地権者と行政の協議状況を最新資料で確かめられるか","旧塩田に接続する水路・樋門と集水域の特定","水位・塩分・潮位連動の観測と海水浸透流入量の確認"]
 provisionalConclusion: "鹿忍の水没は塩田由来の低地で排水管理が途絶えた結果。敷地への降雨のほか、後背地や海側からの流入が想定されるが、個々の経路・量は未確認。土地利用後の水管理という課題を錦海塩田と対照する。"
-sources: [{"id":1,"title":"旧牛窓町町勢要覧資料編（平成14年度版）｜鹿忍塩田廃止の記録","publisher":"牛窓町（瀬戸内市公文書）","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/106594.pdf"},{"id":2,"title":"瀬戸内海沿岸に突然現れる「水没ペンション村」（2022年6月4日、全4頁）","publisher":"文春オンライン／Drone Japan","url":"https://bunshun.jp/articles/-/54692?page=4"},{"id":3,"title":"“廃墟ペンション村”が大規模水没（2026年11月3日）","publisher":"FNNプライムオンライン","url":"https://www.fnn.jp/articles/-/1145282"},{"id":4,"title":"令和6年第2回定例会議決結果｜鹿忍地区旧塩田跡地の悪臭改善請願","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/site/setouchishigikai/140382.html"},{"id":5,"title":"錦海塩田跡地について｜市が取得した経緯と排水ポンプ","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/soshiki/21/3995.html"},{"id":6,"title":"廃墟化して水没、野生動物が集まる（2026年10月29日）","publisher":"東洋経済オンライン","url":"https://toyokeizai.net/articles/-/962550"},{"id":7,"title":"牛窓町鹿忍地域 内水ハザードマップ（2011年台風12号の浸水実績）","publisher":"瀬戸内市 下水道課","url":"https://www.city.setouchi.lg.jp/soshiki/35/3412.html"},{"id":8,"title":"議会だより せとうち市 Vol.35（2013年9月1日）14頁｜鹿忍地区の低地帯浸水","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/102720.pdf"},{"id":9,"title":"錦海塩田跡地活用基本構想（2012年6月）第3章｜地盤高と海水流入","publisher":"錦海塩田跡地活用検討委員会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/107699.pdf"},{"id":10,"title":"瀬戸内Kirei太陽光発電所建設における「錦海ハビタット」としての湿地再生（2021年10月）","publisher":"日本建設機械施工協会『建設機械施工』73巻10号","url":"https://jcmanet.or.jp/bunken/wp-content/uploads/2021/2021-10.pdf"}]
+sources: [{"id":1,"title":"旧牛窓町町勢要覧資料編（平成14年度版）｜鹿忍塩田廃止の記録","publisher":"牛窓町（瀬戸内市公文書）","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/106594.pdf"},{"id":2,"title":"瀬戸内海沿岸に突然現れる「水没ペンション村」（2022年6月4日、全4頁）","publisher":"文春オンライン／Drone Japan","url":"https://bunshun.jp/articles/-/54692?page=4"},{"id":3,"title":"“廃墟ペンション村”が大規模水没（2026年11月3日）","publisher":"FNNプライムオンライン","url":"https://www.fnn.jp/articles/-/1145282"},{"id":4,"title":"令和6年第2回定例会議決結果｜鹿忍地区旧塩田跡地の悪臭改善請願","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/site/setouchishigikai/140382.html"},{"id":5,"title":"錦海塩田跡地について｜市が取得した経緯と排水ポンプ","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/soshiki/21/3995.html"},{"id":6,"title":"廃墟化して水没、野生動物が集まる（2026年10月29日）","publisher":"東洋経済オンライン","url":"https://toyokeizai.net/articles/-/962550"},{"id":7,"title":"牛窓町鹿忍地域 内水ハザードマップ（2011年台風12号の浸水実績）","publisher":"瀬戸内市 下水道課","url":"https://www.city.setouchi.lg.jp/soshiki/35/3412.html"},{"id":8,"title":"議会だより せとうち市 Vol.35（2013年9月1日）14頁｜鹿忍地区の低地帯浸水","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/102720.pdf"},{"id":9,"title":"錦海塩田跡地活用基本構想（2012年6月）第3章｜地盤高と海水流入","publisher":"錦海塩田跡地活用検討委員会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/107699.pdf"},{"id":10,"title":"瀬戸内Kirei太陽光発電所建設における「錦海ハビタット」としての湿地再生（2021年10月）","publisher":"日本建設機械施工協会『建設機械施工』73巻10号","url":"https://jcmanet.or.jp/bunken/wp-content/uploads/2021/2021-10.pdf"},{"id":11,"title":"「塩づくり」鹿忍塩田と江戸時代の『邑久郡図』｜広報せとうち 2015年11月号","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/105118.pdf"}]
 dateModified: "2026-12-31"
 migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-village/"}
 ---
@@ -28,19 +28,29 @@ migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-
 
 村の東側には堤防があり、その向こうには瀬戸内海が広がっている。
 
-## 塩田が終わっても、地面は高くならない
+## 鹿忍塩田から、海辺のリゾートへ
 
-この場所は、かつての鹿忍塩田だった。入浜式の塩田は、潮の満ち引きを利用して海水を引き入れ、塩をつくるための低い土地を使う。塩づくりには都合がよくても、建物を建てて使うには雨水を逃がす仕組みが要る。海を仕切ったからといって、地面が自然に乾き続けるわけではない。 [2](#source-2)
+この美しい水上コテージ村は、どういう経緯で生まれたのだろう？
 
-牛窓町の公式年表には、**1959年12月、鹿忍塩田廃止**と記されている。同じ年表を少しさかのぼると、1958年には近隣の錦海湾で大規模な締切工事が完成している。古い塩田が役目を終え、別の場所では新しい塩田が造られる。製塩業の転換期が、牛窓の海岸に二つの違う土地を残した。 [1](#source-1)
+いま、丸屋根のロッジが浮かんで見える場所には、かつて塩田が広がっていた。
 
-## 鹿忍塩田からリゾート施設への転用
+江戸時代の絵図に、その姿が残っている。17世紀半ばの『邑久郡図』を見ると、鹿忍村の海辺には、すでに大きな塩田が描かれている。ここでつくられた「鹿忍塩」は、備前の名物の一つに数えられていた。 [11](#source-11)
 
-塩田をやめた土地は、1970年代後半からレジャーの場所へと姿を変えた。1980年ごろに開いた「鹿忍グリーンファーム」には、小さな宿泊棟に加え、テニスコートやゴルフ練習場などがあった。昔の航空写真に並ぶ施設は、いま水面の下に隠れたリゾートの輪郭を教えてくれる。 [2](#source-2)
+鹿忍で営まれていたのは、潮の満ち引きを利用する入浜式塩田だった。潮が満ちると、海水を堤防の内側に引き入れる。そのため、塩田の地面は満潮時の海面よりも低く造られていた。 [2](#source-2)
 
-客がロッジまで歩き、テニスをするためには、足元が水に浸からないことが前提になる。そこで塩田時代の土地には、別の目的で排水を続ける仕事が残った。塩を採るための土地から、休日を過ごすための土地へ。用途は変わっても、低い地面に水をためないためのポンプは必要だった。 [2](#source-2)
+1959年、近くの錦海湾では、海を干拓して造った約500ヘクタールの大塩田が操業を始めた。同じ年の12月、鹿忍塩田は長い歴史に幕を閉じた。 [1](#source-1) [11](#source-11)
+
+塩田の跡にロッジが現れるのは、それからおよそ20年後のことだ。
+
+『文春オンライン』が国土地理院の空中写真を比較している。1975年の写真では、ここはまだ更地だ。ところが、1979年の写真には、宿泊棟らしき建物やテニスコートとみられる区画が写っている。 [2](#source-2)
+
+こうして1980年ごろに開業したのが、海辺のリゾート「鹿忍グリーンファーム」だ。テニスコートのほかに、プールやゴルフ練習場もあった。 [2](#source-2)
+
+いまは水に浮かんで見えるあのロッジまで、当時の宿泊客は歩いて行けたのだ。
 
 ## 排水ポンプの停止とペンション村の水没
+
+かつて塩田に海水を引き入れるのに都合のよかった地面の低さが、今度は厄介な問題になった。ロッジの足元やテニスコートに雨水がたまらないよう、リゾートの営業中はポンプで水をくみ出していた。 [2](#source-2)
 
 施設は2000年代には使われなくなり、その後、排水が途絶えて敷地に水がたまっていった。空中写真を調べた2022年の記事では、2007年には目立った浸水がなく、2011年には通路に水が現れ、2014年には広い範囲が沈んでいたと報告されている。 [2](#source-2)
 
