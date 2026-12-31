@@ -10,7 +10,7 @@ lead: "牛窓の海辺。静かな水面から、丸みを帯びた屋根がい�
 researchLinks: [{"label":"現地空撮・浸水の変遷を確認｜文春オンライン（写真）","href":"https://bunshun.jp/articles/-/54692?page=4"},{"label":"現況を確認｜FNN（2026年11月取材映像）","href":"https://www.fnn.jp/articles/-/1145545"},{"label":"対照編｜錦海塩田はなぜ太陽光発電所になったのか","href":"/setouchi-cultural-economic-atlas/book/kinkai-salt-field-to-solar/"},{"label":"自然条件編｜長浜・錦海の二つの堤防","href":"/setouchi-cultural-economic-atlas/book/ushimado-nagahama-kinkai-two-reclaimed-landscapes/"}]
 openQuestions: ["鹿忍塩田の区画と現在の水没区域を過去の航空写真で正確に重ねられるか","施設の開業・閉鎖と排水ポンプの停止時期を一次資料で特定できるか","水質、維持管理費用、地権者と行政の協議状況を最新資料で確かめられるか","旧塩田に接続する水路・樋門と集水域の特定","水位・塩分・潮位連動の観測と海水浸透流入量の確認"]
 provisionalConclusion: "鹿忍の水没は塩田由来の低地で排水管理が途絶えた結果。敷地への降雨のほか、後背地や海側からの流入が想定されるが、個々の経路・量は未確認。土地利用後の水管理という課題を錦海塩田と対照する。"
-sources: [{"id":1,"title":"旧牛窓町町勢要覧資料編（平成14年度版）｜鹿忍塩田廃止の記録","publisher":"牛窓町（瀬戸内市公文書）","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/106594.pdf"},{"id":2,"title":"瀬戸内海沿岸に突然現れる「水没ペンション村」（2022年6月4日、全4頁）","publisher":"文春オンライン／Drone Japan","url":"https://bunshun.jp/articles/-/54692?page=4"},{"id":3,"title":"水没したペンション村の現況と近隣住民の声（2026年11月5日）","publisher":"FNNプライムオンライン","url":"https://www.fnn.jp/articles/-/1145545"},{"id":4,"title":"令和6年第2回定例会議決結果｜鹿忍地区旧塩田跡地の悪臭改善請願","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/site/setouchishigikai/140382.html"},{"id":5,"title":"錦海塩田跡地について｜市が取得した経緯と排水ポンプ","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/soshiki/21/3995.html"},{"id":6,"title":"廃墟化して水没、野生動物が集まる（2026年10月29日）","publisher":"東洋経済オンライン","url":"https://toyokeizai.net/articles/-/962550"},{"id":7,"title":"牛窓町鹿忍地域 内水ハザードマップ（2011年台風12号の浸水実績）","publisher":"瀬戸内市 下水道課","url":"https://www.city.setouchi.lg.jp/soshiki/35/3412.html"},{"id":8,"title":"議会だより せとうち市 Vol.35（2013年9月1日）14頁｜鹿忍地区の低地帯浸水","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/102720.pdf"},{"id":9,"title":"錦海塩田跡地活用基本構想（2012年6月）第3章｜地盤高と海水流入","publisher":"錦海塩田跡地活用検討委員会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/107699.pdf"},{"id":10,"title":"瀬戸内Kirei太陽光発電所建設における「錦海ハビタット」としての湿地再生（2021年10月）","publisher":"日本建設機械施工協会『建設機械施工』73巻10号","url":"https://jcmanet.or.jp/bunken/wp-content/uploads/2021/2021-10.pdf"},{"id":11,"title":"「塩づくり」鹿忍塩田と江戸時代の『邑久郡図』｜広報せとうち 2015年11月号","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/105118.pdf"}]
+sources: [{"id":1,"title":"旧牛窓町町勢要覧資料編（平成14年度版）｜鹿忍塩田廃止の記録","publisher":"牛窓町（瀬戸内市公文書）","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/106594.pdf"},{"id":2,"title":"瀬戸内海沿岸に突然現れる「水没ペンション村」（2022年6月4日、全4頁）","publisher":"文春オンライン／Drone Japan","url":"https://bunshun.jp/articles/-/54692?page=4"},{"id":3,"title":"水没したペンション村の現況と近隣住民の声（2026年11月5日）","publisher":"FNNプライムオンライン","url":"https://www.fnn.jp/articles/-/1145545"},{"id":4,"title":"令和6年第2回定例会議決結果｜鹿忍地区旧塩田跡地の悪臭改善請願","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/site/setouchishigikai/140382.html"},{"id":5,"title":"錦海塩田跡地について｜市が取得した経緯と排水ポンプ","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/soshiki/21/3995.html"},{"id":6,"title":"廃墟化して水没、野生動物が集まる（2026年10月29日）","publisher":"東洋経済オンライン","url":"https://toyokeizai.net/articles/-/962550"},{"id":7,"title":"牛窓町鹿忍地域 内水ハザードマップ（2011年台風12号の浸水実績）","publisher":"瀬戸内市 下水道課","url":"https://www.city.setouchi.lg.jp/soshiki/35/3412.html"},{"id":8,"title":"議会だより せとうち市 Vol.35（2013年9月1日）14頁｜鹿忍地区の低地帯浸水","publisher":"瀬戸内市議会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/102720.pdf"},{"id":9,"title":"錦海塩田跡地活用基本構想（2012年6月）第3章｜地盤高と海水流入","publisher":"錦海塩田跡地活用検討委員会","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/107699.pdf"},{"id":10,"title":"瀬戸内Kirei太陽光発電所建設における「錦海ハビタット」としての湿地再生（2021年10月）","publisher":"日本建設機械施工協会『建設機械施工』73巻10号","url":"https://jcmanet.or.jp/bunken/wp-content/uploads/2021/2021-10.pdf"},{"id":11,"title":"「塩づくり」鹿忍塩田と江戸時代の『邑久郡図』｜広報せとうち 2015年11月号","publisher":"瀬戸内市","url":"https://www.city.setouchi.lg.jp/uploaded/attachment/105118.pdf"},{"id":12,"title":"令和7年度 カワウのねぐら利用個体数調査表（繁殖期、表3）","publisher":"岡山県","url":"https://www.pref.okayama.jp/uploaded/attachment/409995.pdf#page=12"},{"id":13,"title":"令和7年度 岡山県におけるカワウ生息状況調査（冬季、表1）","publisher":"岡山県","url":"https://www.pref.okayama.jp/uploaded/attachment/409960.pdf#page=3"},{"id":14,"title":"カワウの生態と生息状況｜採食地とねぐらの間の物質の移動","publisher":"環境省","url":"https://www.env.go.jp/nature/choju/plan/plan3-2f/chpt3.pdf#page=18"},{"id":15,"title":"ダム貯水池水質調査要領｜硫化水素臭の発生条件","publisher":"国土交通省","url":"https://www.mlit.go.jp/river/shishin_guideline/dam/suishitsu/pdf/youryou.pdf#page=98"},{"id":16,"title":"佐賀市の水路におけるアカイエカの幼虫と水の流れ（1996年）","publisher":"Journal of the American Mosquito Control Association","url":"https://pubmed.ncbi.nlm.nih.gov/8827594/"},{"id":17,"title":"ユスリカ｜発生する水域と幼虫の生息場所","publisher":"堺市","url":"https://www.city.sakai.lg.jp/kenko/kenko/sodan/gaichu/mijika/yusurika.html"}]
 dateModified: "2026-12-31"
 migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-village/"}
 ---
@@ -91,15 +91,27 @@ migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-
 
 この美しい池を眺めに、若いカップルがやって来る。水に浮かぶように見えるロッジを撮りに、写真家も訪れる。
 
-## ビオトープが生み出した臭いと虫が集落を悩ませた
+## 集落を悩ませる臭いと虫は、どこから来るのか
 
 池は、鹿忍の集落から少し離れたところにある。2026年12月に私が訪れたとき、池のすぐ周りに民家は見当たらなかった。家並みが始まるところまでは、歩いて5分ほどだろうか。
 
-その日、池のそばで悪臭は特に感じなかった。
+その日、池のそばで悪臭は特に感じなかった。もっとも、私が知っているのは、12月のその日のことだけだ。
 
 2024年3月、瀬戸内市議会は**「鹿忍地区旧塩田跡地の水溜まりから出る悪臭等の改善に関する請願」**を採択した。2026年11月、FNNは、臭いに悩まされ、夏には虫が多くて洗濯物を外に干せないほどだという住民の声を伝えている。 [4](#source-4) [3](#source-3)
 
 瀬戸内市は同じ取材に対し、私有地のため市の判断だけでは対策を取れず、所有者に適切な管理を求めていると説明した。 [3](#source-3)
+
+## 電線の水鳥は、どこで餌をとるのか
+
+夏に虫が増えれば、それを食べる小魚も、魚を追う水鳥も増えるのではないか。冬には逆に水鳥が減って、池に落ちる糞も少なくなるのではないか。私が臭いを感じなかったのは、そのためだろうか。
+
+岡山県のカワウ調査を見ると、少し意外な数字が目にとまった。「瀬戸内市牛窓町鹿忍　池」と記されたねぐらで、2025年5月10日に数えたのは109羽。12月10日には322羽と、冬のほうが多かった。 [12](#source-12) [13](#source-13)
+
+この調査地点がペンション村の池かどうかは、表の地名だけではわからない。5月は真夏ではないし、私が訪れたのは調査の翌年だ。それでも、冬になれば鹿忍の水鳥は少なくなる、とも言い切れない。
+
+そもそも、電線に並んでいた鳥たちは、どこで餌をとってきたのだろう。たとえばカワウは、海や川で魚をとり、離れたねぐらに戻って糞をする。水鳥がよそで食べたものを、糞という形でこの池に運び込んでいるのかもしれない。 [14](#source-14)
+
+鳥の糞そのものが臭うこともあれば、糞や落ち葉などの有機物が水底にたまり、分解される過程で臭いが生じることもある。夏に水温が上がり、池の底で酸素が乏しくなると、硫化水素が発生する場合もある。鹿忍で住民が感じた臭いに、鳥の糞や水温がどれほど関わっているかは、まだわからない。 [14](#source-14) [15](#source-15)
 
 ## 錦海塩田跡地との比較 ― 排水管理の継続
 
@@ -113,10 +125,12 @@ migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-
 
 人の手を離れた塩田跡に、自然の力で一つのビオトープが生まれた。日の光にきらめく水面と丸屋根のロッジが織りなす美しい景観も、そこに集まる野鳥たちも、鹿忍にとっては思いがけない新しい地域資源だ。
 
-ところが、この同じ池が、集落の人たちを悩ませる臭いや虫の発生源にもなった。
+この風景を残しながら、集落の人たちを悩ませる臭いや虫を減らすことはできないだろうか。
 
-この池の水を、すっかり抜いてしまう必要があるのだろうか。
+たとえば、池の水をすっかり抜かずに、小さな水路を設けて、水が少しずつ入れ替わるようにする。池の底の酸素不足が臭いに関わっているとすれば、水の入れ替えで底まで酸素が届くようになると、臭いも和らぐかもしれない。
 
-たとえば、小さな水路を設けて、池の水が少しずつ入れ替わるようにできないか。もし水のよどみが臭いや虫の発生に大きく関わっているのなら、わずかな流れをつくるだけでも、状況はずいぶんよくなるのではないかと思う。
+虫のほうはどうだろう。佐賀市の水路を調べた研究では、アカイエカの幼虫がよく見つかったのは、水がよどんだり、流れがごく遅かったりするところだった。一方、ユスリカの仲間には、流れのある水路で育つものもいる。 [16](#source-16) [17](#source-17)
+
+夏に集落まで飛んでくるのは、どんな虫だろう。幼虫はどこで育つのだろう。もし岸辺のよどみで育つ蚊なら、そのよどみを解消できれば、発生を抑えられるかもしれない。
 
 水鳥が羽を休めるこの美しい池を残しながら、集落の人たちの悩みを軽くする道を探ってほしい。土地の所有者の対応を待ちたい。
