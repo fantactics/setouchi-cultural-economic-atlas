@@ -16,6 +16,7 @@ const finishSentence=(value)=>{
 // These are hypotheses about reader questions, not measured search volumes.
 // The title shown to readers in the article remains article.title.
 export const essaySeoFocus={
+  'abemaki-japanese-cork': {description:'広島県庄原市口和町の釜ヶ峰に、なぜアベマキの巨木がまとまって残ったのか。薪や炭にした幹と、酒瓶の栓や冷蔵庫の断熱材にした厚い樹皮。瀬戸内の和コルク産業が、山で木を伐る時期や残す木の選び方をどう変えたのかをたどる。'},
   'setouchi-tidal-power':{title:'瀬戸内海の潮流発電｜来島海峡の実験と海峡間の時間差',description:"瀬戸内海の潮流を電力へ変える試みを、来島海峡の発電実験、大畠瀬戸の橋脚利用、瀬戸田港の実証からたどる。海峡ごとの潮流の強さと位相差を生かす分散型の発電の可能性を考える。"},
   'setouchi-tidal-ai-data-centers':{title:'瀬戸内海の潮で、AIを動かす日｜潮流発電とデータセンター',description:"瀬戸内海の潮流発電をAIデータセンターの電源に活用できるか。坂出・加太の立地構想を手掛かりに、潮汐による発電量の変動、AI計算の時間調整、海水冷却と排熱利用を組み合わせる可能性を検討する。"},
   'takahachi-wind-cave-silkworms':{title:'高鉢山の風穴はなぜ養蚕に使われた？蚕の孵化と年3回の繭生産',description:'香川県綾川町の高鉢山で、蚕の卵を冷やして孵化を遅らせた知恵。蚕種製造・養蚕・製糸の分業と、春蚕・夏蚕・秋蚕への多回数化をたどる。'},

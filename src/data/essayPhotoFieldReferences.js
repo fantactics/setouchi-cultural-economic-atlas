@@ -2,6 +2,7 @@
 // open licenses. Never hotlink their image assets; readers can view the originals
 // on the source pages. Covers remain limited to separately licensed images.
 export const essayPhotoFieldReferences = {
+  'abemaki-japanese-cork': [{"label":"釜ヶ峰のアベマキ林を見る","publisher":"近畿中国森林管理局","url":"https://www.rinya.maff.go.jp/kinki/keikaku/shinrin_keikaku/protected_cloister/protected/attach/kamagamine.html","note":"広島県庄原市口和町に残る保護林の林内写真。"}],
   'tatara-bridge-citrus-seasons': [
   {
     "label": "黄色い郵便ポストの実景を見る",

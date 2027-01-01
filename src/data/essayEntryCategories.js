@@ -44,6 +44,7 @@ export const essayEntryCategories = [
 ];
 
 export const essayEntryBySlug = {
+  'abemaki-japanese-cork': ['industry','agriculture'],
   'shimanami-mountain-range':['sea','tourism'],
   'sea-made-division-of-labor':['ports','industry','sea'],
   'okayama-igusa-fields-to-hanagoza':['agriculture','industry'],

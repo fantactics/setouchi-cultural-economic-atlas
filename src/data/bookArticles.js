@@ -12701,7 +12701,295 @@ bookArticles.push({
   "sections": []
 });
 
-export const storyOrder = ["shimanami-mountain-range","sea-made-division-of-labor","okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-industrial-crossroads","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
+bookArticles.push({
+  "slug": "abemaki-japanese-cork", 
+  "part": "産業は、紡がれる", 
+  "title": "アベマキ―― 瀬戸内の産業を育てた忘れられた樹木", 
+  "subtitle": "薪と炭から、酒瓶の栓、冷蔵庫の断熱材へ", 
+  "cities": [
+    "庄原市", 
+    "廿日市市", 
+    "広島市", 
+    "岡山", 
+    "たつの市"
+  ], 
+  "keywords": [
+    "アベマキ", 
+    "和コルク", 
+    "コルク層", 
+    "釜ヶ峰", 
+    "口和町", 
+    "薪炭林", 
+    "母樹林", 
+    "どんぐり", 
+    "酒瓶", 
+    "王冠", 
+    "炭化コルク", 
+    "断熱材", 
+    "東洋コルク工業", 
+    "マツダ", 
+    "日東コルク工業所", 
+    "日新コルク工業", 
+    "中国山地", 
+    "西日本"
+  ], 
+  "heroPhoto": {
+    "imageUrl": "/setouchi-cultural-economic-atlas/images/editorial/abemaki-bark.jpg", 
+    "title": "アベマキの樹皮", 
+    "alt": "アベマキの幹を縦に走る深い割れ目と厚く発達したコルク層", 
+    "caption": "幹を縦に走る割れ目の両側に、厚いコルクの層が見える。英国トートワース・コートで撮影。", 
+    "author": "Velela", 
+    "license": "Public domain · Wikimedia Commons", 
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chinese_cork_oak_bark.jpg", 
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  }, 
+  "lead": "スギとヒノキの林に囲まれて、どんぐりの木ばかりが大きく育った一角がある。", 
+  "narrativeMode": "sketch", 
+  "provisionalConclusion": "樹皮を繰り返し採るために伐期を延ばし、採種のためによい木を残した。釜ヶ峰では母樹林の保護が、周囲の針葉樹林とは異なる今日の林の姿につながった。", 
+  "openQuestions": [
+    "中国山地の和コルク出荷量の年次推移", 
+    "釜ヶ峰の母樹林に由来する苗木の植栽先"
+  ], 
+  "sources": [
+    {
+      "id": 1, 
+      "title": "西村貫太・藤木大介「釜ヶ峰アベマキ巨木林の成立過程、現況及び今後の管理について」", 
+      "publisher": "林野庁、1頁。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf"
+    }, 
+    {
+      "id": 2, 
+      "title": "近畿中国森林管理局「釜ケ峰アベマキ・アカマツ遺伝資源希少個体群保護林」", 
+      "publisher": "林の構成。", 
+      "url": "https://www.rinya.maff.go.jp/kinki/keikaku/shinrin_keikaku/protected_cloister/protected/attach/kamagamine.html"
+    }, 
+    {
+      "id": 3, 
+      "title": "重井薬用植物園『おかやまの植物事典』「アベマキ」", 
+      "publisher": "分布、斜面方位と葉の特徴。", 
+      "url": "https://www.shigei.or.jp/herbgarden/album/abemaki/album_abemaki.html"
+    }, 
+    {
+      "id": 4, 
+      "title": "岡山理科大学・波田善夫「アベマキ」", 
+      "publisher": "割れ目に見えるコルク層の縦筋。", 
+      "url": "https://www1.ous.ac.jp/garden/hada/plantsdic/angiospermae/dicotyledoneae/choripetalae/fagaceae/abemaki/abemaki7.htm"
+    }, 
+    {
+      "id": 5, 
+      "title": "近畿中国森林管理局「アベマキ材の活用、追っかけてみました！」", 
+      "publisher": "材の硬さと火持ち。", 
+      "url": "https://www.rinya.maff.go.jp/kinki/sidou/gijyutukaihatu/wg_kouhouoikakeshuzai.html"
+    }, 
+    {
+      "id": 6, 
+      "title": "大阪府立環境農林水産総合研究所「アベマキ」", 
+      "publisher": "薪炭材としての利用と萌芽力。", 
+      "url": "https://www.knsk-osaka.jp/zukan/zukan_database/tree/e472a69b38c51ed/c0be358fc1d6492.html"
+    }, 
+    {
+      "id": 7, 
+      "title": "マツダ「MAZDA HERITAGE STORY　創業期～創立50年 前編」", 
+      "publisher": "木造船と瓶栓への利用。", 
+      "url": "https://www.mazda.co.jp/brand/life-with-mazda/culture/250104/"
+    }, 
+    {
+      "id": 8, 
+      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
+      "publisher": "2頁、表2。明治17年の新植・萌芽更新の記録。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=2"
+    }, 
+    {
+      "id": 9, 
+      "title": "今安聰「清酒用1.8ℓ瓶の新しいプラスチック製替栓について」", 
+      "publisher": "『日本釀造協會雜誌』65巻7号、578頁。", 
+      "url": "https://www.jstage.jst.go.jp/article/jbrewsocjapan1915/65/7/65_7_578/_pdf#page=1"
+    }, 
+    {
+      "id": 10, 
+      "title": "キリン歴史ミュージアム「コルク栓から王冠栓へ」", 
+      "publisher": "明治のビール瓶と栓の変化。", 
+      "url": "https://museum.kirinholdings.com/history/theme/b14_12f.html"
+    }, 
+    {
+      "id": 11, 
+      "title": "三樹書房「東洋コルク工業から東洋工業へ」", 
+      "publisher": "明治期の広島における和コルクの製造・販売。", 
+      "url": "https://www.mikipress.com/wp/wp-content/uploads/2022/07/745.pdf#page=7"
+    }, 
+    {
+      "id": 12, 
+      "title": "きた産業「和コルク『あべまき』と広島の会社」", 
+      "publisher": "「洋コルク」と「和コルク」の呼称。", 
+      "url": "https://kitasangyo.com/pdf/e-academy/caps-and-corks/cork_nostalgia.pdf#page=9"
+    }, 
+    {
+      "id": 13, 
+      "title": "波田善夫「アベマキ」", 
+      "publisher": "粉コルクの製法。", 
+      "url": "https://www1.ous.ac.jp/garden/hada/plantsdic/angiospermae/dicotyledoneae/choripetalae/fagaceae/abemaki/abemaki7.htm"
+    }, 
+    {
+      "id": 14, 
+      "title": "日本酒造組合中央会『一升瓶ガイド』", 
+      "publisher": "王冠の変遷と日本酒への導入。", 
+      "url": "https://japansake.or.jp/sdgs/assets/img/sdgs/guidebook.pdf#page=5"
+    }, 
+    {
+      "id": 15, 
+      "title": "キリン歴史ミュージアム「コルク栓から王冠栓へ」", 
+      "publisher": "明治33年のビールへの採用。", 
+      "url": "https://museum.kirinholdings.com/history/theme/b14_12f.html"
+    }, 
+    {
+      "id": 16, 
+      "title": "永柳工業「王冠」", 
+      "publisher": "ビールの密封材として用いたコルクの円板。", 
+      "url": "https://www.nagayanagi.co.jp/product/crown.html"
+    }, 
+    {
+      "id": 17, 
+      "title": "東洋コルク「沿革・歴史」", 
+      "publisher": "1920～1924年。瓶栓の抜き屑の樹種や産地は不記載。", 
+      "url": "https://www.toyocork.co.jp/history"
+    }, 
+    {
+      "id": 18, 
+      "title": "マツダ「MAZDA HERITAGE STORY」", 
+      "publisher": "製氷冷蔵設備用の断熱材。", 
+      "url": "https://www.mazda.co.jp/brand/life-with-mazda/culture/250104/"
+    }, 
+    {
+      "id": 19, 
+      "title": "金炳魯ほか「アベマキの初皮，再皮コルクの物理的性質」", 
+      "publisher": "『東大農学部演習林報告』82、表9。韓国産試料。", 
+      "url": "https://repository.dl.itc.u-tokyo.ac.jp/record/25525/files/esrh082011.pdf#page=13"
+    }, 
+    {
+      "id": 20, 
+      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
+      "publisher": "1–2頁、三次事業区の出荷先と写真1。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf"
+    }, 
+    {
+      "id": 21, 
+      "title": "波田善夫「アベマキ」", 
+      "publisher": "幹の切れ目と樹皮の採り方。", 
+      "url": "https://www1.ous.ac.jp/garden/hada/plantsdic/angiospermae/dicotyledoneae/choripetalae/fagaceae/abemaki/abemaki7.htm"
+    }, 
+    {
+      "id": 22, 
+      "title": "マツダ「年表で辿る百年史」", 
+      "publisher": "第1章、1927年の改称と1931年の三輪トラック生産。", 
+      "url": "https://www2.mazda.com/ja/100th/virtual_museum/history/"
+    }, 
+    {
+      "id": 23, 
+      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
+      "publisher": "2頁、表1。地域の一般的な施業体系。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=2"
+    }, 
+    {
+      "id": 24, 
+      "title": "きた産業『100 Years』", 
+      "publisher": "廿日市工場と炭化コルク板。", 
+      "url": "https://kitasangyo.com/pdf/company/100Years.pdf"
+    }, 
+    {
+      "id": 25, 
+      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
+      "publisher": "2頁、表2。選木は計画。伐採の実施記録は未確認。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=2"
+    }, 
+    {
+      "id": 26, 
+      "title": "近畿中国森林管理局「釜ケ峰アベマキ・アカマツ遺伝資源希少個体群保護林」", 
+      "publisher": "母樹林の由来。", 
+      "url": "https://www.rinya.maff.go.jp/kinki/keikaku/shinrin_keikaku/protected_cloister/protected/attach/kamagamine.html"
+    }, 
+    {
+      "id": 27, 
+      "title": "鳥取県林務課「コルク製造原料の『アベマキ』を保護せよ」", 
+      "publisher": "『鳥取県公報』、1941年7月4日。", 
+      "url": "https://www.pref.tottori.lg.jp/secure/661022/1247.pdf#page=22"
+    }, 
+    {
+      "id": 28, 
+      "title": "鳥取県『鳥取県公報』第1247号", 
+      "publisher": "粉砕・圧搾した樹皮の用途と炭化コルクの用途。", 
+      "url": "https://www.pref.tottori.lg.jp/secure/661022/1247.pdf#page=22"
+    }, 
+    {
+      "id": 29, 
+      "title": "きた産業『100 Years』", 
+      "publisher": "11頁、戦時中の大阪工場と原料。", 
+      "url": "https://kitasangyo.com/pdf/company/100Years.pdf#page=11"
+    }, 
+    {
+      "id": 30, 
+      "title": "龍野コルク工業「会社情報・アクセス」", 
+      "publisher": "1951年の創業と1956年の発泡ポリスチレン。", 
+      "url": "https://www.tatsuno-cork.co.jp/corporation/information/"
+    }, 
+    {
+      "id": 31, 
+      "title": "龍野コルク工業「メッセージ」", 
+      "publisher": "中国山地のアベマキ、炭化コルクの製法と用途。", 
+      "url": "https://www.tatsuno-cork.co.jp/corporation/message/"
+    }, 
+    {
+      "id": 32, 
+      "title": "きた産業「和コルク『あべまき』と広島の会社」", 
+      "publisher": "廿日市での炭化コルク製造期間。", 
+      "url": "https://kitasangyo.com/pdf/e-academy/caps-and-corks/cork_nostalgia.pdf#page=9"
+    }, 
+    {
+      "id": 33, 
+      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
+      "publisher": "1、4頁。母樹林の保護と周辺の針葉樹への転換。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=4"
+    }, 
+    {
+      "id": 34, 
+      "title": "日本酒造組合中央会『一升瓶ガイド』", 
+      "publisher": "替栓の素材の移り変わり。", 
+      "url": "https://japansake.or.jp/sdgs/assets/img/sdgs/guidebook.pdf#page=5"
+    }, 
+    {
+      "id": 35, 
+      "title": "永柳工業「王冠」", 
+      "publisher": "1985年のポリエチレン製裏材の登場。", 
+      "url": "https://www.nagayanagi.co.jp/product/crown.html"
+    }, 
+    {
+      "id": 36, 
+      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
+      "publisher": "4頁、図2。年輪数と直径。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=4"
+    }, 
+    {
+      "id": 37, 
+      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
+      "publisher": "「アベマキの更新状況」。調査範囲での確認数。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=6"
+    }
+  ], 
+  "researchLinks": [
+    {
+      "label": "塩をつくるために、山はマツの森になった", 
+      "href": "/setouchi-cultural-economic-atlas/book/salt-fuel-pine-forests/"
+    }
+  ], 
+  "datePublished": "2027-01-01", 
+  "published": "2027-01-01", 
+  "migration": {
+    "status": "native-editorial", 
+    "publicUrl": "/book/abemaki-japanese-cork/"
+  }, 
+  "sections": []
+});
+
+export const storyOrder = ["abemaki-japanese-cork","shimanami-mountain-range","sea-made-division-of-labor","okayama-igusa-fields-to-hanagoza","setouchi-beach-sand-budget","setouchi-tidal-power","setouchi-tidal-ai-data-centers","izumi-sanuki-mountain-chain","takahachi-wind-cave-silkworms","rokko-natural-ice","sanuki-plain-islands","sanuki-fuji-erosion","ritsurin-garden-hydrology","miyajima-visitor-tax","akitsu-saijo-soft-water-sake","granite-soils-peach-olive","salt-fields-fuel-supply-landscape","salt-fuel-pine-forests","nada-fushimi-watermill-rice-polishing","busshozan-onsen-buried-volcano","dogo-onsen-earthquakes-and-yukito","sanukite-stone-soundscape","setouchi-250-submarine-caldrons","kurushima-tides-and-navigation","sanuki-store-the-rain","tatara-bridge-citrus-seasons","awaji-onion-rice-field","kinkai-salt-field-to-solar","kashino-sunken-pension-village","sakaide-salt-fields-to-industry","kojima-from-cotton-to-jeans","iwakuni-river-city","onomichi-capital-to-culture-and-ships","mitarai-economy-of-waiting","hiketa-castle-port-town","faith-as-transport-map","omishima-mountains-and-sea-faith","setouchi-sea-gods-and-power","sawara-spring-two-gates","oysters-taste-of-small-seas","hijiki-tidal-time","mikan-slope-and-varieties","oyster-shells-after-the-meal","oyster-shells-where-they-go","olive-pomace-to-cattle","ibuki-fat-sardines-revalued","tai-meshi-two-seas","shimotsui-tako-meshi","shimonoseki-resource-made-by-market","shodoshima-open-island","shodoshima-soy-sauce-seasons","shodoshima-industrial-crossroads","shodoshima-somen-to-sesame-oil","imabari-why-shipbuilding","niihama-after-copper","ako-after-salt-fields","takehara-salt-capital-to-townscape","yanai-trade-profit-to-whitewalls","mihara-castle-to-multimodal-city","matsuyama-three-centers-one-city","takamatsu-sea-castle-to-gateway","naoshima-water-across-sea"];
 export const orderedBookArticles = storyOrder.map((slug)=>bookArticles.find((article)=>article.slug===slug)).filter(Boolean);
 
 export const bookArticleBySlug = Object.fromEntries(bookArticles.map((article)=>[article.slug,article]));
