@@ -12744,9 +12744,9 @@ bookArticles.push({
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", 
     "sourceLabel": "iNaturalist"
   }, 
-  "lead": "釜ヶ峰で、どんぐりを採る木を選ぶ目印は、幹を包む皮の厚さだった。", 
+  "lead": "炭を焼く山で、いつから木の皮の厚さが、伐る木と残す木を分けるようになったのだろう。", 
   "narrativeMode": "sketch", 
-  "provisionalConclusion": "樹皮を繰り返し採るために伐期を延ばし、採種のためによい木を残した。釜ヶ峰では母樹林の保護が、周囲の針葉樹林とは異なる今日の林の姿につながった。", 
+  "provisionalConclusion": "たたら製鉄の炭を焼いた釜ヶ峰では、やがて皮を二度採るために伐期を延ばし、皮の厚いアベマキを母樹に選んだ。戦前の母樹林と戦後の保護林の指定が、周囲とは異なる林の姿につながった。", 
   "openQuestions": [
     "中国山地の和コルク出荷量の年次推移", 
     "釜ヶ峰の母樹林に由来する苗木の植栽先"
@@ -12767,13 +12767,13 @@ bookArticles.push({
     {
       "id": 3, 
       "title": "西村貫太・藤木大介「釜ヶ峰アベマキ巨木林の成立過程、現況及び今後の管理について」", 
-      "publisher": "林野庁、2–4頁、表2と考察。明治期の新植・萌芽更新。植えた当初の目的は不明。", 
+      "publisher": "林野庁、2–4頁。林班沿革簿の「新植・萌芽更新」と、その後の記録の空白。明治の新植時の樹種構成や樹皮採取の意図は未確認。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=3"
     }, 
     {
       "id": 4, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "2–4頁、表2と考察。コルク層の発達に応じた母樹の選定と採種。", 
+      "publisher": "2–4頁、表2と考察。採種のための母樹林と、コルク層の発達が悪い木を伐る計画。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=3"
     }, 
     {
@@ -12809,7 +12809,7 @@ bookArticles.push({
     {
       "id": 10, 
       "title": "三樹書房「東洋コルク工業から東洋工業へ」", 
-      "publisher": "明治期の広島における和コルクの製造・販売。", 
+      "publisher": "明治23年に広島市で創業した清谷商会と和コルクの製造・販売。", 
       "url": "https://www.mikipress.com/wp/wp-content/uploads/2022/07/745.pdf#page=7"
     }, 
     {
@@ -12839,7 +12839,7 @@ bookArticles.push({
     {
       "id": 15, 
       "title": "東洋コルク「沿革・歴史」", 
-      "publisher": "瓶栓の抜き屑を圧搾コルク板に加工。原料の樹種・産地の記載はない。", 
+      "publisher": "瓶栓を抜いたあとの屑から圧搾コルク板を製造。抜き屑の樹種・産地は不明。", 
       "url": "https://www.toyocork.co.jp/history"
     }, 
     {
@@ -12875,7 +12875,7 @@ bookArticles.push({
     {
       "id": 21, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "2頁、表1。二度の剥皮と、樹皮の収穫を優先した伐期の延長。", 
+      "publisher": "2頁、表1。戦前の施業案で二度の剥皮を計画し、製炭も兼ねた三十五年の伐期を四十年に変更。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=2"
     }, 
     {
@@ -12898,9 +12898,9 @@ bookArticles.push({
     }, 
     {
       "id": 25, 
-      "title": "きた産業『100 Years』", 
-      "publisher": "廿日市の炭化コルク板工場。", 
-      "url": "https://kitasangyo.com/pdf/company/100Years.pdf"
+      "title": "きた産業「ヒストリー」", 
+      "publisher": "喜多商店の社名と、広島県廿日市での日東コルク工業所の設立。", 
+      "url": "https://kitasangyo.com/company/history.html"
     }, 
     {
       "id": 26, 
@@ -12917,13 +12917,13 @@ bookArticles.push({
     {
       "id": 28, 
       "title": "龍野コルク工業「会社情報・アクセス」", 
-      "publisher": "1956年、発泡ポリスチレン成形品の製造・販売を開始。", 
+      "publisher": "日新コルク工業の創立、発泡ポリスチレン成形品の製造開始と龍野工場の独立。", 
       "url": "https://www.tatsuno-cork.co.jp/corporation/information/"
     }, 
     {
       "id": 29, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "1、4頁。戦後、周囲のアベマキ林がスギやヒノキの林に替わったこと。", 
+      "publisher": "1、4頁。戦前の母樹林と1956年の学術参考保護林の設定。周囲の針葉樹林との違いについての考察。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=4"
     }, 
     {
@@ -12941,8 +12941,14 @@ bookArticles.push({
     {
       "id": 32, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "3–4頁、図2と考察。調査木五本の樹齢。", 
+      "publisher": "3–4頁、図2と考察。調べた五本のアベマキの樹齢と林班沿革簿の記録。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=3"
+    }, 
+    {
+      "id": 33, 
+      "title": "藤木大介ほか「釜ヶ峰アベマキ遺伝資源希少個体群保護林の林分構造と成立過程」", 
+      "publisher": "『日本森林学会誌』105巻10号、323–328頁。表1・3と考察。たたら製鉄の炭山、明治の伐採と萌芽、昭和初期の混交林と母樹林の伐採計画、五本の年輪。", 
+      "url": "https://www.jstage.jst.go.jp/article/jjfs/105/10/105_323/_pdf#page=4"
     }
   ], 
   "researchLinks": [
