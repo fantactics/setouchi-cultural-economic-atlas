@@ -12767,7 +12767,7 @@ bookArticles.push({
     {
       "id": 3, 
       "title": "西村貫太・藤木大介「釜ヶ峰アベマキ巨木林の成立過程、現況及び今後の管理について」", 
-      "publisher": "林野庁、2–4頁。林班沿革簿の「新植・萌芽更新」と、その後の記録の空白。明治の新植時の樹種構成や樹皮採取の意図は未確認。", 
+      "publisher": "林野庁、2–4頁。明治十七年の「新植・萌芽更新」とその後の記録の空白。植えた樹種や、芽を育てる株を選んだ基準は未詳。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=3"
     }, 
     {
@@ -12875,7 +12875,7 @@ bookArticles.push({
     {
       "id": 21, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "2頁、表1。戦前の施業案で二度の剥皮を計画し、製炭も兼ねた三十五年の伐期を四十年に変更。", 
+      "publisher": "2頁、表1。釜ケ峰山国有林一帯の施業案。幹形を整えるための台伐りと芽かき、二度の剥皮、製炭も兼ねた三十五年の伐期を四十年に延ばした経緯。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=2"
     }, 
     {
@@ -12949,6 +12949,24 @@ bookArticles.push({
       "title": "藤木大介ほか「釜ヶ峰アベマキ遺伝資源希少個体群保護林の林分構造と成立過程」", 
       "publisher": "『日本森林学会誌』105巻10号、323–328頁。表1・3と考察。たたら製鉄の炭山、明治の伐採と萌芽、昭和初期の混交林と母樹林の伐採計画、五本の年輪。", 
       "url": "https://www.jstage.jst.go.jp/article/jjfs/105/10/105_323/_pdf#page=4"
+    }, 
+    {
+      "id": 34, 
+      "title": "国土交通省「河道内樹林の再繁茂対策の方法を教えてください」", 
+      "publisher": "Q8-2、切り株からの萌芽と種子からの生長の違い。", 
+      "url": "https://www.mlit.go.jp/river/shishin_guideline/kankyo/tashizen/pdf/05_01Q8-2.pdf#page=5"
+    }, 
+    {
+      "id": 35, 
+      "title": "Chang ほか「アベマキのコルク層の厚さに関わる分子機構」", 
+      "publisher": "Plant Science（2023）。コルク層の厚い系統と薄い系統の遺伝子発現の比較。萌芽後の厚みを直接調べた研究ではない。", 
+      "url": "https://doi.org/10.1016/j.plantsci.2023.111874"
+    }, 
+    {
+      "id": 36, 
+      "title": "Bai ほか「秦嶺北麓の二つのタイプのアベマキのコルクの成長と性質」", 
+      "publisher": "『林業科学』49巻4号、62–69頁。同じ幹でも日向と日陰で皮の厚さが異なり、木の成長とも関係する。", 
+      "url": "https://www.linyekexue.net/EN/10.11707/j.1001-7488.20130409"
     }
   ], 
   "researchLinks": [
