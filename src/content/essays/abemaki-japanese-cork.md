@@ -28,7 +28,7 @@ migration: {"status":"native-editorial","publicUrl":"/book/abemaki-japanese-cork
   <figcaption>香川県坂出市のアベマキ。右の葉は裏を向き、左にはどんぐりとその「帽子」が落ちている。2025年2月撮影。<a href="https://www.inaturalist.org/photos/471148845">撮影：© Daniel J. Layton（iNaturalist）</a> / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></figcaption>
 </figure>
 
-葉のない冬には、幹を縦に走る深い割れ目をのぞいてみる。溝の側面に細い筋が幾重にも並んでいる。筋と筋のあいだが、一年で育った皮の厚みだ。木を伐らずに幹の外から見える、もう一つの年輪である。[5](#source-5)
+幹を縦に走る深い割れ目をのぞいてみる。溝の側面に細い筋が幾重にも並んでいる。筋と筋のあいだが、一年で育った皮の厚みだ。木を伐らずに幹の外から見える、もう一つの年輪である。[5](#source-5)
 
 江戸時代、釜ヶ峰は広島藩の炭山だった。ここで焼いた炭を、たたら製鉄に使った。[33](#source-33)
 
