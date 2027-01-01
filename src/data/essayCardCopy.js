@@ -1,7 +1,7 @@
 // Short reader-facing blurbs for cards. Keep article subtitles and source data unchanged.
 // A photoId here only changes discovery cards, never the article hero or credits.
 export const essayCardCopy = {
-  'abemaki-japanese-cork': {teaser:'薪を採る山で、なぜ太いアベマキを伐らずに残したのか。'},
+  'abemaki-japanese-cork': {teaser:'和コルクの産地で、皮の厚いアベマキからどんぐりを採ったのはなぜか。'},
   'miyajima-sewage-and-sacred-landscape': {teaser:'厳島神社の海を守るために、神社を手本にした下水処理場が建てられた。'},
   'kojima-island-infrastructure-per-capita': {teaser:'人口47人の漁村と50人の別荘の島。なぜ排水処理の方式が違うのか。'},
   'what-cyclists-leave-behind': {teaser:'橋の手前の長い登り坂。その理由は、下を通る船にあった。'},
