@@ -12705,7 +12705,7 @@ bookArticles.push({
   "slug": "abemaki-japanese-cork", 
   "part": "産業は、紡がれる", 
   "title": "アベマキ―― 瀬戸内の産業を育てた忘れられた樹木", 
-  "subtitle": "薪と炭から、酒瓶の栓、冷蔵庫の断熱材へ", 
+  "subtitle": "厚いコルク層から、酒瓶の栓、冷蔵庫の断熱材へ", 
   "cities": [
     "庄原市", 
     "廿日市市", 
@@ -12923,7 +12923,7 @@ bookArticles.push({
     {
       "id": 29, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "1、4頁。母樹林の保護と周辺の針葉樹への転換。", 
+      "publisher": "1、4頁。戦後、周囲のアベマキ林がスギやヒノキの林に替わったこと。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=4"
     }, 
     {
@@ -12943,18 +12943,6 @@ bookArticles.push({
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
       "publisher": "3–4頁、図2と考察。調査木五本の樹齢。", 
       "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=3"
-    }, 
-    {
-      "id": 33, 
-      "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "6–7頁。調査で確認した実生・幼木と、林内で採取した種子から苗を育てる提案。", 
-      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=6"
-    }, 
-    {
-      "id": 34, 
-      "title": "藤木大介ほか「釜ヶ峰アベマキ遺伝資源希少個体群保護林の林分構造と成立過程」", 
-      "publisher": "『日本森林学会誌』105巻、323–328頁。327頁、林内の光と後継樹の育ちにくさについての考察。", 
-      "url": "https://www.jstage.jst.go.jp/article/jjfs/105/10/105_323/_pdf#page=5"
     }
   ], 
   "researchLinks": [
