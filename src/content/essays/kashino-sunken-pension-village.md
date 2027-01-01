@@ -6,6 +6,7 @@ subtitle: "牛窓・鹿忍の”ビオトープ”に流れ込む、山の水と
 cities: ["牛窓","鹿忍","瀬戸内市"]
 keywords: ["鹿忍グリーンファーム","水没ペンション村","牛窓","鹿忍塩田","入浜式塩田","排水ポンプ","廃墟","土地利用","塩田跡地","錦海塩田","自然と暮らし","浸水原因","内水氾濫","地下水","海水浸透","集水域"]
 heroPhotoId: null
+heroPhoto: {"id":"kashino-lodges-20261230","imageUrl":"/setouchi-cultural-economic-atlas/images/editorial/kashino-lodges-20261230.webp","alt":"水に浸かった丸屋根のロッジが並び、冬空と建物の姿が静かな水面に映る","title":"牛窓・鹿忍の水没ペンション村","caption":"水面に映る丸屋根のロッジ。2026年12月撮影。","author":"筆者","sourcePage":"/setouchi-cultural-economic-atlas/images/editorial/kashino-lodges-20261230.webp","license":"写真を拡大"}
 lead: "牛窓の海辺。静かな水面から、丸みを帯びた屋根がいくつも突き出している。水の中に建っているのは、かつて客を迎えていたロッジだ。その向こうには堤防があり、さらに外側に瀬戸内海がある。海と建物の間を堤防が隔てているのに、なぜロッジは水に沈んだのだろう。この風景の始まりは、塩をつくっていた時代の地面にある。"
 researchLinks: [{"label":"現地空撮・浸水の変遷を確認｜文春オンライン（写真）","href":"https://bunshun.jp/articles/-/54692?page=4"},{"label":"現況を確認｜FNN（2026年11月取材映像）","href":"https://www.fnn.jp/articles/-/1145545"},{"label":"対照編｜錦海塩田はなぜ太陽光発電所になったのか","href":"/setouchi-cultural-economic-atlas/book/kinkai-salt-field-to-solar/"},{"label":"自然条件編｜長浜・錦海の二つの堤防","href":"/setouchi-cultural-economic-atlas/book/ushimado-nagahama-kinkai-two-reclaimed-landscapes/"}]
 openQuestions: ["鹿忍塩田の区画と現在の水没区域を過去の航空写真で正確に重ねられるか","施設の開業・閉鎖と排水ポンプの停止時期を一次資料で特定できるか","水質、維持管理費用、地権者と行政の協議状況を最新資料で確かめられるか","旧塩田に接続する水路・樋門と集水域の特定","水位・塩分・潮位連動の観測と海水浸透流入量の確認"]
@@ -60,6 +61,11 @@ migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-
 
 いま見える水面は、外海とは堤防で隔てられている。かつての潮の干満のある環境に戻ったのではない。
 
+<figure class="atlas-inline-photo">
+  <img src="/setouchi-cultural-economic-atlas/images/editorial/kashino-seawall-20261230.webp" alt="画面の中央を奥へ延びる堤防の左に水没ペンション村の池、右に瀬戸内海が広がる" width="2048" height="1536" loading="lazy" decoding="async" />
+  <figcaption>左は水没ペンション村の池、中央は堤防、右は瀬戸内海。（2026年12月、筆者撮影）</figcaption>
+</figure>
+
 ## 水没の原因を探る ― 後背地からの流入と海水の浸透
 
 水没ペンション村にたまる水は、どこから来るのだろう。
@@ -86,6 +92,11 @@ migration: {"status":"original-essay","publicUrl":"/book/kashino-sunken-pension-
 ## 誰もつくるつもりのなかった池
 
 私が鹿忍で目にしたのは、電線に並んで羽を休める水鳥だった。ほかの人が撮った写真に目を移すと、かつてのテニスコートのフェンスにも、何羽もの鳥がとまっている。水辺の木には鳥の巣もある。池の水をくみ出すはずのポンプまで、いまでは鳥の休み場所になっている。 [2](#source-2) [6](#source-6) [3](#source-3)
+
+<figure class="atlas-inline-photo">
+  <img src="/setouchi-cultural-economic-atlas/images/editorial/kashino-birds-20261230.webp" alt="水に浸かった車と建物。水面から立つ電柱の先や電線に水鳥がとまっている" width="2048" height="1536" loading="lazy" decoding="async" />
+  <figcaption>車は窓の下まで水に浸かり、その上では水鳥が羽を休めていた。（2026年12月、筆者撮影）</figcaption>
+</figure>
 
 水面が広がり、岸辺に草木が茂り、鳥たちがここで羽を休め、巣をかける。人がリゾートとして使わなくなった場所に、いつしか一つのビオトープが生まれていた。
 
