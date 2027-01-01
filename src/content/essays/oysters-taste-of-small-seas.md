@@ -43,7 +43,7 @@ migration: {"status":"generated-copy","publicUrl":"/book/oysters-taste-of-small-
 
 <figure class="atlas-inline-photo">
   <img src="/setouchi-cultural-economic-atlas/images/editorial/hinase-harbor-rafts-20261230.webp" alt="日生大橋から見た日生の港と町並み。山に囲まれた海に長方形の牡蠣筏がいくつも浮かぶ" width="2048" height="1536" loading="lazy" decoding="async" />
-  <figcaption>日生大橋から港を望む。日生のまちと鹿久居島の間に、牡蠣筏が並ぶ。（2026年12月、筆者撮影）</figcaption>
+  <figcaption>日生大橋から港を望む。本土の日生のまちと鹿久居島の間に、牡蠣筏が並ぶ。（2026年12月、筆者撮影）</figcaption>
 </figure>
 
 広島湾には、太田川が流れ込む。とくに湾の奥では、川の淡水と海水が混ざり、季節によって塩分の低い層ができる。川は植物プランクトンを育てる栄養分も運ぶ。一方、湾の奥まった場所は水が滞留しやすく、上下の水が混ざりにくい季節もある。餌を育てる川の水は、ときに牡蠣の育ち方を左右する厳しい条件にもなる。 [19](#source-19) [20](#source-20) [23](#source-23)
