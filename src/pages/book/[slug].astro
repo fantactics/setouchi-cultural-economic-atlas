@@ -248,7 +248,7 @@ const unifiedPhotoEssayPhotos=[...supplementaryPhotos,...appendixPhotos,...foodP
       </div>
     </header>
 
-    {hero && <figure class="book-hero-photo"><img src={hero.imageUrl} alt={hero.alt} /><figcaption><strong>{hero.title}</strong>　{hero.caption}{!article.omitPhotoCredits && <span>{hero.kind==='illustration'?'Illustration: ':'Photo: '}{hero.author} / <a href={hero.sourcePage} target="_blank" rel="noreferrer">{hero.license}</a></span>}
+    {hero && <figure class="book-hero-photo"><img src={hero.imageUrl} alt={hero.alt} /><figcaption><strong>{hero.title}</strong>　{hero.caption}{!article.omitPhotoCredits && <span>{hero.kind==='illustration'?'Illustration: ':'Photo: '}{hero.author} / <a href={hero.sourcePage} target="_blank" rel="noreferrer">{hero.sourceLabel || hero.license}</a>{hero.sourceLabel && hero.licenseUrl && <> / <a href={hero.licenseUrl} target="_blank" rel="noreferrer">{hero.license}</a></>}</span>}
       {specificPhotoReference && <div class="reader-real-photo-reference">
         <p>{specificPhotoReference.heroNote}</p>
         <a href={specificPhotoReference.url} target="_blank" rel="noopener noreferrer">{specificPhotoReference.label} ↗</a>

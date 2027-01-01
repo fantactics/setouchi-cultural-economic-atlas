@@ -12734,14 +12734,15 @@ bookArticles.push({
     "西日本"
   ], 
   "heroPhoto": {
-    "imageUrl": "/setouchi-cultural-economic-atlas/images/editorial/abemaki-bark.jpg", 
-    "title": "アベマキの樹皮", 
-    "alt": "アベマキの幹を縦に走る深い割れ目と厚く発達したコルク層", 
-    "caption": "幹を縦に走る割れ目の両側に、厚いコルクの層が見える。英国トートワース・コートで撮影。", 
-    "author": "Velela", 
-    "license": "Public domain · Wikimedia Commons", 
-    "sourcePage": "https://commons.wikimedia.org/wiki/File:Chinese_cork_oak_bark.jpg", 
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+    "imageUrl": "/setouchi-cultural-economic-atlas/images/editorial/abemaki-kobe-trunk.jpg", 
+    "title": "アベマキの樹皮（兵庫県神戸市）", 
+    "alt": "神戸市の林に立つアベマキ。厚い樹皮に深い割れ目が縦に走る", 
+    "caption": "幹を縦に走る深い割れ目。その両側に、厚い樹皮が盛り上がっている。2015年9月撮影。", 
+    "author": "© harum.koh", 
+    "license": "CC BY-SA 4.0", 
+    "sourcePage": "https://www.inaturalist.org/photos/2439523", 
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", 
+    "sourceLabel": "iNaturalist"
   }, 
   "lead": "スギとヒノキの林に囲まれて、どんぐりの木ばかりが大きく育った一角がある。", 
   "narrativeMode": "sketch", 
@@ -12753,15 +12754,15 @@ bookArticles.push({
   "sources": [
     {
       "id": 1, 
-      "title": "西村貫太・藤木大介「釜ヶ峰アベマキ巨木林の成立過程、現況及び今後の管理について」", 
-      "publisher": "林野庁、1頁。", 
-      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf"
-    }, 
-    {
-      "id": 2, 
       "title": "近畿中国森林管理局「釜ケ峰アベマキ・アカマツ遺伝資源希少個体群保護林」", 
       "publisher": "林の構成。", 
       "url": "https://www.rinya.maff.go.jp/kinki/keikaku/shinrin_keikaku/protected_cloister/protected/attach/kamagamine.html"
+    }, 
+    {
+      "id": 2, 
+      "title": "西村貫太・藤木大介「釜ヶ峰アベマキ巨木林の成立過程、現況及び今後の管理について」", 
+      "publisher": "林野庁、1–4頁。表2の「新植・萌芽更新」と、林の成り立ちに関する考察。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf"
     }, 
     {
       "id": 3, 
@@ -12796,8 +12797,8 @@ bookArticles.push({
     {
       "id": 8, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "2頁、表2。明治17年の新植・萌芽更新の記録。", 
-      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=2"
+      "publisher": "3頁、表2。明治17年の新植・萌芽更新の記録。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=3"
     }, 
     {
       "id": 9, 
@@ -12898,8 +12899,8 @@ bookArticles.push({
     {
       "id": 25, 
       "title": "西村・藤木「釜ヶ峰アベマキ巨木林」", 
-      "publisher": "2頁、表2。選木は計画。伐採の実施記録は未確認。", 
-      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=2"
+      "publisher": "3頁、表2。選木は計画。伐採の実施記録は未確認。", 
+      "url": "https://www.rinya.maff.go.jp/j/gyoumu/gijutu/kenkyu_happyo/R5/attach/pdf/R5_happyo-24.pdf#page=3"
     }, 
     {
       "id": 26, 
