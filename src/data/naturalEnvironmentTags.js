@@ -68,6 +68,7 @@ export const naturalConditionRules = [
   {tag:'海底地形',pattern:/海釜|海底地形|海底の凹地/},
   {tag:'植生',pattern:/植生|樹種構成|二次林/},
   {tag:'アカマツ林',pattern:/アカマツ林|マツ林|松林/},
+  {tag:'アベマキ',pattern:/アベマキ/},
   {tag:'植生遷移',pattern:/植生遷移|森林の遷移|広葉樹林へ|遷移が進/},
 ];
 export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
@@ -76,7 +77,7 @@ export const naturalConditionVocabulary=naturalConditionRules.map(({tag})=>tag);
 // These are checked when the essay is revised; automatic matching supplies
 // additional tags for new and updated essays.
 export const naturalConditionAnchors = {
-  'abemaki-japanese-cork': ['植生'],
+  'abemaki-japanese-cork': ['アベマキ','植生'],
   'okayama-igusa-fields-to-hanagoza':['少雨','土壌'],
   'kurushima-tides-and-navigation':['潮流','海峡','潮汐'],
   'setouchi-tidal-power':['潮流','海峡','潮汐'],
@@ -190,6 +191,7 @@ const subordinateTags={
   '花崗岩':['地質'],
   '火山':['地質'],
   'アカマツ林':['植生'],
+  'アベマキ':['植生'],
   '植生遷移':['植生'],
   '砂礫底':['砂底'],
 };
